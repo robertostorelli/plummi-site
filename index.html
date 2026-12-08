@@ -107,7 +107,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;display:flex;justify
 footer img{height:34px}
 @media(max-width:900px){.hero h1{font-size:54px}.fin h2{font-size:60px}.sh{flex-direction:column;align-items:start}.sh h2,.infra h2{font-size:38px}
  .steps,.pr,.fq,.infra{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--line)}
- .bento{grid-template-columns:1fr}.s2,.s3,.s4{grid-column:auto}.frame{margin-top:44px;padding:6px;border-radius:14px}
+ .bento{grid-template-columns:1fr}.s2,.s3,.s4{grid-column:auto}.frame{margin:44px -14px 0;padding:6px;border-radius:14px}
  .scr{grid-template-columns:1fr;height:auto;min-height:0}
  .scr aside{flex-direction:row;overflow-x:auto;gap:4px;padding:10px;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}
  .scr aside::-webkit-scrollbar{display:none}.scr aside strong{display:none}.scr aside span{white-space:nowrap;flex:none;padding:7px 11px}
@@ -120,7 +120,14 @@ footer img{height:34px}
  #view .k[style*="grid-column:2/4"]{grid-column:1/4!important}#view .tm{margin-top:6px}
  #view .cal{gap:3px}#view .cal .c{height:34px;padding:3px;font-size:10px}#view .cal .c i{font-size:0;height:5px;padding:0;margin-top:5px}#view .cal .d{font-size:10px}
  #view .fl{grid-template-columns:1fr 1fr}#view .cl{grid-template-columns:1fr}
- #view{min-height:340px;align-content:start}nav .lk{display:none}.infra{padding:32px}}
+ #view{min-height:0;align-content:start}
+ #view .k small{display:block;line-height:1.25;min-height:26px;font-size:10.5px}
+ #view .k b{font-size:22px;margin-top:2px}
+ #view .ch{height:96px}
+ #view .ls div b{font-size:13px;margin:0;display:inline;letter-spacing:0}#view .ls div{font-size:12.5px}#view .ls{gap:7px}#view .ls small{min-height:0;margin-bottom:2px}
+ .scr aside{-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);padding-right:30px}
+ .frame{box-shadow:0 30px 60px -30px rgba(11,80,150,.35)}
+ .sec{padding-top:72px}.mq{margin-top:48px}.mq div{font-size:17px;gap:36px}.mq div span::before{margin-right:36px}nav .lk{display:none}.infra{padding:32px}}
 
 .scr aside span{cursor:pointer;transition:.15s}.scr aside span:hover{background:rgba(11,27,43,.04)}
 #view{animation:fd .35s ease}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
