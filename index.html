@@ -17,8 +17,8 @@ a{color:inherit;text-decoration:none}
 /* grade de fundo */
 .bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
  radial-gradient(800px 500px at 50% -5%,rgba(93,214,245,.35),transparent 65%),
- linear-gradient(rgba(11,27,43,.055) 1px,transparent 1px) 0 0/64px 64px,
- linear-gradient(90deg,rgba(11,27,43,.055) 1px,transparent 1px) 0 0/64px 64px;
+ linear-gradient(rgba(11,27,43,.07) 1px,transparent 1px) 0 0/64px 64px,
+ linear-gradient(90deg,rgba(11,27,43,.07) 1px,transparent 1px) 0 0/64px 64px;
  mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 25%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 25%,transparent 75%)}
 /* topo */
 nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
@@ -107,7 +107,20 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;display:flex;justify
 footer img{height:34px}
 @media(max-width:900px){.hero h1{font-size:54px}.fin h2{font-size:60px}.sh{flex-direction:column;align-items:start}.sh h2,.infra h2{font-size:38px}
  .steps,.pr,.fq,.infra{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--line)}
- .bento{grid-template-columns:1fr}.s2,.s3,.s4{grid-column:auto}.scr{grid-template-columns:1fr}.scr aside{display:none}nav .lk{display:none}.infra{padding:32px}}
+ .bento{grid-template-columns:1fr}.s2,.s3,.s4{grid-column:auto}.frame{margin-top:44px;padding:6px;border-radius:14px}
+ .scr{grid-template-columns:1fr;height:auto;min-height:0}
+ .scr aside{flex-direction:row;overflow-x:auto;gap:4px;padding:10px;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}
+ .scr aside::-webkit-scrollbar{display:none}.scr aside strong{display:none}.scr aside span{white-space:nowrap;flex:none;padding:7px 11px}
+ .scr main{grid-template-columns:repeat(3,1fr);grid-template-rows:none;padding:12px;gap:8px;text-align:left}
+ .k{padding:10px}.k small{font-size:10.5px}.k b{font-size:20px}
+ .ch{grid-column:1/4;height:110px;padding:12px;gap:6px}.ls{grid-column:1/4}.wide{grid-column:1/4}
+ .vh b{font-size:15px}.vh em{font-size:11px;padding:4px 8px}
+ .full{overflow-x:auto}.tb{font-size:11.5px;min-width:520px}
+ .tm .big{font-size:30px}.tm{flex-wrap:wrap;gap:8px}
+ #view .k[style*="grid-column:2/4"]{grid-column:1/4!important}#view .tm{margin-top:6px}
+ .cal{gap:3px}.cal .c{height:34px;padding:3px;font-size:10px}.cal .c i{font-size:0;height:5px;padding:0;margin-top:5px}.cal .d{font-size:10px}
+ .fl{grid-template-columns:1fr 1fr}.cl{grid-template-columns:1fr}
+ #view{min-height:340px;align-content:start}nav .lk{display:none}.infra{padding:32px}}
 
 .scr aside span{cursor:pointer;transition:.15s}.scr aside span:hover{background:rgba(11,27,43,.04)}
 #view{animation:fd .35s ease}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -245,7 +258,7 @@ clients:`<div class="vh"><b>Clients</b><em>Portal links</em></div><div class="fu
 <div><span>M. Costa<small>Beach house · project delivered</small></span><span class="st d">Approved</span></div>
 <div><span>Studio Norte<small>New · brief received</small></span><span class="st">New</span></div></div>`};
 const view=document.getElementById('view'),tabs=document.querySelectorAll('#tabs span[data-v]');let auto=true,sec=5076,tick;
-function show(k){view.innerHTML=V[k];view.style.animation='none';view.offsetHeight;view.style.animation='';tabs.forEach(t=>t.classList.toggle('on',t.dataset.v===k));
+function show(k){view.innerHTML=V[k];view.style.animation='none';view.offsetHeight;view.style.animation='';tabs.forEach(t=>t.classList.toggle('on',t.dataset.v===k));const on=[...tabs].find(t=>t.dataset.v===k),bar=on.parentElement;if(bar.scrollWidth>bar.clientWidth)bar.scrollTo({left:on.offsetLeft-bar.clientWidth/2+on.offsetWidth/2,behavior:'smooth'});
  clearInterval(tick);if(k==='time'){const c=document.getElementById('clk'),b=document.getElementById('tg');let run=true;
   const f=()=>{const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec/60)%60).padStart(2,'0'),x=String(sec%60).padStart(2,'0');c.textContent=`${h}:${m}:${x}`};
   tick=setInterval(()=>{if(run){sec++;f()}},1000);b.onclick=()=>{run=!run;b.textContent=run?'Stop':'Start'}}}
