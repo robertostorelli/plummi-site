@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plummi · We build the wings, so you can fly</title>
+<link rel="icon" href="icone-plummi.svg">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7FBFF;--bg2:#FFFFFF;--line:rgba(11,27,43,.09);--txt:#0B1B2B;--mut:#5B6B7C;--a:#1E9BF0;--b:#5DD6F5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'Geist',system-ui,sans-serif;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.grad{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+/* grade de fundo */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(800px 500px at 50% -5%,rgba(93,214,245,.35),transparent 65%),
+ linear-gradient(var(--line) 1px,transparent 1px) 0 0/64px 64px,
+ linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/64px 64px;
+ mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 80%)}
+/* topo */
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+nav img{height:42px}
+nav .lk{display:flex;gap:28px;font-size:14px;color:var(--mut)}nav .lk a:hover{color:var(--txt)}
+.b{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:10px 16px;font-size:14px;font-weight:500;transition:.2s}
+.b.p{background:var(--txt);color:var(--bg)}.b.p:hover{background:#163A5C;box-shadow:0 0 0 4px rgba(93,214,245,.25)}
+.b.o{border:1px solid var(--line);background:#fff}.b.o:hover{border-color:rgba(11,27,43,.25)}
+.b.lg{padding:14px 22px;font-size:15px}
+/* hero */
+.hero{text-align:center;padding:90px 0 40px}
+.pill{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;color:var(--mut)}
+.pill b{background:linear-gradient(90deg,var(--a),var(--b));color:#04121F;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:600}
+.hero h1{font-size:96px;line-height:.95;letter-spacing:-.055em;font-weight:500;margin:28px auto 0;max-width:980px}
+.hero h1 .serif{font-size:1.08em}
+.hero p{color:var(--mut);font-size:19px;line-height:1.55;max-width:620px;margin:26px auto 36px}
+.hero .cta{display:flex;gap:12px;justify-content:center}
+.hero .mono{margin-top:22px}
+/* mockup */
+.frame{margin:70px auto 0;max-width:1060px;border-radius:18px;padding:10px;background:linear-gradient(180deg,rgba(30,155,240,.28),rgba(93,214,245,.06));box-shadow:0 60px 140px -50px rgba(11,80,150,.45)}
+.scr{border-radius:12px;overflow:hidden;background:#F6F9FC;border:1px solid var(--line);display:grid;grid-template-columns:200px 1fr;height:440px}
+.scr aside{background:#fff;border-right:1px solid var(--line);padding:20px 16px;display:flex;flex-direction:column;gap:6px}
+.scr aside strong{font-size:16px;margin-bottom:18px}
+.scr aside span{font-size:13px;color:var(--mut);padding:8px 10px;border-radius:8px}.scr aside span.on{background:rgba(30,155,240,.12);color:#0B6FB8;font-weight:500}
+.scr main{padding:24px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto 1fr auto;gap:14px}
+.k{background:#fff;box-shadow:0 1px 2px rgba(11,27,43,.04);border:1px solid var(--line);border-radius:12px;padding:14px}
+.k small{font-size:12px;color:var(--mut)}.k b{display:block;font-size:28px;font-weight:500;letter-spacing:-.03em;margin-top:4px}
+.ch{grid-column:1/3;display:flex;align-items:flex-end;gap:10px;padding:18px}
+.ch i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--b),var(--a))}.ch i:nth-child(even){opacity:.45}
+.ls{display:flex;flex-direction:column;gap:10px;font-size:13px}
+.ls div{display:flex;justify-content:space-between;color:var(--mut)}.ls div b{color:var(--txt);font-weight:500;font-size:13px;display:inline;margin:0;letter-spacing:0}
+.wide{grid-column:1/4;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+.wide u{flex:1;height:6px;border-radius:3px;background:rgba(11,27,43,.07);text-decoration:none;overflow:hidden}.wide u s{display:block;height:100%;width:68%;background:linear-gradient(90deg,var(--a),var(--b))}
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--line);margin-top:90px;padding:22px 0;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.mq div{display:flex;gap:60px;width:max-content;animation:m 30s linear infinite;font-size:22px;color:var(--mut)}
+.mq div span::before{content:'✦';margin-right:60px;color:var(--a);font-size:14px;vertical-align:middle}
+@keyframes m{to{transform:translateX(-50%)}}
+/* seções */
+.sec{padding:120px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px}
+.sh h2{font-size:56px;line-height:1;letter-spacing:-.045em;font-weight:500;max-width:640px}
+.sh p{color:var(--mut);max-width:360px;line-height:1.55}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.steps div{padding:34px;border-right:1px solid var(--line);min-height:240px;display:flex;flex-direction:column}
+.steps div:last-child{border-right:0}
+.steps h3{font-size:24px;font-weight:500;letter-spacing:-.02em;margin:auto 0 10px}.steps p{color:var(--mut);line-height:1.55}
+.steps em{color:var(--b);font-style:normal}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.bx{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;position:relative;overflow:hidden;transition:border-color .2s}
+.bx:hover{border-color:rgba(30,155,240,.35);box-shadow:0 20px 40px -24px rgba(11,80,150,.3)}
+.bx h3{font-size:20px;font-weight:500;letter-spacing:-.02em;margin:14px 0 8px}.bx p{color:var(--mut);line-height:1.5;font-size:15px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}
+.big{font-size:64px;font-weight:500;letter-spacing:-.05em;line-height:1}
+.clock{position:absolute;right:-30px;bottom:-30px;width:180px;height:180px;border-radius:50%;border:1px dashed rgba(93,214,245,.35)}
+.clock::after{content:'';position:absolute;left:50%;top:50%;width:70px;height:2px;background:var(--b);transform-origin:0 50%;animation:r 8s linear infinite}
+@keyframes r{to{transform:rotate(360deg)}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--mut)}
+/* infraestrutura */
+.infra{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;border:1px solid var(--line);border-radius:28px;padding:60px;background:radial-gradient(600px 300px at 100% 0%,rgba(30,155,240,.18),transparent 60%),var(--bg2)}
+.infra h2{font-size:52px;line-height:1;letter-spacing:-.045em;font-weight:500}.infra p{color:var(--mut);margin-top:18px;line-height:1.6}
+.stack{display:flex;flex-direction:column;gap:10px}
+.stack div{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.stack div span{color:var(--mut);font-size:14px}.stack i{width:8px;height:8px;border-radius:50%;background:#3BE38B;box-shadow:0 0 10px #3BE38B}
+/* preços */
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pc{border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;background:#fff}
+.pc.hot{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,var(--a),var(--b)) border-box;border:1px solid transparent;box-shadow:0 40px 100px -40px rgba(30,155,240,.45)}
+.pc h3{font-size:18px;font-weight:500;display:flex;justify-content:space-between;align-items:center}
+.pc h3 small{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.08em;background:linear-gradient(90deg,var(--a),var(--b));color:#04121F;padding:4px 9px;border-radius:999px}
+.pc .amt{font-size:68px;font-weight:500;letter-spacing:-.05em;margin:22px 0 4px}.pc .amt small{font-size:16px;color:var(--mut);letter-spacing:0}
+.pc ul{list-style:none;display:grid;gap:12px;margin:28px 0 34px;flex:1;align-content:start}
+.pc li{color:var(--mut);display:flex;gap:10px}.pc li::before{content:'→';color:var(--b)}
+.pc .b{justify-content:center}
+.ex{color:var(--mut);font-size:14px;margin-top:20px;text-align:center}
+/* faq */
+.fq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fq div{border:1px solid var(--line);border-radius:18px;padding:26px}.fq h4{font-size:17px;font-weight:500;margin-bottom:10px}.fq p{color:var(--mut);line-height:1.55;font-size:15px}
+/* final */
+.fin{text-align:center;padding:140px 0 120px}
+.fin h2{font-size:110px;line-height:.92;letter-spacing:-.06em;font-weight:500}
+.fin p{color:var(--mut);margin:24px 0 34px;font-size:18px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:13px}
+footer img{height:34px}
+@media(max-width:900px){.hero h1{font-size:54px}.fin h2{font-size:60px}.sh{flex-direction:column;align-items:start}.sh h2,.infra h2{font-size:38px}
+ .steps,.pr,.fq,.infra{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--line)}
+ .bento{grid-template-columns:1fr}.s2,.s3,.s4{grid-column:auto}.scr{grid-template-columns:1fr}.scr aside{display:none}nav .lk{display:none}.infra{padding:32px}}
+
+.scr aside span{cursor:pointer;transition:.15s}.scr aside span:hover{background:rgba(11,27,43,.04)}
+#view{animation:fd .35s ease}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.vh{grid-column:1/4;display:flex;justify-content:space-between;align-items:center}.vh b{font-size:18px;font-weight:500;letter-spacing:-.02em}
+.vh em{font-style:normal;font-size:12px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-radius:8px;padding:6px 10px}
+.full{grid-column:1/4}
+.tb{width:100%;border-collapse:collapse;font-size:13px}.tb td{text-align:left}.tb th{text-align:left;font-weight:500;color:var(--mut);font-size:11px;padding:0 8px 8px}
+.tb td{padding:9px 8px;border-top:1px solid var(--line)}.tb u{display:inline-block;width:90px;height:6px;border-radius:3px;background:rgba(11,27,43,.07);vertical-align:middle;margin-right:8px;overflow:hidden;text-decoration:none}.tb u s{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--b))}
+.st{font-size:11px;border-radius:999px;padding:3px 9px;background:#E6F4FE;color:#0B6FB8}.st.l{background:#FDECEC;color:#C0392B}.st.d{background:#E5F7EE;color:#16804F}
+.tm{display:flex;align-items:center;gap:14px}.tm .big{font-size:44px;font-family:'Geist Mono',monospace;letter-spacing:-.02em}
+.tm button{border:0;border-radius:10px;padding:10px 16px;background:#0B1B2B;color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.bars div{display:grid;grid-template-columns:70px 1fr 40px;gap:10px;align-items:center;font-size:13px;margin-bottom:9px}.bars i{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--a),var(--b))}.bars span{color:var(--mut);text-align:right}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-size:11px}.cal .d{color:var(--mut);text-align:center;padding-bottom:2px}
+.cal .c{background:#fff;border:1px solid var(--line);border-radius:8px;height:36px;padding:5px 6px;color:var(--mut);overflow:hidden}
+.cal .c i{display:block;font-style:normal;margin-top:3px;font-size:10px;color:#fff;border-radius:4px;padding:1px 4px;background:var(--a);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cal .c i.r{background:#E0574B}
+.fl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.fl div{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:12px}
+.fl div b{display:block;height:52px;background:linear-gradient(135deg,#CFE9FB,#E9F8FD)}.fl div:nth-child(3n) b{background:linear-gradient(135deg,#0B1B2B,#1E9BF0)}.fl div:nth-child(4n) b{background:linear-gradient(135deg,#FDE7D8,#F5F1EA)}
+.fl div p{padding:8px 10px;color:var(--txt)}.fl div small{display:block;color:var(--mut);font-size:11px}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cl div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.cl small{display:block;color:var(--mut);font-size:12px;margin-top:3px}
+</style>
+</head>
+<body>
+<div class="bgfx"></div>
+<div class="w">
+  <nav><a href="./"><img src="logo-plummi.svg" alt="Plummi"></a>
+    <div class="lk"><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <div style="display:flex;gap:10px"><a class="b p" href="#pricing">Get started</a></div></nav>
+
+  <section class="hero">
+    <span class="pill"><b>NEW</b>Custom business software, built by AI</span>
+    <h1>We build the wings,<br><span class="serif grad">so you can fly.</span></h1>
+    <p>Share your website and tell us what your company does. Plummi builds your management system, in your brand and on your own address, in minutes.</p>
+    <div class="cta"><a class="b p lg" href="#pricing">Build my system →</a><a class="b o lg" href="#how">See how it works</a></div>
+    <div class="mono">14-day free trial · From US$149/month · Cancel anytime</div>
+
+    <div class="frame"><div class="scr">
+      <aside id="tabs"><strong>acme<span style="color:var(--b);padding:0">.</span></strong><span class="on" data-v="overview">Overview</span><span data-v="projects">Projects</span><span data-v="time">Time tracking</span><span data-v="calendar">Calendar</span><span data-v="files">Files</span><span data-v="clients">Clients</span></aside>
+      <main id="view"></main>
+    </div></div>
+  </section>
+</div>
+
+<div class="mq"><div>
+  <span>Architecture & interiors</span><span>Film & post-production</span><span>Design studios</span><span>Engineering</span><span>Creative agencies</span><span>Events</span>
+  <span>Architecture & interiors</span><span>Film & post-production</span><span>Design studios</span><span>Engineering</span><span>Creative agencies</span><span>Events</span>
+</div></div>
+
+<div class="w">
+  <section class="sec" id="how">
+    <div class="sh"><h2>From sign-up to <span class="serif grad">liftoff</span> in three steps</h2><p>No setup project, no consultants. You describe the business, Plummi does the rest.</p></div>
+    <div class="steps">
+      <div><span class="mono">01 / Account</span><h3>Create your account</h3><p>Add your email and card. You won't be charged during the 14-day trial.</p></div>
+      <div><span class="mono">02 / Brief</span><h3>Tell us about your business</h3><p>Share your website. We read your logo, colors and fonts, and AI shapes the workflow to your industry.</p></div>
+      <div><span class="mono">03 / Fly</span><h3>Go live</h3><p>Your system runs at <em>yourcompany.plummi.app</em>. Invite your team and refine anything by asking the AI.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="features">
+    <div class="sh"><h2>Everything a project team needs. <span class="serif grad">Nothing it doesn't.</span></h2><p>Built around how studios, agencies and offices actually deliver work.</p></div>
+    <div class="bento">
+      <div class="bx s4"><span class="mono">Time tracking</span><h3>One click to start. Always know who's on what.</h3><p>Live hours by person, project and activity, without spreadsheets at the end of the month.</p><div class="clock"></div></div>
+      <div class="bx s2"><span class="mono">Setup time</span><div class="big grad" style="margin-top:18px">~2 min</div><p style="margin-top:10px">From brief to a live system.</p></div>
+      <div class="bx s2"><span class="mono">Deadlines</span><h3>Progress & delivery calendar</h3><p>Phases, progress and due dates. Late items surface on their own.</p></div>
+      <div class="bx s2"><span class="mono">Clients</span><h3>Client portal</h3><p>A private link per project. Clients follow along and approve changes.</p></div>
+      <div class="bx s2"><span class="mono">Files</span><h3>Files & media</h3><p>Renders, PDFs, stills and cuts, organized by project.</p></div>
+      <div class="bx s3"><span class="mono">WhatsApp</span><h3>Your team works from WhatsApp</h3><p>Clock in, create projects and check deadlines by sending a message.</p></div>
+      <div class="bx s3"><span class="mono">AI</span><h3>Change anything by asking</h3><p>New screens, fields and integrations. Preview, approve, publish.</p><div class="tags"><span>“Add a budget column”</span><span>“Connect to our CRM”</span><span>“Weekly report by email”</span></div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="infra">
+      <div><span class="mono">Yours alone</span><h2 style="margin-top:14px">Your own server, database and <span class="serif grad">address</span></h2>
+        <p>Every company gets dedicated infrastructure. Nothing is shared with other customers: your data stays isolated and your system runs at its own speed.</p></div>
+      <div class="stack">
+        <div><b>Dedicated cloud server</b><span><i></i></span></div>
+        <div><b>Private database</b><span>isolated · backed up · encrypted</span></div>
+        <div><b>yourcompany.plummi.app</b><span>HTTPS</span></div>
+        <div><b>Email from your brand</b><span>invites & notices</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pricing">
+    <div class="sh"><h2>Two plans. <span class="serif grad">Everything included.</span></h2><p>20 users included in both. 14 days free, cancel anytime.</p></div>
+    <div class="pr">
+      <div class="pc"><h3>Plummi</h3><div class="amt">US$149<small> /month</small></div><span class="mono">Bring your own AI key</span>
+        <ul><li><b style="color:var(--txt);font-weight:500">20 users included</b></li><li>Unlimited projects</li><li>Client portal and approvals</li><li>Your brand and subdomain</li><li>Dedicated server and database</li><li>WhatsApp for your whole team</li><li>100 GB of storage</li><li>AI customization with your own key</li></ul>
+        <a class="b o lg" href="#pricing">Start free trial</a></div>
+      <div class="pc hot"><h3>Plummi + AI <small>MOST COMPLETE</small></h3><div class="amt">US$199<small> /month</small></div><span class="mono">Plummi's AI included</span>
+        <ul><li>Everything in Plummi</li><li>No key, no AI bill</li><li>AI changes screens and features for you</li><li>AI builds integrations with your tools</li><li>AI answers your team on WhatsApp</li></ul>
+        <a class="b p lg" href="#pricing">Start free trial</a></div>
+    </div>
+    <p class="ex">Extra users US$5/month each above 20 · Extra storage US$1/month per 100 GB above 100 GB</p>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="sh"><h2>Questions, <span class="serif grad">answered</span></h2></div>
+    <div class="fq">
+      <div><h4>What if my industry isn't listed?</h4><p>Describe what you do and how your projects flow. The AI adapts phases, activities and fields to your business.</p></div>
+      <div><h4>Do I need a website?</h4><p>No. Without one you pick your colors and upload your logo yourself. It takes a minute.</p></div>
+      <div><h4>Can I use my own domain?</h4><p>Your system starts at yourcompany.plummi.app. Custom domains are on the roadmap.</p></div>
+      <div><h4>What happens after the trial?</h4><p>You're charged for the plan you chose, US$149 or US$199 per month. Cancel before the trial ends and you pay nothing.</p></div>
+    </div>
+  </section>
+
+  <section class="fin"><h2>Ready to<br><span class="serif grad">take off?</span></h2><p>Your system, in your brand, in minutes.</p><a class="b p lg" href="#pricing">Build my system →</a></section>
+  <footer><img src="logo-plummi.svg" alt="Plummi"><span>We build the wings, so you can fly.</span><span>© 2026 Plummi</span></footer>
+</div>
+<script>
+const V={
+overview:`<div class="k"><small>Active projects</small><b>12</b></div><div class="k"><small>Hours this week</small><b>164h</b></div><div class="k"><small>Due in 7 days</small><b>3</b></div>
+<div class="k ch"><i style="height:55%"></i><i style="height:78%"></i><i style="height:42%"></i><i style="height:92%"></i><i style="height:66%"></i><i style="height:50%"></i><i style="height:84%"></i><i style="height:70%"></i></div>
+<div class="k ls"><small>Working now</small><div><b>Marina</b>Riverside House</div><div><b>Lucas</b>Brand film · 30s</div><div><b>Rafael</b>Office fit-out</div></div>
+<div class="k wide">Riverside House<u><s></s></u>68%</div>`,
+projects:`<div class="vh"><b>Projects</b><em>+ New project</em></div><div class="k full"><table class="tb"><tr><th>Project</th><th>Client</th><th>Phase</th><th>Progress</th><th>Due</th></tr>
+<tr><td>Riverside House</td><td>Lima Group</td><td>Design development</td><td><u><s style="width:68%"></s></u>68%</td><td><span class="st">Dec 18</span></td></tr>
+<tr><td>Brand film · 30s</td><td>Nordic Coffee</td><td>Editing</td><td><u><s style="width:45%"></s></u>45%</td><td><span class="st l">Late 2d</span></td></tr>
+<tr><td>Office fit-out</td><td>Atlas Law</td><td>Construction docs</td><td><u><s style="width:82%"></s></u>82%</td><td><span class="st">Jan 09</span></td></tr>
+<tr><td>Product launch event</td><td>Vela Tech</td><td>Pre-production</td><td><u><s style="width:20%"></s></u>20%</td><td><span class="st">Feb 02</span></td></tr>
+<tr><td>Beach house</td><td>M. Costa</td><td>Delivered</td><td><u><s style="width:100%"></s></u>100%</td><td><span class="st d">Done</span></td></tr></table></div>`,
+time:`<div class="vh"><b>Time tracking</b><em>This week</em></div><div class="k"><small>Your timer · Riverside House</small><div class="tm"><span class="big" id="clk">01:24:36</span><button id="tg">Stop</button></div></div>
+<div class="k" style="grid-column:2/4"><small>Hours by person</small><div class="bars" style="margin-top:12px"><div>Marina<i style="width:92%"></i><span>38h</span></div><div>Lucas<i style="width:80%"></i><span>33h</span></div><div>Rafael<i style="width:70%"></i><span>29h</span></div><div>Julia<i style="width:62%"></i><span>26h</span></div><div>Pedro<i style="width:91%"></i><span>38h</span></div></div></div>
+<div class="k full"><table class="tb"><tr><th>Today</th><th>Project</th><th>Activity</th><th>Time</th></tr><tr><td>Marina</td><td>Riverside House</td><td>3D renders</td><td>3h 10m</td></tr><tr><td>Lucas</td><td>Brand film · 30s</td><td>Color grading</td><td>2h 45m</td></tr></table></div>`,
+calendar:`<div class="vh"><b>December 2026</b><em>Deliveries</em></div><div class="k full"><div class="cal">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="d">${d}</div>`).join('')}<div></div>${Array.from({length:31},(_,i)=>{const n=i+1,e={4:'Brand film v1',9:'Atlas review',11:'Late: color pass',15:'Launch deck',18:'Riverside final',22:'Atlas permits'}[n];return `<div class="c">${n}${e?`<i class="${n==11?'r':''}">${e}</i>`:''}</div>`}).join('')}</div></div>`,
+files:`<div class="vh"><b>Files · Riverside House</b><em>Upload</em></div><div class="full fl">
+<div><b></b><p>Living room v3.jpg<small>Render · 4.2 MB</small></p></div><div><b></b><p>Facade night.jpg<small>Render · 3.8 MB</small></p></div><div><b></b><p>Walkthrough.mp4<small>Video · 812 MB</small></p></div><div><b></b><p>Floor plan.pdf<small>Drawing · 1.1 MB</small></p></div>
+<div><b></b><p>Kitchen v2.jpg<small>Render · 4.0 MB</small></p></div><div><b></b><p>Materials.pdf<small>Document · 2.3 MB</small></p></div><div><b></b><p>Teaser 15s.mp4<small>Video · 120 MB</small></p></div><div><b></b><p>Site photos.zip<small>Archive · 96 MB</small></p></div></div>`,
+clients:`<div class="vh"><b>Clients</b><em>Portal links</em></div><div class="full cl">
+<div><span>Lima Group<small>Riverside House · 2 approvals pending</small></span><span class="st">Waiting</span></div>
+<div><span>Nordic Coffee<small>Brand film · cut v2 sent</small></span><span class="st l">Changes</span></div>
+<div><span>Atlas Law<small>Office fit-out · drawings approved</small></span><span class="st d">Approved</span></div>
+<div><span>Vela Tech<small>Launch event · moodboard shared</small></span><span class="st">Waiting</span></div>
+<div><span>M. Costa<small>Beach house · project delivered</small></span><span class="st d">Approved</span></div>
+<div><span>Studio Norte<small>New · brief received</small></span><span class="st">New</span></div></div>`};
+const view=document.getElementById('view'),tabs=document.querySelectorAll('#tabs span[data-v]');let auto=true,sec=5076,tick;
+function show(k){view.innerHTML=V[k];view.style.animation='none';view.offsetHeight;view.style.animation='';tabs.forEach(t=>t.classList.toggle('on',t.dataset.v===k));
+ clearInterval(tick);if(k==='time'){const c=document.getElementById('clk'),b=document.getElementById('tg');let run=true;
+  const f=()=>{const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec/60)%60).padStart(2,'0'),x=String(sec%60).padStart(2,'0');c.textContent=`${h}:${m}:${x}`};
+  tick=setInterval(()=>{if(run){sec++;f()}},1000);b.onclick=()=>{run=!run;b.textContent=run?'Stop':'Start'}}}
+tabs.forEach(t=>t.onclick=()=>{auto=false;show(t.dataset.v)});show('overview');
+const order=[...tabs].map(t=>t.dataset.v);let i=0;setInterval(()=>{if(auto){i=(i+1)%order.length;show(order[i])}},4000);
+</script>
+</body>
+</html>
