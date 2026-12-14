@@ -1,179 +1,657 @@
 {
   "_como_usar": "Pares [inglês, português] aplicados em ordem sobre o index.html para gerar pt/index.html. Cada texto em inglês precisa existir no index.html; se o inglês mudar, atualize o par e rode: node scripts/traduzir.mjs",
   "pares": [
-    ["<html lang=\"en\">", "<html lang=\"pt-BR\">"],
-    ["<title>Plummi · We build the wings, so you can fly</title>", "<title>Plummi · Construímos as asas para você voar</title>"],
-    ["<script>(function(){var p;try{p=localStorage.getItem('plummi-lang')}catch(e){}var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='pt'||(!p&&/^pt\\b/i.test(n)))location.replace('pt/'+location.hash)})()</script>", "<script>(function(){var p;try{p=localStorage.getItem('plummi-lang')}catch(e){}if(p==='en')location.replace('../'+location.hash)})()</script>"],
-    ["<link rel=\"canonical\" href=\"https://plummi.io/\">", "<link rel=\"canonical\" href=\"https://plummi.io/pt/\">"],
-    ["href=\"icone-plummi.svg\"", "href=\"../icone-plummi.svg\""],
-    ["src=\"logo-plummi.svg\"", "src=\"../logo-plummi.svg\""],
-
-    ["<div class=\"lang\" role=\"navigation\" aria-label=\"Language\"><a href=\"./\" hreflang=\"en\" lang=\"en\" aria-current=\"page\"", "<div class=\"lang\" role=\"navigation\" aria-label=\"Idioma\"><a href=\"../\" hreflang=\"en\" lang=\"en\""],
-    ["<a href=\"pt/\" hreflang=\"pt-BR\" lang=\"pt-BR\"", "<a href=\"./\" hreflang=\"pt-BR\" lang=\"pt-BR\" aria-current=\"page\""],
-
-    [">How it works</a>", ">Como funciona</a>"],
-    [">Features</a>", ">Recursos</a>"],
-    [">Pricing</a>", ">Preços</a>"],
-    [">FAQ</a>", ">Dúvidas</a>"],
-    [">Get started</a>", ">Começar</a>"],
-
-    ["<b>NEW</b>Custom business software, built by AI", "<b>NOVO</b>Sistemas de gestão sob medida, criados por IA"],
-    ["<h1>We build the wings,<br><span class=\"serif grad\">so you can fly.</span></h1>", "<h1>Construímos as asas,<br><span class=\"serif grad\">para você voar.</span></h1>"],
-    ["Share your website and tell us what your company does. Plummi builds your management system, in your brand and on your own address, in minutes.", "Mostre seu site e conte o que sua empresa faz. O Plummi cria seu sistema de gestão, com a sua marca e no seu próprio endereço, em minutos."],
-    ["Build my system →", "Criar meu sistema →"],
-    ["See how it works", "Veja como funciona"],
-    ["14-day free trial · From US$149/month · Cancel anytime", "14 dias grátis · A partir de US$149/mês · Cancele quando quiser"],
-
-    ["data-v=\"overview\">Overview<", "data-v=\"overview\">Visão geral<"],
-    ["data-v=\"projects\">Projects<", "data-v=\"projects\">Projetos<"],
-    ["data-v=\"time\">Time tracking<", "data-v=\"time\">Horas<"],
-    ["data-v=\"calendar\">Calendar<", "data-v=\"calendar\">Calendário<"],
-    ["data-v=\"files\">Files<", "data-v=\"files\">Arquivos<"],
-    ["data-v=\"clients\">Clients<", "data-v=\"clients\">Clientes<"],
-
-    ["<span>Architecture & interiors</span>", "<span>Arquitetura e interiores</span>"],
-    ["<span>Film & post-production</span>", "<span>Cinema e pós-produção</span>"],
-    ["<span>Design studios</span>", "<span>Estúdios de design</span>"],
-    ["<span>Engineering</span>", "<span>Engenharia</span>"],
-    ["<span>Creative agencies</span>", "<span>Agências criativas</span>"],
-    ["<span>Events</span>", "<span>Eventos</span>"],
-
-    ["From sign-up to <span class=\"serif grad\">liftoff</span> in three steps", "Do cadastro à <span class=\"serif grad\">decolagem</span> em três passos"],
-    ["No setup project, no consultants. You describe the business, Plummi does the rest.", "Sem projeto de implantação e sem consultoria. Você descreve o negócio e o Plummi faz o resto."],
-    ["01 / Account", "01 / Conta"],
-    ["<h3>Create your account</h3>", "<h3>Crie sua conta</h3>"],
-    ["Add your email and card. You won't be charged during the 14-day trial.", "Informe seu e-mail e cartão. Nada é cobrado durante os 14 dias de teste."],
-    ["02 / Brief", "02 / Briefing"],
-    ["<h3>Tell us about your business</h3>", "<h3>Conte sobre o seu negócio</h3>"],
-    ["Share your website. We read your logo, colors and fonts, and AI shapes the workflow to your industry.", "Mostre seu site. A gente lê seu logo, suas cores e fontes, e a IA adapta o fluxo de trabalho ao seu setor."],
-    ["03 / Fly", "03 / Voe"],
-    ["<h3>Go live</h3>", "<h3>No ar</h3>"],
-    ["Your system runs at <em>yourcompany.plummi.io</em>. Invite your team and refine anything by asking the AI.", "Seu sistema roda em <em>suaempresa.plummi.io</em>. Convide sua equipe e ajuste o que quiser pedindo à IA."],
-
-    ["Everything a project team needs. <span class=\"serif grad\">Nothing it doesn't.</span>", "Tudo o que uma equipe de projetos precisa. <span class=\"serif grad\">Nada além disso.</span>"],
-    ["Built around how studios, agencies and offices actually deliver work.", "Feito em torno de como estúdios, agências e escritórios entregam trabalho de verdade."],
-    ["<span class=\"mono\">Time tracking</span>", "<span class=\"mono\">Controle de horas</span>"],
-    ["One click to start. Always know who's on what.", "Um clique para começar. Saiba sempre quem está em quê."],
-    ["Live hours by person, project and activity, without spreadsheets at the end of the month.", "Horas em tempo real por pessoa, projeto e atividade, sem planilha no fim do mês."],
-    ["<span class=\"mono\">Setup time</span>", "<span class=\"mono\">Implantação</span>"],
-    ["From brief to a live system.", "Do briefing ao sistema no ar."],
-    ["<span class=\"mono\">Deadlines</span>", "<span class=\"mono\">Prazos</span>"],
-    ["<h3>Progress & delivery calendar</h3>", "<h3>Andamento e calendário de entregas</h3>"],
-    ["Phases, progress and due dates. Late items surface on their own.", "Etapas, andamento e datas de entrega. O que está atrasado aparece sozinho."],
-    ["<span class=\"mono\">Clients</span>", "<span class=\"mono\">Clientes</span>"],
-    ["<h3>Client portal</h3>", "<h3>Portal do cliente</h3>"],
-    ["A private link per project. Clients follow along and approve changes.", "Um link privado por projeto. O cliente acompanha e aprova as alterações."],
-    ["<span class=\"mono\">Files</span>", "<span class=\"mono\">Arquivos</span>"],
-    ["<h3>Files & media</h3>", "<h3>Arquivos e mídia</h3>"],
-    ["Renders, PDFs, stills and cuts, organized by project.", "Renders, PDFs, fotos e cortes, organizados por projeto."],
-    ["<h3>Your team works from WhatsApp</h3>", "<h3>Sua equipe trabalha pelo WhatsApp</h3>"],
-    ["Clock in, create projects and check deadlines by sending a message.", "Bata o ponto, crie projetos e consulte prazos mandando uma mensagem."],
-    ["<span class=\"mono\">AI</span>", "<span class=\"mono\">IA</span>"],
-    ["<h3>Change anything by asking</h3>", "<h3>Mude o que quiser só pedindo</h3>"],
-    ["New screens, fields and integrations. Preview, approve, publish.", "Novas telas, campos e integrações. Veja a prévia, aprove e publique."],
-    ["“Add a budget column”", "“Adicione uma coluna de orçamento”"],
-    ["“Connect to our CRM”", "“Conecte ao nosso CRM”"],
-    ["“Weekly report by email”", "“Relatório semanal por e-mail”"],
-
-    ["<span class=\"mono\">Yours alone</span>", "<span class=\"mono\">Só seu</span>"],
-    ["Your own server, database and <span class=\"serif grad\">address</span>", "Servidor, banco de dados e <span class=\"serif grad\">endereço</span> só seus"],
-    ["Every company gets dedicated infrastructure. Nothing is shared with other customers: your data stays isolated and your system runs at its own speed.", "Cada empresa tem infraestrutura dedicada. Nada é compartilhado com outros clientes: seus dados ficam isolados e seu sistema roda no próprio ritmo."],
-    ["<b>Dedicated cloud server</b>", "<b>Servidor dedicado na nuvem</b>"],
-    ["<b>Private database</b>", "<b>Banco de dados privado</b>"],
-    ["isolated · backed up · encrypted", "isolado · com backup · criptografado"],
-    ["<b>yourcompany.plummi.io</b>", "<b>suaempresa.plummi.io</b>"],
-    ["<b>Email from your brand</b>", "<b>E-mail com a sua marca</b>"],
-    ["invites & notices", "convites e avisos"],
-
-    ["Two plans. <span class=\"serif grad\">Everything included.</span>", "Dois planos. <span class=\"serif grad\">Tudo incluído.</span>"],
-    ["20 users included in both. 14 days free, cancel anytime.", "20 usuários incluídos nos dois. 14 dias grátis, cancele quando quiser."],
-    ["<small> /month</small>", "<small> /mês</small>"],
-    ["Bring your own AI key", "Use sua própria chave de IA"],
-    [">20 users included</b>", ">20 usuários incluídos</b>"],
-    ["<li>Unlimited projects</li>", "<li>Projetos ilimitados</li>"],
-    ["<li>Client portal and approvals</li>", "<li>Portal do cliente e aprovações</li>"],
-    ["<li>Your brand and subdomain</li>", "<li>Sua marca e seu subdomínio</li>"],
-    ["<li>Dedicated server and database</li>", "<li>Servidor e banco de dados dedicados</li>"],
-    ["<li>WhatsApp for your whole team</li>", "<li>WhatsApp para toda a equipe</li>"],
-    ["<li>100 GB of storage</li>", "<li>100 GB de armazenamento</li>"],
-    ["<li>AI customization with your own key</li>", "<li>Personalização por IA com a sua chave</li>"],
-    ["Start free trial", "Começar teste grátis"],
-    ["<small>MOST COMPLETE</small>", "<small>MAIS COMPLETO</small>"],
-    ["Plummi's AI included", "IA do Plummi incluída"],
-    ["<li>Everything in Plummi</li>", "<li>Tudo do plano Plummi</li>"],
-    ["<li>No key, no AI bill</li>", "<li>Sem chave e sem conta de IA</li>"],
-    ["<li>AI changes screens and features for you</li>", "<li>A IA muda telas e funções por você</li>"],
-    ["<li>AI builds integrations with your tools</li>", "<li>A IA cria integrações com as suas ferramentas</li>"],
-    ["<li>AI answers your team on WhatsApp</li>", "<li>A IA responde sua equipe no WhatsApp</li>"],
-    ["Extra users US$5/month each above 20 · Extra storage US$1/month per 100 GB above 100 GB", "Usuário extra: US$5/mês cada, acima de 20 · Armazenamento extra: US$1/mês a cada 100 GB, acima de 100 GB"],
-
-    ["Questions, <span class=\"serif grad\">answered</span>", "Dúvidas <span class=\"serif grad\">respondidas</span>"],
-    ["What if my industry isn't listed?", "E se o meu setor não estiver na lista?"],
-    ["Describe what you do and how your projects flow. The AI adapts phases, activities and fields to your business.", "Descreva o que você faz e como seus projetos andam. A IA adapta etapas, atividades e campos ao seu negócio."],
-    ["Do I need a website?", "Preciso ter um site?"],
-    ["No. Without one you pick your colors and upload your logo yourself. It takes a minute.", "Não. Sem site, você escolhe as cores e envia o logo. Leva um minuto."],
-    ["Can I use my own domain?", "Posso usar meu próprio domínio?"],
-    ["Your system starts at yourcompany.plummi.io. Custom domains are on the roadmap.", "Seu sistema começa em suaempresa.plummi.io. Domínio próprio está nos nossos planos."],
-    ["What happens after the trial?", "O que acontece depois do teste?"],
-    ["You're charged for the plan you chose, US$149 or US$199 per month. Cancel before the trial ends and you pay nothing.", "Você paga o plano escolhido, US$149 ou US$199 por mês. Se cancelar antes do fim do teste, não paga nada."],
-
-    ["Ready to<br><span class=\"serif grad\">take off?</span>", "Pronto para<br><span class=\"serif grad\">decolar?</span>"],
-    ["Your system, in your brand, in minutes.", "Seu sistema, com a sua marca, em minutos."],
-    ["<span>We build the wings, so you can fly.</span>", "<span>Construímos as asas para você voar.</span>"],
-
-    ["<small>Active projects</small>", "<small>Projetos ativos</small>"],
-    ["<small>Hours this week</small>", "<small>Horas na semana</small>"],
-    ["<small>Due in 7 days</small>", "<small>Entregas em 7 dias</small>"],
-    ["<small>Working now</small>", "<small>Trabalhando agora</small>"],
-    ["Brand film", "Filme de marca"],
-    ["Office fit-out", "Reforma do escritório"],
-    ["<b>Projects</b><em>+ New project</em>", "<b>Projetos</b><em>+ Novo projeto</em>"],
-    ["<th>Project</th><th>Client</th><th>Phase</th><th>Progress</th><th>Due</th>", "<th>Projeto</th><th>Cliente</th><th>Etapa</th><th>Andamento</th><th>Entrega</th>"],
-    ["<td>Design development</td>", "<td>Anteprojeto</td>"],
-    ["<td>Editing</td>", "<td>Edição</td>"],
-    ["<td>Construction docs</td>", "<td>Projeto executivo</td>"],
-    ["<td>Product launch event</td>", "<td>Evento de lançamento</td>"],
-    ["<td>Pre-production</td>", "<td>Pré-produção</td>"],
-    ["Beach house", "Casa de praia"],
-    ["<td>Delivered</td>", "<td>Entregue</td>"],
-    [">Dec 18<", ">18 dez<"],
-    [">Late 2d<", ">Atrasado 2d<"],
-    [">Jan 09<", ">09 jan<"],
-    [">Feb 02<", ">02 fev<"],
-    [">Done<", ">Concluído<"],
-    ["<b>Time tracking</b><em>This week</em>", "<b>Horas</b><em>Esta semana</em>"],
-    ["<small>Your timer · Riverside House</small>", "<small>Seu cronômetro · Riverside House</small>"],
-    ["<button id=\"tg\">Stop</button>", "<button id=\"tg\">Parar</button>"],
-    ["b.textContent=run?'Stop':'Start'", "b.textContent=run?'Parar':'Iniciar'"],
-    ["<small>Hours by person</small>", "<small>Horas por pessoa</small>"],
-    ["<th>Today</th><th>Project</th><th>Activity</th><th>Time</th>", "<th>Hoje</th><th>Projeto</th><th>Atividade</th><th>Tempo</th>"],
-    ["<td>3D renders</td>", "<td>Renders 3D</td>"],
-    ["<td>Color grading</td>", "<td>Correção de cor</td>"],
-    ["<b>December 2026</b><em>Deliveries</em>", "<b>Dezembro de 2026</b><em>Entregas</em>"],
-    ["['Mon','Tue','Wed','Thu','Fri','Sat','Sun']", "['Seg','Ter','Qua','Qui','Sex','Sáb','Dom']"],
-    ["4:'Filme de marca v1',9:'Atlas review',11:'Late: color pass',15:'Launch deck',18:'Riverside final',22:'Atlas permits'", "4:'Filme de marca v1',9:'Revisão Atlas',11:'Atrasado: cor',15:'Apresentação',18:'Riverside final',22:'Alvarás Atlas'"],
-    ["<b>Files · Riverside House</b><em>Upload</em>", "<b>Arquivos · Riverside House</b><em>Enviar</em>"],
-    ["Living room v3.jpg", "Sala v3.jpg"],
-    ["Facade night.jpg", "Fachada noite.jpg"],
-    ["Walkthrough.mp4", "Tour.mp4"],
-    ["Floor plan.pdf", "Planta baixa.pdf"],
-    ["Kitchen v2.jpg", "Cozinha v2.jpg"],
-    ["Materials.pdf", "Materiais.pdf"],
-    ["Site photos.zip", "Fotos da obra.zip"],
-    ["<small>Video · ", "<small>Vídeo · "],
-    ["<small>Drawing · ", "<small>Desenho · "],
-    ["<small>Document · ", "<small>Documento · "],
-    ["<small>Archive · ", "<small>Arquivo · "],
-    ["<b>Clients</b><em>Portal links</em>", "<b>Clientes</b><em>Links do portal</em>"],
-    [" · 2 approvals pending", " · 2 aprovações pendentes"],
-    [" · cut v2 sent", " · corte v2 enviado"],
-    [" · drawings approved", " · desenhos aprovados"],
-    ["Launch event · moodboard shared", "Evento de lançamento · moodboard compartilhado"],
-    [" · project delivered", " · projeto entregue"],
-    ["New · brief received", "Novo · briefing recebido"],
-    [">Waiting<", ">Aguardando<"],
-    [">Changes<", ">Ajustes<"],
-    [">Approved<", ">Aprovado<"],
-    [">New<", ">Novo<"]
+    [
+      "<html lang=\"en\">",
+      "<html lang=\"pt-BR\">"
+    ],
+    [
+      "<title>Plummi · We build the wings, so you can fly</title>",
+      "<title>Plummi · Construímos as asas para você voar</title>"
+    ],
+    [
+      "<script>(function(){var p;try{p=localStorage.getItem('plummi-lang')}catch(e){}var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='pt'||(!p&&/^pt\\b/i.test(n)))location.replace('pt/'+location.hash)})()</script>",
+      "<script>(function(){var p;try{p=localStorage.getItem('plummi-lang')}catch(e){}if(p==='en')location.replace('../'+location.hash)})()</script>"
+    ],
+    [
+      "<link rel=\"canonical\" href=\"https://plummi.io/\">",
+      "<link rel=\"canonical\" href=\"https://plummi.io/pt/\">"
+    ],
+    [
+      "href=\"icone-plummi.svg\"",
+      "href=\"../icone-plummi.svg\""
+    ],
+    [
+      "src=\"logo-plummi.svg\"",
+      "src=\"../logo-plummi.svg\""
+    ],
+    [
+      "<div class=\"lang\" role=\"navigation\" aria-label=\"Language\"><a href=\"./\" hreflang=\"en\" lang=\"en\" aria-current=\"page\"",
+      "<div class=\"lang\" role=\"navigation\" aria-label=\"Idioma\"><a href=\"../\" hreflang=\"en\" lang=\"en\""
+    ],
+    [
+      "<a href=\"pt/\" hreflang=\"pt-BR\" lang=\"pt-BR\"",
+      "<a href=\"./\" hreflang=\"pt-BR\" lang=\"pt-BR\" aria-current=\"page\""
+    ],
+    [
+      ">How it works</a>",
+      ">Como funciona</a>"
+    ],
+    [
+      ">Features</a>",
+      ">Recursos</a>"
+    ],
+    [
+      ">Pricing</a>",
+      ">Preços</a>"
+    ],
+    [
+      ">FAQ</a>",
+      ">Dúvidas</a>"
+    ],
+    [
+      ">Get started</a>",
+      ">Começar</a>"
+    ],
+    [
+      "<b>NEW</b>Custom business software, built by AI",
+      "<b>NOVO</b>Sistemas de gestão sob medida, criados por IA"
+    ],
+    [
+      "<h1>We build the wings,<br><span class=\"serif grad\">so you can fly.</span></h1>",
+      "<h1>Construímos as asas,<br><span class=\"serif grad\">para você voar.</span></h1>"
+    ],
+    [
+      "Share your website and tell us what your company does. Plummi builds your management system, in your brand and on your own address, in minutes.",
+      "Mostre seu site e conte o que sua empresa faz. O Plummi cria seu sistema de gestão, com a sua marca e no seu próprio endereço, em minutos."
+    ],
+    [
+      "Build my system →",
+      "Criar meu sistema →"
+    ],
+    [
+      "See how it works",
+      "Veja como funciona"
+    ],
+    [
+      "14-day free trial · From US$149/month · Cancel anytime",
+      "14 dias grátis · A partir de US$149/mês · Cancele quando quiser"
+    ],
+    [
+      "data-v=\"overview\">Overview<",
+      "data-v=\"overview\">Visão geral<"
+    ],
+    [
+      "data-v=\"projects\">Projects<",
+      "data-v=\"projects\">Projetos<"
+    ],
+    [
+      "data-v=\"time\">Time tracking<",
+      "data-v=\"time\">Horas<"
+    ],
+    [
+      "data-v=\"calendar\">Calendar<",
+      "data-v=\"calendar\">Calendário<"
+    ],
+    [
+      "data-v=\"files\">Files<",
+      "data-v=\"files\">Arquivos<"
+    ],
+    [
+      "data-v=\"clients\">Clients<",
+      "data-v=\"clients\">Clientes<"
+    ],
+    [
+      "<span>Architecture & interiors</span>",
+      "<span>Arquitetura e interiores</span>"
+    ],
+    [
+      "<span>Film & post-production</span>",
+      "<span>Cinema e pós-produção</span>"
+    ],
+    [
+      "<span>Design studios</span>",
+      "<span>Estúdios de design</span>"
+    ],
+    [
+      "<span>Engineering</span>",
+      "<span>Engenharia</span>"
+    ],
+    [
+      "<span>Creative agencies</span>",
+      "<span>Agências criativas</span>"
+    ],
+    [
+      "<span>Events</span>",
+      "<span>Eventos</span>"
+    ],
+    [
+      "From sign-up to <span class=\"serif grad\">liftoff</span> in three steps",
+      "Do cadastro à <span class=\"serif grad\">decolagem</span> em três passos"
+    ],
+    [
+      "No setup project, no consultants. You describe the business, Plummi does the rest.",
+      "Sem projeto de implantação e sem consultoria. Você descreve o negócio e o Plummi faz o resto."
+    ],
+    [
+      "01 / Account",
+      "01 / Conta"
+    ],
+    [
+      "<h3>Create your account</h3>",
+      "<h3>Crie sua conta</h3>"
+    ],
+    [
+      "Add your email and card. You won't be charged during the 14-day trial.",
+      "Informe seu e-mail e cartão. Nada é cobrado durante os 14 dias de teste."
+    ],
+    [
+      "02 / Brief",
+      "02 / Briefing"
+    ],
+    [
+      "<h3>Tell us about your business</h3>",
+      "<h3>Conte sobre o seu negócio</h3>"
+    ],
+    [
+      "Share your website. We read your logo, colors and fonts, and AI shapes the workflow to your industry.",
+      "Mostre seu site. A gente lê seu logo, suas cores e fontes, e a IA adapta o fluxo de trabalho ao seu setor."
+    ],
+    [
+      "03 / Fly",
+      "03 / Voe"
+    ],
+    [
+      "<h3>Go live</h3>",
+      "<h3>No ar</h3>"
+    ],
+    [
+      "Your system runs at <em>yourcompany.plummi.io</em>. Invite your team and refine anything by asking the AI.",
+      "Seu sistema roda em <em>suaempresa.plummi.io</em>. Convide sua equipe e ajuste o que quiser pedindo à IA."
+    ],
+    [
+      "Everything a project team needs. <span class=\"serif grad\">Nothing it doesn't.</span>",
+      "Tudo o que uma equipe de projetos precisa. <span class=\"serif grad\">Nada além disso.</span>"
+    ],
+    [
+      "Built around how studios, agencies and offices actually deliver work.",
+      "Feito em torno de como estúdios, agências e escritórios entregam trabalho de verdade."
+    ],
+    [
+      "<span class=\"mono\">Time tracking</span>",
+      "<span class=\"mono\">Controle de horas</span>"
+    ],
+    [
+      "One click to start. Always know who's on what.",
+      "Um clique para começar. Saiba sempre quem está em quê."
+    ],
+    [
+      "Live hours by person, project and activity, without spreadsheets at the end of the month.",
+      "Horas em tempo real por pessoa, projeto e atividade, sem planilha no fim do mês."
+    ],
+    [
+      "<span class=\"mono\">Setup time</span>",
+      "<span class=\"mono\">Implantação</span>"
+    ],
+    [
+      "From brief to a live system.",
+      "Do briefing ao sistema no ar."
+    ],
+    [
+      "<span class=\"mono\">Deadlines</span>",
+      "<span class=\"mono\">Prazos</span>"
+    ],
+    [
+      "<h3>Progress & delivery calendar</h3>",
+      "<h3>Andamento e calendário de entregas</h3>"
+    ],
+    [
+      "Phases, progress and due dates. Late items surface on their own.",
+      "Etapas, andamento e datas de entrega. O que está atrasado aparece sozinho."
+    ],
+    [
+      "<span class=\"mono\">Clients</span>",
+      "<span class=\"mono\">Clientes</span>"
+    ],
+    [
+      "<h3>Client portal</h3>",
+      "<h3>Portal do cliente</h3>"
+    ],
+    [
+      "A private link per project. Clients follow along and approve changes.",
+      "Um link privado por projeto. O cliente acompanha e aprova as alterações."
+    ],
+    [
+      "<span class=\"mono\">Files</span>",
+      "<span class=\"mono\">Arquivos</span>"
+    ],
+    [
+      "<h3>Files & media</h3>",
+      "<h3>Arquivos e mídia</h3>"
+    ],
+    [
+      "Renders, PDFs, stills and cuts, organized by project.",
+      "Renders, PDFs, fotos e cortes, organizados por projeto."
+    ],
+    [
+      "<h3>Your team works from WhatsApp</h3>",
+      "<h3>Sua equipe trabalha pelo WhatsApp</h3>"
+    ],
+    [
+      "Clock in, create projects and check deadlines by sending a message.",
+      "Bata o ponto, crie projetos e consulte prazos mandando uma mensagem."
+    ],
+    [
+      "<span class=\"mono\">AI</span>",
+      "<span class=\"mono\">IA</span>"
+    ],
+    [
+      "<h3>Change anything by asking</h3>",
+      "<h3>Mude o que quiser só pedindo</h3>"
+    ],
+    [
+      "New screens, fields and integrations. Preview, approve, publish.",
+      "Novas telas, campos e integrações. Veja a prévia, aprove e publique."
+    ],
+    [
+      "“Add a budget column”",
+      "“Adicione uma coluna de orçamento”"
+    ],
+    [
+      "“Connect to our CRM”",
+      "“Conecte ao nosso CRM”"
+    ],
+    [
+      "“Weekly report by email”",
+      "“Relatório semanal por e-mail”"
+    ],
+    [
+      "<span class=\"mono\">Yours alone</span>",
+      "<span class=\"mono\">Só seu</span>"
+    ],
+    [
+      "Your own server, database and <span class=\"serif grad\">address</span>",
+      "Servidor, banco de dados e <span class=\"serif grad\">endereço</span> só seus"
+    ],
+    [
+      "Every company gets dedicated infrastructure. Nothing is shared with other customers: your data stays isolated and your system runs at its own speed.",
+      "Cada empresa tem infraestrutura dedicada. Nada é compartilhado com outros clientes: seus dados ficam isolados e seu sistema roda no próprio ritmo."
+    ],
+    [
+      "<b>Dedicated cloud server</b>",
+      "<b>Servidor dedicado na nuvem</b>"
+    ],
+    [
+      "<b>Private database</b>",
+      "<b>Banco de dados privado</b>"
+    ],
+    [
+      "isolated · backed up · encrypted",
+      "isolado · com backup · criptografado"
+    ],
+    [
+      "<b>yourcompany.plummi.io</b>",
+      "<b>suaempresa.plummi.io</b>"
+    ],
+    [
+      "<b>Email from your brand</b>",
+      "<b>E-mail com a sua marca</b>"
+    ],
+    [
+      "invites & notices",
+      "convites e avisos"
+    ],
+    [
+      "Two plans. <span class=\"serif grad\">Everything included.</span>",
+      "Dois planos. <span class=\"serif grad\">Tudo incluído.</span>"
+    ],
+    [
+      "20 users included in both. 14 days free, cancel anytime.",
+      "20 usuários incluídos nos dois. 14 dias grátis, cancele quando quiser."
+    ],
+    [
+      "<small> /month</small>",
+      "<small> /mês</small>"
+    ],
+    [
+      "Bring your own AI key",
+      "Use sua própria chave de IA"
+    ],
+    [
+      ">20 users included</b>",
+      ">20 usuários incluídos</b>"
+    ],
+    [
+      "<li>Unlimited projects</li>",
+      "<li>Projetos ilimitados</li>"
+    ],
+    [
+      "<li>Client portal and approvals</li>",
+      "<li>Portal do cliente e aprovações</li>"
+    ],
+    [
+      "<li>Your brand and subdomain</li>",
+      "<li>Sua marca e seu subdomínio</li>"
+    ],
+    [
+      "<li>Dedicated server and database</li>",
+      "<li>Servidor e banco de dados dedicados</li>"
+    ],
+    [
+      "<li>WhatsApp for your whole team</li>",
+      "<li>WhatsApp para toda a equipe</li>"
+    ],
+    [
+      "<li>100 GB of storage</li>",
+      "<li>100 GB de armazenamento</li>"
+    ],
+    [
+      "<li>AI customization with your own key</li>",
+      "<li>Personalização por IA com a sua chave</li>"
+    ],
+    [
+      "Start free trial",
+      "Começar teste grátis"
+    ],
+    [
+      "<small>MOST COMPLETE</small>",
+      "<small>MAIS COMPLETO</small>"
+    ],
+    [
+      "Plummi's AI included",
+      "IA do Plummi incluída"
+    ],
+    [
+      "<li>Everything in Plummi</li>",
+      "<li>Tudo do plano Plummi</li>"
+    ],
+    [
+      "<li>No key, no AI bill</li>",
+      "<li>Sem chave e sem conta de IA</li>"
+    ],
+    [
+      "<li>AI changes screens and features for you</li>",
+      "<li>A IA muda telas e funções por você</li>"
+    ],
+    [
+      "<li>AI builds integrations with your tools</li>",
+      "<li>A IA cria integrações com as suas ferramentas</li>"
+    ],
+    [
+      "<li>AI answers your team on WhatsApp</li>",
+      "<li>A IA responde sua equipe no WhatsApp</li>"
+    ],
+    [
+      "Extra users US$5/month each above 20 · Extra storage US$1/month per 100 GB above 100 GB",
+      "Usuário extra: US$5/mês cada, acima de 20 · Armazenamento extra: US$1/mês a cada 100 GB, acima de 100 GB"
+    ],
+    [
+      "Questions, <span class=\"serif grad\">answered</span>",
+      "Dúvidas <span class=\"serif grad\">respondidas</span>"
+    ],
+    [
+      "What if my industry isn't listed?",
+      "E se o meu setor não estiver na lista?"
+    ],
+    [
+      "Describe what you do and how your projects flow. The AI adapts phases, activities and fields to your business.",
+      "Descreva o que você faz e como seus projetos andam. A IA adapta etapas, atividades e campos ao seu negócio."
+    ],
+    [
+      "Do I need a website?",
+      "Preciso ter um site?"
+    ],
+    [
+      "No. Without one you pick your colors and upload your logo yourself. It takes a minute.",
+      "Não. Sem site, você escolhe as cores e envia o logo. Leva um minuto."
+    ],
+    [
+      "Can I use my own domain?",
+      "Posso usar meu próprio domínio?"
+    ],
+    [
+      "Your system starts at yourcompany.plummi.io. Custom domains are on the roadmap.",
+      "Seu sistema começa em suaempresa.plummi.io. Domínio próprio está nos nossos planos."
+    ],
+    [
+      "What happens after the trial?",
+      "O que acontece depois do teste?"
+    ],
+    [
+      "You're charged for the plan you chose, US$149 or US$199 per month. Cancel before the trial ends and you pay nothing.",
+      "Você paga o plano escolhido, US$149 ou US$199 por mês. Se cancelar antes do fim do teste, não paga nada."
+    ],
+    [
+      "Ready to<br><span class=\"serif grad\">take off?</span>",
+      "Pronto para<br><span class=\"serif grad\">decolar?</span>"
+    ],
+    [
+      "Your system, in your brand, in minutes.",
+      "Seu sistema, com a sua marca, em minutos."
+    ],
+    [
+      "<span>We build the wings, so you can fly.</span>",
+      "<span>Construímos as asas para você voar.</span>"
+    ],
+    [
+      "<small>Active projects</small>",
+      "<small>Projetos ativos</small>"
+    ],
+    [
+      "<small>Hours this week</small>",
+      "<small>Horas na semana</small>"
+    ],
+    [
+      "<small>Due in 7 days</small>",
+      "<small>Entregas em 7 dias</small>"
+    ],
+    [
+      "<small>Working now</small>",
+      "<small>Trabalhando agora</small>"
+    ],
+    [
+      "Brand film",
+      "Filme de marca"
+    ],
+    [
+      "Office fit-out",
+      "Reforma do escritório"
+    ],
+    [
+      "<b>Projects</b><em>+ New project</em>",
+      "<b>Projetos</b><em>+ Novo projeto</em>"
+    ],
+    [
+      "<th>Project</th><th>Client</th><th>Phase</th><th>Progress</th><th>Due</th>",
+      "<th>Projeto</th><th>Cliente</th><th>Etapa</th><th>Andamento</th><th>Entrega</th>"
+    ],
+    [
+      "<td>Design development</td>",
+      "<td>Anteprojeto</td>"
+    ],
+    [
+      "<td>Editing</td>",
+      "<td>Edição</td>"
+    ],
+    [
+      "<td>Construction docs</td>",
+      "<td>Projeto executivo</td>"
+    ],
+    [
+      "<td>Product launch event</td>",
+      "<td>Evento de lançamento</td>"
+    ],
+    [
+      "<td>Pre-production</td>",
+      "<td>Pré-produção</td>"
+    ],
+    [
+      "Beach house",
+      "Casa de praia"
+    ],
+    [
+      "<td>Delivered</td>",
+      "<td>Entregue</td>"
+    ],
+    [
+      ">Dec 18<",
+      ">18 dez<"
+    ],
+    [
+      ">Late 2d<",
+      ">Atrasado 2d<"
+    ],
+    [
+      ">Jan 09<",
+      ">09 jan<"
+    ],
+    [
+      ">Feb 02<",
+      ">02 fev<"
+    ],
+    [
+      ">Done<",
+      ">Concluído<"
+    ],
+    [
+      "<b>Time tracking</b><em>This week</em>",
+      "<b>Horas</b><em>Esta semana</em>"
+    ],
+    [
+      "<small>Your timer · Riverside House</small>",
+      "<small>Seu cronômetro · Riverside House</small>"
+    ],
+    [
+      "<button id=\"tg\">Stop</button>",
+      "<button id=\"tg\">Parar</button>"
+    ],
+    [
+      "b.textContent=run?'Stop':'Start'",
+      "b.textContent=run?'Parar':'Iniciar'"
+    ],
+    [
+      "<small>Hours by person</small>",
+      "<small>Horas por pessoa</small>"
+    ],
+    [
+      "<th>Today</th><th>Project</th><th>Activity</th><th>Time</th>",
+      "<th>Hoje</th><th>Projeto</th><th>Atividade</th><th>Tempo</th>"
+    ],
+    [
+      "<td>3D renders</td>",
+      "<td>Renders 3D</td>"
+    ],
+    [
+      "<td>Color grading</td>",
+      "<td>Correção de cor</td>"
+    ],
+    [
+      "<b>December 2026</b><em>Deliveries</em>",
+      "<b>Dezembro de 2026</b><em>Entregas</em>"
+    ],
+    [
+      "['Mon','Tue','Wed','Thu','Fri','Sat','Sun']",
+      "['Seg','Ter','Qua','Qui','Sex','Sáb','Dom']"
+    ],
+    [
+      "4:'Filme de marca v1',9:'Atlas review',11:'Late: color pass',15:'Launch deck',18:'Riverside final',22:'Atlas permits'",
+      "4:'Filme de marca v1',9:'Revisão Atlas',11:'Atrasado: cor',15:'Apresentação',18:'Riverside final',22:'Alvarás Atlas'"
+    ],
+    [
+      "<b>Files · Riverside House</b><em>Upload</em>",
+      "<b>Arquivos · Riverside House</b><em>Enviar</em>"
+    ],
+    [
+      "Living room v3.jpg",
+      "Sala v3.jpg"
+    ],
+    [
+      "Facade night.jpg",
+      "Fachada noite.jpg"
+    ],
+    [
+      "Walkthrough.mp4",
+      "Tour.mp4"
+    ],
+    [
+      "Floor plan.pdf",
+      "Planta baixa.pdf"
+    ],
+    [
+      "Kitchen v2.jpg",
+      "Cozinha v2.jpg"
+    ],
+    [
+      "Materials.pdf",
+      "Materiais.pdf"
+    ],
+    [
+      "Site photos.zip",
+      "Fotos da obra.zip"
+    ],
+    [
+      "<small>Video · ",
+      "<small>Vídeo · "
+    ],
+    [
+      "<small>Drawing · ",
+      "<small>Desenho · "
+    ],
+    [
+      "<small>Document · ",
+      "<small>Documento · "
+    ],
+    [
+      "<small>Archive · ",
+      "<small>Arquivo · "
+    ],
+    [
+      "<b>Clients</b><em>Portal links</em>",
+      "<b>Clientes</b><em>Links do portal</em>"
+    ],
+    [
+      " · 2 approvals pending",
+      " · 2 aprovações pendentes"
+    ],
+    [
+      " · cut v2 sent",
+      " · corte v2 enviado"
+    ],
+    [
+      " · drawings approved",
+      " · desenhos aprovados"
+    ],
+    [
+      "Launch event · moodboard shared",
+      "Evento de lançamento · moodboard compartilhado"
+    ],
+    [
+      " · project delivered",
+      " · projeto entregue"
+    ],
+    [
+      "New · brief received",
+      "Novo · briefing recebido"
+    ],
+    [
+      ">Waiting<",
+      ">Aguardando<"
+    ],
+    [
+      ">Changes<",
+      ">Ajustes<"
+    ],
+    [
+      ">Approved<",
+      ">Aprovado<"
+    ],
+    [
+      ">New<",
+      ">Novo<"
+    ],
+    [
+      "&lang=en\"",
+      "&lang=pt\""
+    ]
   ]
 }
