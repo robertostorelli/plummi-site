@@ -48,7 +48,7 @@
     ["Share your website. We read your logo, colors and fonts, and AI shapes the workflow to your industry.", "Mostre seu site. A gente lê seu logo, suas cores e fontes, e a IA adapta o fluxo de trabalho ao seu setor."],
     ["03 / Fly", "03 / Voe"],
     ["<h3>Go live</h3>", "<h3>No ar</h3>"],
-    ["Your system runs at <em>yourcompany.plummi.app</em>. Invite your team and refine anything by asking the AI.", "Seu sistema roda em <em>suaempresa.plummi.app</em>. Convide sua equipe e ajuste o que quiser pedindo à IA."],
+    ["Your system runs at <em>yourcompany.plummi.io</em>. Invite your team and refine anything by asking the AI.", "Seu sistema roda em <em>suaempresa.plummi.io</em>. Convide sua equipe e ajuste o que quiser pedindo à IA."],
 
     ["Everything a project team needs. <span class=\"serif grad\">Nothing it doesn't.</span>", "Tudo o que uma equipe de projetos precisa. <span class=\"serif grad\">Nada além disso.</span>"],
     ["Built around how studios, agencies and offices actually deliver work.", "Feito em torno de como estúdios, agências e escritórios entregam trabalho de verdade."],
@@ -81,7 +81,7 @@
     ["<b>Dedicated cloud server</b>", "<b>Servidor dedicado na nuvem</b>"],
     ["<b>Private database</b>", "<b>Banco de dados privado</b>"],
     ["isolated · backed up · encrypted", "isolado · com backup · criptografado"],
-    ["<b>yourcompany.plummi.app</b>", "<b>suaempresa.plummi.app</b>"],
+    ["<b>yourcompany.plummi.io</b>", "<b>suaempresa.plummi.io</b>"],
     ["<b>Email from your brand</b>", "<b>E-mail com a sua marca</b>"],
     ["invites & notices", "convites e avisos"],
 
@@ -113,7 +113,7 @@
     ["Do I need a website?", "Preciso ter um site?"],
     ["No. Without one you pick your colors and upload your logo yourself. It takes a minute.", "Não. Sem site, você escolhe as cores e envia o logo. Leva um minuto."],
     ["Can I use my own domain?", "Posso usar meu próprio domínio?"],
-    ["Your system starts at yourcompany.plummi.app. Custom domains are on the roadmap.", "Seu sistema começa em suaempresa.plummi.app. Domínio próprio está nos nossos planos."],
+    ["Your system starts at yourcompany.plummi.io. Custom domains are on the roadmap.", "Seu sistema começa em suaempresa.plummi.io. Domínio próprio está nos nossos planos."],
     ["What happens after the trial?", "O que acontece depois do teste?"],
     ["You're charged for the plan you chose, US$149 or US$199 per month. Cancel before the trial ends and you pay nothing.", "Você paga o plano escolhido, US$149 ou US$199 por mês. Se cancelar antes do fim do teste, não paga nada."],
 
