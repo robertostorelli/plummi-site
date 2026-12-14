@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plummi · We build the wings, so you can fly</title>
+<script>(function(){var p;try{p=localStorage.getItem('plummi-lang')}catch(e){}var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='pt'||(!p&&/^pt\b/i.test(n)))location.replace('pt/'+location.hash)})()</script>
+<link rel="canonical" href="https://plummi.io/">
+<link rel="alternate" hreflang="en" href="https://plummi.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://plummi.io/pt/">
+<link rel="alternate" hreflang="x-default" href="https://plummi.io/">
 <link rel="icon" href="icone-plummi.svg">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -28,6 +33,9 @@ nav .lk{display:flex;gap:28px;font-size:14px;color:var(--mut)}nav .lk a:hover{co
 .b.p{background:var(--txt);color:var(--bg)}.b.p:hover{background:#163A5C;box-shadow:0 0 0 4px rgba(93,214,245,.25)}
 .b.o{border:1px solid var(--line);background:#fff}.b.o:hover{border-color:rgba(11,27,43,.25)}
 .b.lg{padding:14px 22px;font-size:15px}
+.lang{display:flex;gap:2px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:3px;background:#fff;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em}
+.lang a{padding:6px 8px;border-radius:7px;color:var(--mut)}.lang a:hover{color:var(--txt)}
+.lang a[aria-current]{background:var(--txt);color:var(--bg)}
 /* hero */
 .hero{text-align:center;padding:90px 0 40px}
 .pill{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;color:var(--mut)}
@@ -155,7 +163,7 @@ footer img{height:34px}
 <div class="w">
   <nav><a href="./"><img src="logo-plummi.svg" alt="Plummi"></a>
     <div class="lk"><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
-    <div style="display:flex;gap:10px"><a class="b p" href="#pricing">Get started</a></div></nav>
+    <div style="display:flex;gap:10px;align-items:center"><div class="lang" role="navigation" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="page" onclick="try{localStorage.setItem('plummi-lang','en')}catch(e){}">EN</a><a href="pt/" hreflang="pt-BR" lang="pt-BR" onclick="try{localStorage.setItem('plummi-lang','pt')}catch(e){}">PT</a></div><a class="b p" href="#pricing">Get started</a></div></nav>
 
   <section class="hero">
     <span class="pill"><b>NEW</b>Custom business software, built by AI</span>
