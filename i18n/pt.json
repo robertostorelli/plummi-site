@@ -2,6 +2,10 @@
   "_como_usar": "Pares [inglês, português] aplicados em ordem sobre o index.html para gerar pt/index.html. Cada texto em inglês precisa existir no index.html; se o inglês mudar, atualize o par e rode: node scripts/traduzir.mjs",
   "pares": [
     [
+      "<span class=\"mono\">Team</span>",
+      "<span class=\"mono\">Equipe</span>"
+    ],
+    [
       "<span class=\"lg\"><a href=\"terms\">Terms of Service</a> · <a href=\"privacy\">Privacy Policy</a> · <a href=\"acceptable-use\">Acceptable Use</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>",
       "<span class=\"lg\"><a href=\"../termos\">Termos de Uso</a> · <a href=\"../privacidade\">Política de Privacidade</a> · <a href=\"../uso-aceitavel\">Uso Aceitável</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>"
     ],
@@ -238,12 +242,12 @@
       "Renders, PDFs, fotos e cortes, organizados por projeto."
     ],
     [
-      "<h3>Your team works from WhatsApp</h3>",
-      "<h3>Sua equipe trabalha pelo WhatsApp</h3>"
+      "<h3>Your team, with the right access</h3>",
+      "<h3>Sua equipe, com o acesso certo</h3>"
     ],
     [
-      "Clock in, create projects and check deadlines by sending a message.",
-      "Bata o ponto, crie projetos e consulte prazos mandando uma mensagem."
+      "Invite people by email. Administrators, managers and team members each see what they need.",
+      "Convide as pessoas por e-mail. Administradores, gestores e equipe veem só o que precisam."
     ],
     [
       "<span class=\"mono\">AI · Coming soon</span>",
@@ -342,8 +346,8 @@
       "<li>Servidor e banco de dados dedicados</li>"
     ],
     [
-      "<li>WhatsApp for your whole team</li>",
-      "<li>WhatsApp para toda a equipe</li>"
+      "<li>Team roles and email invites</li>",
+      "<li>Perfis de acesso e convites por e-mail</li>"
     ],
     [
       "<li>100 GB of storage</li>",
@@ -382,8 +386,8 @@
       "<li>A IA cria integrações com as suas ferramentas (em breve)</li>"
     ],
     [
-      "<li>AI answers your team on WhatsApp</li>",
-      "<li>A IA responde sua equipe no WhatsApp</li>"
+      "<li>AI assistant for your whole team</li>",
+      "<li>Assistente de IA para toda a equipe</li>"
     ],
     [
       "Extra users US$5/month each above 20 · Extra storage US$1/month per 100 GB above 100 GB",
