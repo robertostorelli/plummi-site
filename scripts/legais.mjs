@@ -12,17 +12,21 @@ import { fileURLToPath } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 
+// Dados confirmados pelo Roberto em 15/12/2026 (empresa inglesa; não tem CNPJ).
 const EMPRESA = {
-  nome: null,       // razão social da I-LAND (pendente)
-  registro: null,   // número de registro da empresa (pendente)
-  endereco: null,   // endereço da sede (pendente)
-  lei: null,        // lei aplicável e foro (pendente)
+  nome: 'I-LAND GLOBAL DIGITAL SERVICES LTD',
+  registro: { en: 'company number 14230978 (England and Wales)', pt: 'company number 14230978 (Inglaterra e País de Gales)' },
+  endereco: { en: '71–75 Shelton Street, Covent Garden, London WC2H 9JQ, United Kingdom', pt: '71–75 Shelton Street, Covent Garden, Londres WC2H 9JQ, Reino Unido' },
+  lei: {
+    en: 'the laws of England and Wales, and the courts of England and Wales have jurisdiction, without prejudice to mandatory consumer protection rights in your country',
+    pt: 'as leis da Inglaterra e do País de Gales, com foro nos tribunais da Inglaterra e do País de Gales, sem prejuízo dos direitos obrigatórios de proteção ao consumidor do seu país',
+  },
 };
 const SUPORTE = 'support@plummi.io';
 const ATUALIZADO = { en: 'December 15, 2026', pt: '15 de dezembro de 2026' };
 
 const pendente = { en: (o) => `[${o} — pending]`, pt: (o) => `[${o} — a definir]` };
-const campo = (lang, valor, rotuloEn, rotuloPt) => valor ?? pendente[lang](lang === 'en' ? rotuloEn : rotuloPt);
+const campo = (lang, valor, rotuloEn, rotuloPt) => (valor && typeof valor === 'object' ? valor[lang] : valor) ?? pendente[lang](lang === 'en' ? rotuloEn : rotuloPt);
 const empresa = (lang) => campo(lang, EMPRESA.nome, 'I-LAND legal name', 'razão social da I-LAND');
 const registro = (lang) => campo(lang, EMPRESA.registro, 'company registration number', 'número de registro');
 const endereco = (lang) => campo(lang, EMPRESA.endereco, 'registered address', 'endereço da sede');
@@ -42,7 +46,7 @@ function corpo(pagina) {
   const L = PAGINAS[pagina].lang;
   const emp = empresa(L);
   if (pagina === 'terms') return `
-<p>These Terms of Service ("Terms") govern your use of Plummi, including the website plummi.io, the account area at app.plummi.io and each business system we create for you at <i>yourname</i>.plummi.io (together, the "Service"). Plummi is operated by ${emp}, registration number ${registro(L)}, ${endereco(L)} ("we", "us"). By creating an account or using the Service you agree to these Terms.</p>
+<p>These Terms of Service ("Terms") govern your use of Plummi, including the website plummi.io, the account area at app.plummi.io and each business system we create for you at <i>yourname</i>.plummi.io (together, the "Service"). Plummi is operated by ${emp}, ${registro(L)}, registered at ${endereco(L)} ("we", "us"). By creating an account or using the Service you agree to these Terms.</p>
 <h2>1. The Service</h2>
 <p>Plummi creates and runs a dedicated business management system for each customer: projects with phases and deadlines, time tracking, calendar and deliveries, team management, client links and reports. Plans may include an AI assistant that answers questions about your own data; AI customization of screens and integrations is coming soon. Each system runs on its own subdomain with its own database.</p>
 <h2>2. Accounts</h2>
@@ -74,7 +78,7 @@ function corpo(pagina) {
 <p>Questions about these Terms: ${email}.</p>`;
 
   if (pagina === 'termos') return `
-<p>Estes Termos de Uso ("Termos") regem o uso do Plummi, incluindo o site plummi.io, a área da conta em app.plummi.io e cada sistema de gestão que criamos para você em <i>seunome</i>.plummi.io (juntos, o "Serviço"). O Plummi é operado por ${emp}, registro ${registro(L)}, ${endereco(L)} ("nós"). Ao criar uma conta ou usar o Serviço, você concorda com estes Termos.</p>
+<p>Estes Termos de Uso ("Termos") regem o uso do Plummi, incluindo o site plummi.io, a área da conta em app.plummi.io e cada sistema de gestão que criamos para você em <i>seunome</i>.plummi.io (juntos, o "Serviço"). O Plummi é operado por ${emp}, ${registro(L)}, com sede em ${endereco(L)} ("nós"). Ao criar uma conta ou usar o Serviço, você concorda com estes Termos.</p>
 <h2>1. O Serviço</h2>
 <p>O Plummi cria e opera um sistema de gestão próprio para cada cliente: projetos com etapas e prazos, registro de horas, calendário e entregas, equipe, links para clientes e relatórios. Os planos podem incluir um assistente de IA que responde perguntas sobre os seus próprios dados; a personalização de telas e integrações por IA chega em breve. Cada sistema roda no próprio subdomínio, com banco de dados próprio.</p>
 <h2>2. Contas</h2>
@@ -106,7 +110,7 @@ function corpo(pagina) {
 <p>Dúvidas sobre estes Termos: ${email}.</p>`;
 
   if (pagina === 'privacy') return `
-<p>This Privacy Policy explains how ${emp} ("we") handles personal data in Plummi (plummi.io, app.plummi.io and the customer systems at <i>name</i>.plummi.io). Contact: ${email}.</p>
+<p>This Privacy Policy explains how ${emp}, ${registro(L)}, ${endereco(L)} ("we"), handles personal data in Plummi (plummi.io, app.plummi.io and the customer systems at <i>name</i>.plummi.io). Contact: ${email}.</p>
 <h2>1. Roles</h2>
 <p>For account and billing data we are the controller. For the data our customers put into their own systems (for example their team, projects and clients), the customer is the controller and we process that data on their behalf, only to provide the Service.</p>
 <h2>2. Data we collect</h2>
@@ -136,7 +140,7 @@ function corpo(pagina) {
 <h2>6. Retention</h2>
 <p>Account data is kept while the account is active. When a system is deleted, it stays suspended for 30 days and its data is then permanently deleted. Usage and billing records are kept as long as needed for accounting and legal obligations.</p>
 <h2>7. Your rights</h2>
-<p>You can ask to access, correct, export or delete your personal data, or object to its use, by writing to ${email}. If your data is inside a customer's system, we will forward the request to that customer. You may also complain to your local data protection authority.</p>
+<p>You can ask to access, correct, export or delete your personal data, or object to its use, by writing to ${email}. If your data is inside a customer's system, we will forward the request to that customer. You may also complain to the UK Information Commissioner's Office (ICO) or to the data protection authority of your country.</p>
 <h2>8. Security</h2>
 <p>Each customer system has its own database and credentials. Connections use HTTPS, passwords are stored as hashes and secrets such as API keys are encrypted.</p>
 <h2>9. Children</h2>
@@ -145,7 +149,7 @@ function corpo(pagina) {
 <p>We will publish updates to this policy here with the date and notify account owners of material changes.</p>`;
 
   if (pagina === 'privacidade') return `
-<p>Esta Política de Privacidade explica como ${emp} ("nós") trata dados pessoais no Plummi (plummi.io, app.plummi.io e os sistemas dos clientes em <i>nome</i>.plummi.io). Contato: ${email}.</p>
+<p>Esta Política de Privacidade explica como ${emp}, ${registro(L)}, com sede em ${endereco(L)} ("nós"), trata dados pessoais no Plummi (plummi.io, app.plummi.io e os sistemas dos clientes em <i>nome</i>.plummi.io). Contato: ${email}.</p>
 <h2>1. Papéis</h2>
 <p>Para dados de conta e de cobrança, somos o controlador. Para os dados que os clientes colocam nos próprios sistemas (por exemplo, equipe, projetos e clientes deles), o cliente é o controlador e nós tratamos esses dados em nome dele, só para prestar o Serviço.</p>
 <h2>2. Dados que coletamos</h2>
@@ -175,7 +179,7 @@ function corpo(pagina) {
 <h2>6. Por quanto tempo guardamos</h2>
 <p>Os dados da conta ficam guardados enquanto ela estiver ativa. Quando um sistema é apagado, ele fica suspenso por 30 dias e depois os dados são apagados de forma definitiva. Registros de uso e de cobrança ficam o tempo necessário para obrigações contábeis e legais.</p>
 <h2>7. Seus direitos</h2>
-<p>Você pode pedir acesso, correção, exportação ou exclusão dos seus dados pessoais, ou se opor ao uso deles, escrevendo para ${email}. Se os seus dados estiverem no sistema de um cliente, encaminhamos o pedido a esse cliente. Você também pode reclamar à autoridade de proteção de dados do seu país (no Brasil, a ANPD).</p>
+<p>Você pode pedir acesso, correção, exportação ou exclusão dos seus dados pessoais, ou se opor ao uso deles, escrevendo para ${email}. Se os seus dados estiverem no sistema de um cliente, encaminhamos o pedido a esse cliente. Você também pode reclamar ao Information Commissioner's Office (ICO), a autoridade britânica de proteção de dados, ou à autoridade do seu país (no Brasil, a ANPD).</p>
 <h2>8. Segurança</h2>
 <p>Cada sistema de cliente tem banco de dados e credenciais próprios. As conexões usam HTTPS, as senhas ficam guardadas como hash e segredos como chaves de API ficam cifrados.</p>
 <h2>9. Menores de idade</h2>
@@ -256,7 +260,7 @@ footer a{color:var(--mut)}
 <h1>${titulo}</h1>
 <p class="d">${R.atualizado} ${ATUALIZADO[lang]}</p>
 ${corpo(nome).trim()}
-<footer><span>${links.map(([h, t]) => `<a href="${h}">${t}</a>`).join(' · ')}</span><span>${email}</span><span>© 2026 Plummi</span></footer>
+<footer><span>${links.map(([h, t]) => `<a href="${h}">${t}</a>`).join(' · ')}</span><span>${email}</span><span>© 2026 Plummi · ${EMPRESA.nome}</span></footer>
 </div></body>
 </html>
 `;

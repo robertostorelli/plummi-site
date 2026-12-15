@@ -20,7 +20,7 @@ const IGUAIS = new Set([
   'Plummi', 'Plummi + AI', 'acme', '.', 'WhatsApp', 'FAQ', 'US$149', 'US$199', '~2 min', '12', '164h', '3', '68%',
   '45%', '82%', '20%', '100%', 'Marina', 'Lucas', 'Rafael', 'Julia', 'Pedro', 'Riverside House',
   'Lima Group', 'Nordic Coffee', 'Atlas Law', 'Vela Tech', 'M. Costa', 'Studio Norte', '01:24:36',
-  '38h', '33h', '29h', '26h', '3h 10m', '2h 45m', 'Teaser 15s.mp4', 'EN', 'PT', 'HTTPS', '© 2026 Plummi', 'support@plummi.io',
+  '38h', '33h', '29h', '26h', '3h 10m', '2h 45m', 'Teaser 15s.mp4', 'EN', 'PT', 'HTTPS', '© 2026 Plummi', '© 2026 Plummi · I-LAND GLOBAL DIGITAL SERVICES LTD', 'support@plummi.io',
 ]);
 
 const erros = [];

@@ -19,6 +19,6 @@ Site público, servido pelo GitHub Pages. Aqui fica **só o site**: nada de back
 ## Páginas legais
 `terms.html`, `privacy.html` e `acceptable-use.html` (inglês) e `termos.html`, `privacidade.html` e `uso-aceitavel.html`
 (português) são geradas por `node scripts/legais.mjs`. **Não edite os .html à mão:** mude o texto no script e rode de novo.
-Os dados da empresa (razão social da I-LAND, registro, endereço e lei aplicável) ficam no objeto `EMPRESA` do script;
-enquanto estiverem vazios, as páginas mostram o campo entre colchetes. O rodapé do site liga para elas e para
+Os dados da empresa (I-LAND GLOBAL DIGITAL SERVICES LTD, company number 14230978, endereço em Londres e lei da
+Inglaterra e do País de Gales) ficam no objeto `EMPRESA` do script; um campo vazio aparece entre colchetes. O rodapé do site liga para elas e para
 support@plummi.io.
