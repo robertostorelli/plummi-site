@@ -15,3 +15,10 @@ Site público, servido pelo GitHub Pages. Aqui fica **só o site**: nada de back
 3. Rode `node scripts/traduzir.mjs`. Ele gera o `pt/index.html` e para com erro se algum texto
    em inglês do `pt.json` não existir mais, ou se sobrar texto sem tradução.
 4. Antes de enviar, `node scripts/traduzir.mjs --verificar` confere se o `pt/index.html` está em dia.
+
+## Páginas legais
+`terms.html`, `privacy.html` e `acceptable-use.html` (inglês) e `termos.html`, `privacidade.html` e `uso-aceitavel.html`
+(português) são geradas por `node scripts/legais.mjs`. **Não edite os .html à mão:** mude o texto no script e rode de novo.
+Os dados da empresa (razão social da I-LAND, registro, endereço e lei aplicável) ficam no objeto `EMPRESA` do script;
+enquanto estiverem vazios, as páginas mostram o campo entre colchetes. O rodapé do site liga para elas e para
+support@plummi.io.

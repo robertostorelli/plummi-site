@@ -2,6 +2,10 @@
   "_como_usar": "Pares [inglês, português] aplicados em ordem sobre o index.html para gerar pt/index.html. Cada texto em inglês precisa existir no index.html; se o inglês mudar, atualize o par e rode: node scripts/traduzir.mjs",
   "pares": [
     [
+      "<span class=\"lg\"><a href=\"terms\">Terms of Service</a> · <a href=\"privacy\">Privacy Policy</a> · <a href=\"acceptable-use\">Acceptable Use</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>",
+      "<span class=\"lg\"><a href=\"../termos\">Termos de Uso</a> · <a href=\"../privacidade\">Política de Privacidade</a> · <a href=\"../uso-aceitavel\">Uso Aceitável</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>"
+    ],
+    [
       "<html lang=\"en\">",
       "<html lang=\"pt-BR\">"
     ],
