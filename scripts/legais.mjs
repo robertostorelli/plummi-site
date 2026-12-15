@@ -18,8 +18,8 @@ const EMPRESA = {
   registro: { en: 'company number 14230978 (England and Wales)', pt: 'company number 14230978 (Inglaterra e País de Gales)' },
   endereco: { en: '71–75 Shelton Street, Covent Garden, London WC2H 9JQ, United Kingdom', pt: '71–75 Shelton Street, Covent Garden, Londres WC2H 9JQ, Reino Unido' },
   lei: {
-    en: 'the laws of England and Wales, and the courts of England and Wales have jurisdiction, without prejudice to mandatory consumer protection rights in your country',
-    pt: 'as leis da Inglaterra e do País de Gales, com foro nos tribunais da Inglaterra e do País de Gales, sem prejuízo dos direitos obrigatórios de proteção ao consumidor do seu país',
+    en: 'the laws of England and Wales, and the courts of London, England, have jurisdiction. If you are a consumer, you may also bring a claim in the courts of your place of residence, and the mandatory consumer protection and data protection laws of your country continue to apply (in Brazil, including the Consumer Defense Code and the LGPD)',
+    pt: 'as leis da Inglaterra e do País de Gales, com foro em Londres, Inglaterra. Se você for consumidor, também pode acionar a empresa no foro do seu domicílio, e as leis de proteção ao consumidor e de proteção de dados do seu país continuam valendo (no Brasil, inclusive o Código de Defesa do Consumidor e a LGPD)',
   },
 };
 const SUPORTE = 'support@plummi.io';
@@ -57,7 +57,7 @@ function corpo(pagina) {
 <p>Prices are shown on plummi.io in US dollars per month: Plummi US$149 (bring your own AI key) and Plummi + AI US$199, each with 20 users and 100 GB included; extra users US$5 per month each and extra storage US$1 per month per 100 GB. AI add-on packs cost US$49 each and are valid until the end of the calendar month in which they are bought; they do not roll over.</p>
 <p>Our order process is conducted by our online reseller Creem, which is the Merchant of Record for all our orders. Creem handles payment, billing, invoices and sales taxes, and its own terms apply to the purchase. We never receive or store your full card details. Subscriptions renew automatically each month until cancelled.</p>
 <h2>5. Cancellation</h2>
-<p>You can cancel at any time from the Administration area of your system or from the Creem customer portal. Cancellation takes effect at the end of the current billing period, and you keep access until then. Payments already made are not refunded, except where required by law or where Creem's refund policy applies.</p>
+<p>You can cancel at any time from the Administration area of your system or from the Creem customer portal. Cancellation takes effect at the end of the current billing period, and you keep access until then. Payments already made are not refunded, except where required by law or where Creem's refund policy applies. If you are a consumer in Brazil, you may withdraw within 7 days of your first subscription and receive a full refund (article 49 of the Brazilian Consumer Defense Code); write to ${email}.</p>
 <h2>6. AI features</h2>
 <p>The AI features work with text only. They use third-party AI models through our own interface; Plummi is an independent product and is not affiliated with or endorsed by the providers of those models. AI answers can be incomplete or wrong: check important information before relying on it. Plans have monthly AI usage limits shown in your Administration area. On the plan without AI, you may connect your own AI provider key, and your use of that provider is also subject to its terms.</p>
 <h2>7. Your data</h2>
@@ -89,7 +89,7 @@ function corpo(pagina) {
 <p>Os preços estão em plummi.io, em dólares por mês: Plummi US$149 (com a sua própria chave de IA) e Plummi + AI US$199, cada um com 20 usuários e 100 GB incluídos; usuário extra US$5 por mês e armazenamento extra US$1 por mês a cada 100 GB. Pacotes extras de IA custam US$49 cada e valem até o fim do mês em que foram comprados; não acumulam.</p>
 <p>As vendas são feitas pela nossa revendedora on-line Creem, que é a Merchant of Record de todos os pedidos. A Creem cuida do pagamento, da cobrança, das faturas e dos impostos sobre vendas, e os termos dela se aplicam à compra. Nós nunca recebemos nem guardamos os dados completos do seu cartão. As assinaturas renovam todo mês até serem canceladas.</p>
 <h2>5. Cancelamento</h2>
-<p>Você pode cancelar a qualquer momento na área de Administração do seu sistema ou no portal do cliente da Creem. O cancelamento vale no fim do período já pago, e o acesso continua até lá. Valores já pagos não são devolvidos, exceto quando a lei exigir ou quando a política de reembolso da Creem se aplicar.</p>
+<p>Você pode cancelar a qualquer momento na área de Administração do seu sistema ou no portal do cliente da Creem. O cancelamento vale no fim do período já pago, e o acesso continua até lá. Valores já pagos não são devolvidos, exceto quando a lei exigir ou quando a política de reembolso da Creem se aplicar. Se você for consumidor no Brasil, pode desistir em até 7 dias da primeira contratação e receber o valor integral de volta (art. 49 do Código de Defesa do Consumidor); escreva para ${email}.</p>
 <h2>6. Recursos de IA</h2>
 <p>Os recursos de IA trabalham só com texto. Eles usam modelos de IA de terceiros por meio da nossa própria interface; o Plummi é um produto independente, sem vínculo nem endosso dos fornecedores desses modelos. As respostas da IA podem estar incompletas ou erradas: confira informações importantes antes de usá-las. Os planos têm limites mensais de uso de IA, mostrados na Administração. No plano sem IA, você pode conectar a sua própria chave de um fornecedor de IA, e o uso dele também segue os termos desse fornecedor.</p>
 <h2>7. Seus dados</h2>
@@ -112,7 +112,7 @@ function corpo(pagina) {
   if (pagina === 'privacy') return `
 <p>This Privacy Policy explains how ${emp}, ${registro(L)}, ${endereco(L)} ("we"), handles personal data in Plummi (plummi.io, app.plummi.io and the customer systems at <i>name</i>.plummi.io). Contact: ${email}.</p>
 <h2>1. Roles</h2>
-<p>For account and billing data we are the controller. For the data our customers put into their own systems (for example their team, projects and clients), the customer is the controller and we process that data on their behalf, only to provide the Service.</p>
+<p>For account and billing data we are the controller. For the data our customers put into their own systems (for example their team, projects and clients), the customer is the controller and we process that data on their behalf, only to provide the Service. We process personal data under the UK GDPR and the Data Protection Act 2018 and, for people in Brazil, under the LGPD (Law 13,709/2018).</p>
 <h2>2. Data we collect</h2>
 <ul>
 <li><b>Account:</b> name, email, password (stored only as a hash) or Google sign-in identifier, and the company details you give us (name, web address, website, colors and logo).</li>
@@ -151,7 +151,7 @@ function corpo(pagina) {
   if (pagina === 'privacidade') return `
 <p>Esta Política de Privacidade explica como ${emp}, ${registro(L)}, com sede em ${endereco(L)} ("nós"), trata dados pessoais no Plummi (plummi.io, app.plummi.io e os sistemas dos clientes em <i>nome</i>.plummi.io). Contato: ${email}.</p>
 <h2>1. Papéis</h2>
-<p>Para dados de conta e de cobrança, somos o controlador. Para os dados que os clientes colocam nos próprios sistemas (por exemplo, equipe, projetos e clientes deles), o cliente é o controlador e nós tratamos esses dados em nome dele, só para prestar o Serviço.</p>
+<p>Para dados de conta e de cobrança, somos o controlador. Para os dados que os clientes colocam nos próprios sistemas (por exemplo, equipe, projetos e clientes deles), o cliente é o controlador e nós tratamos esses dados em nome dele (como operadores, nos termos da LGPD), só para prestar o Serviço. Tratamos dados pessoais conforme o UK GDPR e o Data Protection Act 2018 e, para pessoas no Brasil, conforme a LGPD (Lei 13.709/2018).</p>
 <h2>2. Dados que coletamos</h2>
 <ul>
 <li><b>Conta:</b> nome, e-mail, senha (guardada só como hash) ou o identificador do login com Google, e os dados da empresa que você informa (nome, endereço web, site, cores e logo).</li>
