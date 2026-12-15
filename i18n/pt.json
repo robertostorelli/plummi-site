@@ -58,8 +58,8 @@
       ">Começar</a>"
     ],
     [
-      "<b>NEW</b>Custom business software, built by AI",
-      "<b>NOVO</b>Sistemas de gestão sob medida, criados por IA"
+      "<b>NEW</b>Custom business software, with AI built in",
+      "<b>NOVO</b>Sistemas de gestão sob medida, com IA dentro"
     ],
     [
       "<h1>We build the wings,<br><span class=\"serif grad\">so you can fly.</span></h1>",
@@ -98,8 +98,8 @@
       "data-v=\"calendar\">Calendário<"
     ],
     [
-      "data-v=\"files\">Files<",
-      "data-v=\"files\">Arquivos<"
+      "data-v=\"files\">Files · soon<",
+      "data-v=\"files\">Arquivos · em breve<"
     ],
     [
       "data-v=\"clients\">Clients<",
@@ -146,8 +146,8 @@
       "<h3>Crie sua conta</h3>"
     ],
     [
-      "Add your email and card. You won't be charged during the 14-day trial.",
-      "Informe seu e-mail e cartão. Nada é cobrado durante os 14 dias de teste."
+      "Add your email. No card needed for the 14-day free trial.",
+      "Informe seu e-mail. Os 14 dias de teste não pedem cartão."
     ],
     [
       "02 / Brief",
@@ -158,8 +158,8 @@
       "<h3>Conte sobre o seu negócio</h3>"
     ],
     [
-      "Share your website. We read your logo, colors and fonts, and AI shapes the workflow to your industry.",
-      "Mostre seu site. A gente lê seu logo, suas cores e fontes, e a IA adapta o fluxo de trabalho ao seu setor."
+      "Share your website. We read your brand color, and your system starts with the phases and activities of your industry.",
+      "Mostre seu site. A gente lê a cor da sua marca, e o sistema já começa com as etapas e atividades do seu setor."
     ],
     [
       "03 / Fly",
@@ -170,8 +170,8 @@
       "<h3>No ar</h3>"
     ],
     [
-      "Your system runs at <em>yourcompany.plummi.io</em>. Invite your team and refine anything by asking the AI.",
-      "Seu sistema roda em <em>suaempresa.plummi.io</em>. Convide sua equipe e ajuste o que quiser pedindo à IA."
+      "Your system runs at <em>yourcompany.plummi.io</em>. Invite your team and ask the AI about your projects, hours and deadlines.",
+      "Seu sistema roda em <em>suaempresa.plummi.io</em>. Convide sua equipe e pergunte à IA sobre projetos, horas e prazos."
     ],
     [
       "Everything a project team needs. <span class=\"serif grad\">Nothing it doesn't.</span>",
@@ -222,12 +222,12 @@
       "<h3>Portal do cliente</h3>"
     ],
     [
-      "A private link per project. Clients follow along and approve changes.",
-      "Um link privado por projeto. O cliente acompanha e aprova as alterações."
+      "A private link per project. Clients follow progress and deliveries; approvals are coming soon.",
+      "Um link privado por projeto. O cliente acompanha o andamento e as entregas; aprovações em breve."
     ],
     [
-      "<span class=\"mono\">Files</span>",
-      "<span class=\"mono\">Arquivos</span>"
+      "<span class=\"mono\">Files · Coming soon</span>",
+      "<span class=\"mono\">Arquivos · Em breve</span>"
     ],
     [
       "<h3>Files & media</h3>",
@@ -246,16 +246,16 @@
       "Bata o ponto, crie projetos e consulte prazos mandando uma mensagem."
     ],
     [
-      "<span class=\"mono\">AI</span>",
-      "<span class=\"mono\">IA</span>"
+      "<span class=\"mono\">AI · Coming soon</span>",
+      "<span class=\"mono\">IA · Em breve</span>"
     ],
     [
       "<h3>Change anything by asking</h3>",
       "<h3>Mude o que quiser só pedindo</h3>"
     ],
     [
-      "New screens, fields and integrations. Preview, approve, publish.",
-      "Novas telas, campos e integrações. Veja a prévia, aprove e publique."
+      "New screens, fields and integrations, with preview and approval before publishing. Today the AI assistant already answers questions about your projects, hours and deadlines.",
+      "Novas telas, campos e integrações, com prévia e aprovação antes de publicar. Hoje o assistente de IA já responde perguntas sobre projetos, horas e prazos."
     ],
     [
       "“Add a budget column”",
@@ -298,8 +298,8 @@
       "<b>suaempresa.plummi.io</b>"
     ],
     [
-      "<b>Email from your brand</b>",
-      "<b>E-mail com a sua marca</b>"
+      "<b>Email with your company name</b>",
+      "<b>E-mail com o nome da sua empresa</b>"
     ],
     [
       "invites & notices",
@@ -330,8 +330,8 @@
       "<li>Projetos ilimitados</li>"
     ],
     [
-      "<li>Client portal and approvals</li>",
-      "<li>Portal do cliente e aprovações</li>"
+      "<li>Client portal</li>",
+      "<li>Portal do cliente</li>"
     ],
     [
       "<li>Your brand and subdomain</li>",
@@ -350,8 +350,8 @@
       "<li>100 GB de armazenamento</li>"
     ],
     [
-      "<li>AI customization with your own key</li>",
-      "<li>Personalização por IA com a sua chave</li>"
+      "<li>AI assistant with your own key</li>",
+      "<li>Assistente de IA com a sua chave</li>"
     ],
     [
       "Start free trial",
@@ -374,12 +374,12 @@
       "<li>Sem chave e sem conta de IA</li>"
     ],
     [
-      "<li>AI changes screens and features for you</li>",
-      "<li>A IA muda telas e funções por você</li>"
+      "<li>AI changes screens and features for you (soon)</li>",
+      "<li>A IA muda telas e funções por você (em breve)</li>"
     ],
     [
-      "<li>AI builds integrations with your tools</li>",
-      "<li>A IA cria integrações com as suas ferramentas</li>"
+      "<li>AI builds integrations with your tools (soon)</li>",
+      "<li>A IA cria integrações com as suas ferramentas (em breve)</li>"
     ],
     [
       "<li>AI answers your team on WhatsApp</li>",
@@ -406,8 +406,8 @@
       "Preciso ter um site?"
     ],
     [
-      "No. Without one you pick your colors and upload your logo yourself. It takes a minute.",
-      "Não. Sem site, você escolhe as cores e envia o logo. Leva um minuto."
+      "No. Without one you pick your colors and add your logo's address. It takes a minute.",
+      "Não. Sem site, você escolhe as cores e informa o endereço do logo. Leva um minuto."
     ],
     [
       "Can I use my own domain?",
@@ -422,8 +422,8 @@
       "O que acontece depois do teste?"
     ],
     [
-      "You're charged for the plan you chose, US$149 or US$199 per month. Cancel before the trial ends and you pay nothing.",
-      "Você paga o plano escolhido, US$149 ou US$199 por mês. Se cancelar antes do fim do teste, não paga nada."
+      "Subscribe whenever you're ready, US$149 or US$199 per month. Nothing is charged unless you subscribe, and you can cancel anytime.",
+      "Assine quando quiser, por US$149 ou US$199 por mês. Nada é cobrado sem você assinar, e dá para cancelar quando quiser."
     ],
     [
       "Ready to<br><span class=\"serif grad\">take off?</span>",
@@ -614,16 +614,16 @@
       "<b>Clientes</b><em>Links do portal</em>"
     ],
     [
-      " · 2 approvals pending",
-      " · 2 aprovações pendentes"
+      " · link shared",
+      " · link enviado"
     ],
     [
       " · cut v2 sent",
       " · corte v2 enviado"
     ],
     [
-      " · drawings approved",
-      " · desenhos aprovados"
+      " · 82% done",
+      " · 82% concluído"
     ],
     [
       "Launch event · moodboard shared",
@@ -638,16 +638,16 @@
       "Novo · briefing recebido"
     ],
     [
-      ">Waiting<",
-      ">Aguardando<"
+      ">Following<",
+      ">Acompanhando<"
     ],
     [
-      ">Changes<",
-      ">Ajustes<"
+      ">Reviewing<",
+      ">Revisando<"
     ],
     [
-      ">Approved<",
-      ">Aprovado<"
+      ">Delivered<",
+      ">Entregue<"
     ],
     [
       ">New<",

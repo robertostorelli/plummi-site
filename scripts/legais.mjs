@@ -44,7 +44,7 @@ function corpo(pagina) {
   if (pagina === 'terms') return `
 <p>These Terms of Service ("Terms") govern your use of Plummi, including the website plummi.io, the account area at app.plummi.io and each business system we create for you at <i>yourname</i>.plummi.io (together, the "Service"). Plummi is operated by ${emp}, registration number ${registro(L)}, ${endereco(L)} ("we", "us"). By creating an account or using the Service you agree to these Terms.</p>
 <h2>1. The Service</h2>
-<p>Plummi creates and runs a dedicated business management system for each customer: projects with phases and deadlines, time tracking, calendar and deliveries, team management, client links and reports. Plans may include an AI assistant that answers questions about your own data and helps you customize the system. Each system runs on its own subdomain with its own database.</p>
+<p>Plummi creates and runs a dedicated business management system for each customer: projects with phases and deadlines, time tracking, calendar and deliveries, team management, client links and reports. Plans may include an AI assistant that answers questions about your own data; AI customization of screens and integrations is coming soon. Each system runs on its own subdomain with its own database.</p>
 <h2>2. Accounts</h2>
 <p>You must be at least 18 years old and use the Service for business purposes. Keep your account information accurate and your credentials secure. You are responsible for the people you invite to your system and for what they do there.</p>
 <h2>3. Free trial</h2>
@@ -76,7 +76,7 @@ function corpo(pagina) {
   if (pagina === 'termos') return `
 <p>Estes Termos de Uso ("Termos") regem o uso do Plummi, incluindo o site plummi.io, a área da conta em app.plummi.io e cada sistema de gestão que criamos para você em <i>seunome</i>.plummi.io (juntos, o "Serviço"). O Plummi é operado por ${emp}, registro ${registro(L)}, ${endereco(L)} ("nós"). Ao criar uma conta ou usar o Serviço, você concorda com estes Termos.</p>
 <h2>1. O Serviço</h2>
-<p>O Plummi cria e opera um sistema de gestão próprio para cada cliente: projetos com etapas e prazos, registro de horas, calendário e entregas, equipe, links para clientes e relatórios. Os planos podem incluir um assistente de IA que responde perguntas sobre os seus próprios dados e ajuda a personalizar o sistema. Cada sistema roda no próprio subdomínio, com banco de dados próprio.</p>
+<p>O Plummi cria e opera um sistema de gestão próprio para cada cliente: projetos com etapas e prazos, registro de horas, calendário e entregas, equipe, links para clientes e relatórios. Os planos podem incluir um assistente de IA que responde perguntas sobre os seus próprios dados; a personalização de telas e integrações por IA chega em breve. Cada sistema roda no próprio subdomínio, com banco de dados próprio.</p>
 <h2>2. Contas</h2>
 <p>Você precisa ter pelo menos 18 anos e usar o Serviço para fins profissionais. Mantenha os dados da conta corretos e as credenciais em segurança. Você é responsável pelas pessoas que convida para o seu sistema e pelo que elas fazem nele.</p>
 <h2>3. Teste grátis</h2>
