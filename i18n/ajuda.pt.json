@@ -5,7 +5,8 @@
   "Projetos",
   "Equipe e agenda",
   "Módulos",
-  "Administração"
+  "Administração",
+  "Personalização Plummi AI"
  ],
  "artigos": [
   {
@@ -139,7 +140,7 @@
    "grupo": "Administração",
    "titulo": "Assinatura e pagamento",
    "admin": true,
-   "texto": "<p>Em <b>Administração → Assinatura e pagamento</b>: o plano atual, o uso de IA do mês (chamadas e personalizações), as faturas e o armazenamento.</p>\n<ul>\n<li><b>Mudar de plano</b>: escolha o novo plano. Vale na hora, e a diferença proporcional do mês é acertada no seu cartão.</li>\n<li><b>Pacotes</b>: quando o limite de IA acabar, compre mais 10.000 chamadas ali mesmo.</li>\n<li><b>Sistemas</b>: crie outro sistema para outra empresa ou apague este (pede confirmação e não tem volta).</li>\n</ul>"
+   "texto": "<p>Em <b>Administração → Assinatura e pagamento</b>: o plano atual, o uso de IA do mês (chamadas e personalizações), o armazenamento e as faturas.</p>\n<ul>\n<li><b>Mudar de plano</b>: escolha o novo plano. Vale na hora, e a diferença proporcional do mês é acertada no seu cartão.</li>\n<li><b>Pacotes</b>: quando o limite de IA acabar, compre mais 10.000 chamadas ali mesmo.</li>\n<li><b>Gerenciar pagamento e faturas</b>: troque o cartão e baixe as faturas. <b>Cancelar assinatura</b>, ao lado, encerra o plano.</li>\n<li><b>Sistemas</b>: crie outro sistema para outra empresa ou apague este (pede confirmação e não tem volta).</li>\n</ul>\n<p><b>Armazenamento:</b> o plano inclui 100 GB; o cartão mostra o espaço usado e o total. Para ter mais:</p>\n<ol>\n<li>Escolha a <b>Quantidade</b> de blocos de 100 GB e clique em <b>Comprar</b>. Cada bloco custa US$5 por mês.</li>\n<li>Confira o valor na confirmação e clique em <b>Confirmar compra</b>. Na primeira compra abre a tela de pagamento; nas seguintes, a quantidade aumenta na mesma assinatura e a diferença do mês é cobrada na hora.</li>\n</ol>\n<p>Para reduzir, clique em <b>Diminuir ou remover</b> e escolha o novo tamanho (ou <b>Nenhum</b>, para cancelar o armazenamento extra). Vale na hora e o valor já pago no mês não é devolvido. Não dá para ficar com menos espaço do que o já usado.</p>"
   },
   {
    "id": "configuracoes",
@@ -157,7 +158,7 @@
   },
   {
    "id": "personalizar",
-   "grupo": "Administração",
+   "grupo": "Personalização Plummi AI",
    "titulo": "Personalização Plummi AI",
    "admin": true,
    "texto": "<p>O administrador pede mudanças no sistema em português, e a Plummi AI monta: módulos novos, listas, campos, opções e quem pode ver cada coisa.</p>\n<ol>\n<li>No menu, clique em <b>Personalização Plummi AI</b>.</li>\n<li>Em <b>Pedir uma mudança à Plummi AI</b>, descreva o que precisa. Ex.: \"um módulo de visitas técnicas com data, endereço, responsável e situação, que toda a equipe veja\". Clique em <b>Pedir à Plummi AI</b>.</li>\n<li>Espere a prévia (de 30 segundos a alguns minutos). Pode sair da tela: a prévia fica na lista <b>Prévias esperando publicar</b>.</li>\n<li>Clique em <b>Ver prévia</b> para testar. Só administradores veem a prévia; o resto da equipe continua vendo a versão atual.</li>\n<li>Gostou? <b>Publicar (1 crédito)</b> libera para todos. Não gostou? <b>Descartar</b>, ou faça um pedido novo com mais detalhes.</li>\n</ol>\n<p><b>Créditos:</b> cada mudança publicada gasta 1 crédito. Todo mês você tem 10 (não acumulam de um mês para o outro) e, quando eles acabam, usa os 100 créditos iniciais, que não vencem. Pedir, refazer e descartar não gastam nada.</p>\n<p><b>O que não dá:</b> mudar as telas prontas (projetos, equipe, calendário, horas), cores e integrações. Para isso, escreva para support@plummi.io.</p>\n<p>Nada é apagado: tirar um campo de um módulo só esconde o campo, os dados continuam guardados.</p>"

@@ -5,7 +5,8 @@
   "Projects",
   "Team and calendar",
   "Modules",
-  "Administration"
+  "Administration",
+  "Plummi AI Customization"
  ],
  "artigos": [
   {
@@ -139,7 +140,7 @@
    "grupo": "Administration",
    "titulo": "Subscription and payment",
    "admin": true,
-   "texto": "<p>In <b>Administration → Subscription and payment</b>: the current plan, this month's AI usage (calls and customizations), invoices and storage.</p>\n<ul>\n<li><b>Change plan</b>: choose the new plan. It takes effect right away, and the prorated difference for the month is settled on your card.</li>\n<li><b>Packs</b>: when the AI limit runs out, buy 10,000 more calls right there.</li>\n<li><b>Systems</b>: create another system for another company or delete this one (asks for confirmation and cannot be undone).</li>\n</ul>"
+   "texto": "<p>In <b>Administration → Subscription and payment</b>: the current plan, this month's AI usage (calls and customizations), storage and invoices.</p>\n<ul>\n<li><b>Change plan</b>: choose the new plan. It takes effect right away, and the prorated difference for the month is settled on your card.</li>\n<li><b>Packs</b>: when the AI limit runs out, buy 10,000 more calls right there.</li>\n<li><b>Manage payment and invoices</b>: change the card and download invoices. <b>Cancel subscription</b>, next to it, ends the plan.</li>\n<li><b>Systems</b>: create another system for another company or delete this one (asks for confirmation and cannot be undone).</li>\n</ul>\n<p><b>Storage:</b> the plan includes 100 GB; the card shows the space used and the total. To get more:</p>\n<ol>\n<li>Choose the <b>Quantity</b> of 100 GB blocks and click <b>Buy</b>. Each block costs US$5 per month.</li>\n<li>Check the amount in the confirmation and click <b>Confirm purchase</b>. The first purchase opens the payment screen; after that, the quantity goes up on the same subscription and the month's difference is charged right away.</li>\n</ol>\n<p>To reduce it, click <b>Reduce or remove</b> and pick the new size (or <b>None</b>, to cancel extra storage). It takes effect right away and the amount already paid this month is not refunded. You can't go below the space already in use.</p>"
   },
   {
    "id": "configuracoes",
@@ -157,7 +158,7 @@
   },
   {
    "id": "personalizar",
-   "grupo": "Administration",
+   "grupo": "Plummi AI Customization",
    "titulo": "Plummi AI Customization",
    "admin": true,
    "texto": "<p>The administrator asks for changes to the system in plain language, and Plummi AI builds them: new modules, lists, fields, options and who can see each thing.</p>\n<ol>\n<li>In the menu, click <b>Plummi AI Customization</b>.</li>\n<li>Under <b>Ask Plummi AI for a change</b>, describe what you need. E.g.: \"a site visits module with date, address, person in charge and status, visible to the whole team\". Click <b>Ask Plummi AI</b>.</li>\n<li>Wait for the preview (30 seconds to a few minutes). You can leave the screen: the preview stays in <b>Previews waiting to publish</b>.</li>\n<li>Click <b>See preview</b> to try it. Only administrators see the preview; the rest of the team keeps seeing the current version.</li>\n<li>Like it? <b>Publish (1 credit)</b> releases it to everyone. Don't? <b>Discard</b> it, or make a new request with more detail.</li>\n</ol>\n<p><b>Credits:</b> each published change uses 1 credit. You get 10 every month (they don't carry over) and, when they run out, you use the 100 starting credits, which never expire. Asking, redoing and discarding cost nothing.</p>\n<p><b>What it can't do:</b> change the built-in screens (projects, team, calendar, hours), colors and integrations. For those, write to support@plummi.io.</p>\n<p>Nothing is deleted: removing a field from a module only hides it; the data stays stored.</p>"

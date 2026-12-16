@@ -22,6 +22,7 @@ const ICONES = {
   equipe: '<circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M15 15c2.3 0 4.2 1.2 5 4"/>',
   modulos: '<path d="M12 3 4 7.5v9L12 21l8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/>',
   admin: '<circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/>',
+  ia: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
   busca: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
   seta: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   voltar: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
@@ -47,7 +48,8 @@ const IDIOMAS = {
       Projetos: { slug: 'projetos', icone: 'projetos', desc: 'Criar projetos, atualizar o progresso, compartilhar com o cliente e arquivos.' },
       'Equipe e agenda': { slug: 'equipe-e-agenda', icone: 'equipe', desc: 'Convidar pessoas, perfis, calendário de entregas, horas e WhatsApp.' },
       Módulos: { slug: 'modulos', icone: 'modulos', desc: 'CRM, Financeiro, Orçamentos, Transcrição e os módulos da sua empresa.' },
-      Administração: { slug: 'administracao', icone: 'admin', desc: 'Assinatura, configurações, integrações e a Personalização Plummi AI.' },
+      Administração: { slug: 'administracao', icone: 'admin', desc: 'Assinatura, armazenamento, configurações e integrações.' },
+      'Personalização Plummi AI': { slug: 'personalizacao-plummi-ai', icone: 'ia', desc: 'Peça módulos, campos e listas novos à Plummi AI, veja a prévia e publique.' },
     },
     loginPg: {
       titulo: 'Entrar no seu sistema', sub: 'Cada empresa tem o próprio endereço. Digite o do seu sistema para entrar.',
@@ -72,7 +74,8 @@ const IDIOMAS = {
       Projects: { slug: 'projects', icone: 'projetos', desc: 'Creating projects, updating progress, sharing with the client and files.' },
       'Team and calendar': { slug: 'team-and-calendar', icone: 'equipe', desc: 'Inviting people, roles, delivery calendar, hours and WhatsApp.' },
       Modules: { slug: 'modules', icone: 'modulos', desc: 'CRM, Finance, Quotes, Transcription and your company\'s own modules.' },
-      Administration: { slug: 'administration', icone: 'admin', desc: 'Subscription, settings, integrations and Plummi AI Customization.' },
+      Administration: { slug: 'administration', icone: 'admin', desc: 'Subscription, storage, settings and integrations.' },
+      'Plummi AI Customization': { slug: 'plummi-ai-customization', icone: 'ia', desc: 'Ask Plummi AI for new modules, fields and lists, review the preview and publish.' },
     },
     loginPg: {
       titulo: 'Sign in to your system', sub: 'Each company has its own address. Type yours to sign in.',
@@ -293,9 +296,15 @@ for (const lang of ['pt', 'en']) {
   mkdirSync(join(raiz, L.pasta, 'img'), { recursive: true });
   for (const [id, buf] of Object.entries(prints[lang] ?? {})) writeFileSync(join(raiz, L.pasta, 'img', `${id}.jpg`), buf);
 }
+// Tópicos que mudaram de grupo: o endereço antigo leva ao novo.
+const MOVIDOS = { pt: [['administracao/personalizar', 'personalizacao-plummi-ai/personalizar']], en: [['administration/personalizar', 'plummi-ai-customization/personalizar']] };
 for (const lang of ['pt', 'en']) {
   const L = IDIOMAS[lang];
   gerar(lang);
+  for (const [de, para] of MOVIDOS[lang]) {
+    mkdirSync(join(raiz, L.pasta, de), { recursive: true });
+    writeFileSync(join(raiz, L.pasta, de, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Plummi</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../../${para}/"><link rel="canonical" href="https://plummi.io/${L.pasta}/${para}/"><a href="../../${para}/">plummi.io/${L.pasta}/${para}</a>\n`);
+  }
   login(lang);
   console.log(`${L.pasta}/ e ${L.login}/`);
 }
