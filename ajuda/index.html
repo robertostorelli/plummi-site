@@ -1,0 +1,323 @@
+<!doctype html>
+<!-- Gerado por scripts/ajuda.mjs a partir de i18n/ajuda.pt.json. Não edite à mão. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central de ajuda · Plummi</title>
+<meta name="description" content="Como usar cada tela do seu sistema Plummi, com o passo a passo e um print de cada uma.">
+<link rel="canonical" href="https://plummi.io/ajuda/">
+<link rel="alternate" hreflang="en" href="https://plummi.io/help/">
+<link rel="icon" href="../icone-plummi.svg">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7FBFF;--bg2:#fff;--line:rgba(11,27,43,.09);--txt:#0B1B2B;--mut:#5B6B7C;--a:#1E9BF0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:'Geist',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--a)}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+nav img{height:38px;display:block}
+nav .r{display:flex;gap:16px;font-size:14px}
+header h1{font-size:40px;font-weight:500;letter-spacing:-.01em;margin:40px 0 6px}
+header p{color:var(--mut);margin:0 0 28px;max-width:640px}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px;align-items:start}
+aside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;padding-bottom:20px}
+aside input{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin-bottom:10px}
+aside .g{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:16px 6px 4px}
+aside a{display:block;padding:6px;border-radius:8px;color:var(--txt);text-decoration:none;font-size:14px;line-height:1.35}
+aside a:hover,aside a.on{background:rgba(30,155,240,.09)}
+aside .nada{display:none;color:var(--mut);font-size:14px;padding:6px}
+main h2.grupo{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:500;margin:8px 0 0}
+section{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin:14px 0 26px}
+section h3{font-size:22px;font-weight:500;margin:0 0 10px}
+section p,section li{color:#22313f}
+section ol,section ul{padding-left:22px}
+section li{margin:4px 0}
+.tag{font-size:12px;font-weight:500;background:rgba(30,155,240,.1);color:var(--a);padding:2px 8px;border-radius:99px;vertical-align:middle}
+figure{margin:18px 0 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(11,27,43,.06);display:block}
+figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.topo{display:inline-block;font-size:13px;margin-top:12px;color:var(--mut);text-decoration:none}
+.contato{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px 28px;margin:0 0 40px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+footer a{color:var(--mut)}
+@media (max-width:860px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}header h1{font-size:32px}section{padding:20px 18px}}
+</style>
+</head>
+<body><div class="w" id="topo">
+<nav><a href="../pt/"><img src="../logo-plummi.svg" alt="Plummi"></a><div class="r"><a href="../help/" hreflang="en">English</a><a href="../pt/">Voltar ao site</a></div></nav>
+<header><h1>Central de ajuda</h1><p>Como usar cada tela do seu sistema Plummi, com o passo a passo e um print de cada uma.</p></header>
+<div class="layout">
+<aside><input type="search" id="busca" placeholder="Buscar na ajuda" aria-label="Buscar na ajuda"><div class="g" data-grupo>Primeiros passos</div><a href="#comecar" data-link="comecar">Como o sistema está organizado</a><a href="#entrar" data-link="entrar">Entrar, primeiro acesso e esqueci a senha</a><a href="#conta" data-link="conta">Minha conta: senha e sair</a><a href="#mfa" data-link="mfa">Verificação em duas etapas (MFA)</a><div class="g" data-grupo>Dia a dia</div><a href="#meu-dia" data-link="meu-dia">Meu dia e Meu ponto: marcar as horas</a><a href="#dashboard" data-link="dashboard">Dashboard (Visão Geral)</a><a href="#ia" data-link="ia">Assistente IA</a><div class="g" data-grupo>Projetos</div><a href="#lista" data-link="lista">Criar e editar projetos</a><a href="#progresso" data-link="progresso">Atualizar o progresso</a><a href="#compartilhar" data-link="compartilhar">Compartilhar com o cliente</a><a href="#arquivos" data-link="arquivos">Arquivos do projeto (TrueNAS)</a><div class="g" data-grupo>Equipe e agenda</div><a href="#equipe" data-link="equipe">Equipe: convidar e mudar perfis</a><a href="#calendario" data-link="calendario">Calendário de entregas</a><a href="#registros" data-link="registros">Registros de horas</a><a href="#whatsapp" data-link="whatsapp">Meu WhatsApp</a><div class="g" data-grupo>Módulos</div><a href="#modulos" data-link="modulos">Como usar os módulos</a><a href="#transcricao" data-link="transcricao">Transcrição de PDF e imagem</a><div class="g" data-grupo>Administração</div><a href="#assinatura" data-link="assinatura">Assinatura e pagamento</a><a href="#configuracoes" data-link="configuracoes">Configurações</a><a href="#integracoes" data-link="integracoes">Integrações (TrueNAS)</a><a href="#personalizar" data-link="personalizar">Personalização Plummi AI</a><div class="nada" id="nada">Nada encontrado. Tente outra palavra.</div></aside>
+<main>
+<h2 class="grupo">Primeiros passos</h2>
+<section id="comecar" data-busca="como o sistema está organizado o menu da esquerda tem três partes: no alto , as telas do dia a dia: dashboard, assistente ia, projetos, equipe, calendário, registros de horas e os módulos que a sua empresa usa (crm, financeiro, orçamentos...). se a lista for grande, ela rola. embaixo, fixos : administração e personalização plummi ai (só para administradores) e a ajuda , que abre esta central. o seu nome , no rodapé: clique nele para meu whatsapp, alterar senha, verificação em duas etapas, suporte e sair. o que cada pessoa vê depende do perfil dela: administrador vê tudo, inclusive a administração; gestor vê os números da empresa e a equipe; equipe vê o próprio dia, os projetos em que está e os próprios registros.">
+<h3>Como o sistema está organizado</h3>
+<p>O menu da esquerda tem três partes:</p>
+<ul>
+<li><b>No alto</b>, as telas do dia a dia: Dashboard, Assistente IA, Projetos, Equipe, Calendário, Registros de horas e os módulos que a sua empresa usa (CRM, Financeiro, Orçamentos...). Se a lista for grande, ela rola.</li>
+<li><b>Embaixo, fixos</b>: Administração e Personalização Plummi AI (só para administradores) e a <b>Ajuda</b>, que abre esta central.</li>
+<li><b>O seu nome</b>, no rodapé: clique nele para Meu WhatsApp, Alterar senha, Verificação em duas etapas, Suporte e Sair.</li>
+</ul>
+<p>O que cada pessoa vê depende do perfil dela: <b>Administrador</b> vê tudo, inclusive a Administração; <b>Gestor</b> vê os números da empresa e a equipe; <b>Equipe</b> vê o próprio dia, os projetos em que está e os próprios registros.</p>
+<figure><img src="img/comecar.jpg" alt="Como o sistema está organizado" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="entrar" data-busca="entrar, primeiro acesso e esqueci a senha primeiro acesso: abra o link do convite que chegou por e-mail e crie a sua senha (pelo menos 10 caracteres). o link vale por 7 dias. entrar: e-mail e senha, ou entrar com google se o seu e-mail do convite for um gmail ou google workspace. esqueci a senha: na tela de entrada, clique em esqueci a senha , informe o e-mail e use o link que chegar (vale por 1 hora). se a verificação em duas etapas estiver ligada, depois da senha o sistema pede o código do app autenticador.">
+<h3>Entrar, primeiro acesso e esqueci a senha</h3>
+<ol>
+<li><b>Primeiro acesso:</b> abra o link do convite que chegou por e-mail e crie a sua senha (pelo menos 10 caracteres). O link vale por 7 dias.</li>
+<li><b>Entrar:</b> e-mail e senha, ou <b>Entrar com Google</b> se o seu e-mail do convite for um Gmail ou Google Workspace.</li>
+<li><b>Esqueci a senha:</b> na tela de entrada, clique em <b>Esqueci a senha</b>, informe o e-mail e use o link que chegar (vale por 1 hora).</li>
+<li>Se a <b>verificação em duas etapas</b> estiver ligada, depois da senha o sistema pede o código do app autenticador.</li>
+</ol>
+<figure><img src="img/entrar.jpg" alt="Entrar, primeiro acesso e esqueci a senha" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="conta" data-busca="minha conta: senha e sair clique no seu nome, no rodapé do menu. alterar senha: informe a senha atual e a nova duas vezes. as outras sessões abertas são encerradas. sair: encerra a sessão neste navegador. sem sair, a sessão dura 14 dias.">
+<h3>Minha conta: senha e sair</h3>
+<ol>
+<li>Clique no seu nome, no rodapé do menu.</li>
+<li><b>Alterar senha:</b> informe a senha atual e a nova duas vezes. As outras sessões abertas são encerradas.</li>
+<li><b>Sair:</b> encerra a sessão neste navegador. Sem sair, a sessão dura 14 dias.</li>
+</ol>
+<figure><img src="img/conta.jpg" alt="Minha conta: senha e sair" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="mfa" data-busca="verificação em duas etapas (mfa) com ela ligada, além da senha, o sistema pede um código de 6 dígitos que muda a cada 30 segundos no seu celular. mesmo que alguém descubra a sua senha, não entra. instale no celular um app autenticador (qualquer um serve; procure &quot;autenticador&quot; na loja de apps). clique no seu nome, no rodapé do menu, e em verificação em duas etapas . no app, adicione uma conta lendo o qr code (ou digitando a chave que aparece abaixo dele). digite o código que o app mostra e clique em ligar . guarde os 8 códigos de recuperação . se perder o celular, cada um entra no lugar do código do app uma única vez. para desligar: mesmo caminho, digite um código do app (ou de recuperação) e clique em desligar . perdeu o celular e os códigos? peça a um administrador: em equipe , ele abre a sua pessoa, clica em editar e em desligar a verificação em duas etapas . você entra só com a senha e liga de novo. código recusado? confira se o relógio do celular está no horário automático.">
+<h3>Verificação em duas etapas (MFA)</h3>
+<p>Com ela ligada, além da senha, o sistema pede um código de 6 dígitos que muda a cada 30 segundos no seu celular. Mesmo que alguém descubra a sua senha, não entra.</p>
+<ol>
+<li>Instale no celular um app autenticador (qualquer um serve; procure "autenticador" na loja de apps).</li>
+<li>Clique no seu nome, no rodapé do menu, e em <b>Verificação em duas etapas</b>.</li>
+<li>No app, adicione uma conta lendo o QR code (ou digitando a chave que aparece abaixo dele).</li>
+<li>Digite o código que o app mostra e clique em <b>Ligar</b>.</li>
+<li>Guarde os <b>8 códigos de recuperação</b>. Se perder o celular, cada um entra no lugar do código do app uma única vez.</li>
+</ol>
+<p><b>Para desligar:</b> mesmo caminho, digite um código do app (ou de recuperação) e clique em <b>Desligar</b>.</p>
+<p><b>Perdeu o celular e os códigos?</b> Peça a um administrador: em <b>Equipe</b>, ele abre a sua pessoa, clica em <b>Editar</b> e em <b>Desligar a verificação em duas etapas</b>. Você entra só com a senha e liga de novo.</p>
+<p><b>Código recusado?</b> Confira se o relógio do celular está no horário automático.</p>
+<figure><img src="img/mfa.jpg" alt="Verificação em duas etapas (MFA)" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<h2 class="grupo">Dia a dia</h2>
+<section id="meu-dia" data-busca="meu dia e meu ponto: marcar as horas abra meu dia (ou meu ponto , para gestores). escolha o projeto, a etapa e a atividade e clique em ▶ iniciar trabalho . o relógio começa a contar. ao terminar, escreva o que foi feito (opcional) e clique em ■ encerrar . a sessão vai para os registros de horas. na mesma tela: horas de hoje e dos últimos 7 dias, projetos ativos, prazos nos próximos 10 dias e o gráfico de horas por dia. não aparece nenhum projeto? peça a um gestor para incluir você na equipe do projeto.">
+<h3>Meu dia e Meu ponto: marcar as horas</h3>
+<ol>
+<li>Abra <b>Meu dia</b> (ou <b>Meu ponto</b>, para gestores).</li>
+<li>Escolha o projeto, a etapa e a atividade e clique em <b>▶ Iniciar trabalho</b>. O relógio começa a contar.</li>
+<li>Ao terminar, escreva o que foi feito (opcional) e clique em <b>■ Encerrar</b>. A sessão vai para os registros de horas.</li>
+</ol>
+<p>Na mesma tela: horas de hoje e dos últimos 7 dias, projetos ativos, prazos nos próximos 10 dias e o gráfico de horas por dia.</p>
+<p>Não aparece nenhum projeto? Peça a um gestor para incluir você na equipe do projeto.</p>
+<figure><img src="img/meu-dia.jpg" alt="Meu dia e Meu ponto: marcar as horas" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="dashboard" data-busca="dashboard (visão geral) para gestores e administradores. mostra quem está trabalhando agora, as horas da semana, o progresso médio dos projetos ativos e os atrasados, com gráficos de horas por profissional, de quem está livre na semana e de progresso × prazo. relatório do mês abre uma página pronta para imprimir ou salvar em pdf. + novo projeto leva direto ao cadastro de projeto.">
+<h3>Dashboard (Visão Geral)</h3>
+<p>Para gestores e administradores. Mostra quem está trabalhando agora, as horas da semana, o progresso médio dos projetos ativos e os atrasados, com gráficos de horas por profissional, de quem está livre na semana e de progresso × prazo.</p>
+<ul>
+<li><b>Relatório do mês</b> abre uma página pronta para imprimir ou salvar em PDF.</li>
+<li><b>+ Novo projeto</b> leva direto ao cadastro de projeto.</li>
+</ul>
+<figure><img src="img/dashboard.jpg" alt="Dashboard (Visão Geral)" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="ia" data-busca="assistente ia para gestores. pergunte em português sobre os dados do sistema: &quot;quais projetos estão atrasados?&quot;, &quot;quantas horas a equipe fez esta semana?&quot;, &quot;quem está livre amanhã?&quot;. a resposta usa os dados reais da empresa. cada pergunta conta uma chamada no limite mensal do plano (veja em administração → assinatura e pagamento). ao atingir o limite, o administrador pode comprar mais chamadas ali mesmo.">
+<h3>Assistente IA</h3>
+<p>Para gestores. Pergunte em português sobre os dados do sistema: "quais projetos estão atrasados?", "quantas horas a equipe fez esta semana?", "quem está livre amanhã?". A resposta usa os dados reais da empresa.</p>
+<p>Cada pergunta conta uma chamada no limite mensal do plano (veja em Administração → Assinatura e pagamento). Ao atingir o limite, o administrador pode comprar mais chamadas ali mesmo.</p>
+<figure><img src="img/ia.jpg" alt="Assistente IA" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<h2 class="grupo">Projetos</h2>
+<section id="lista" data-busca="criar e editar projetos abra projetos e clique em + novo projeto . preencha nome, cliente, prazo, etapa e a equipe que vai trabalhar nele. para mudar depois, abra o projeto e clique em editar . excluir fica dentro da edição. quem é da equipe vê só os projetos em que foi incluído.">
+<h3>Criar e editar projetos</h3>
+<ol>
+<li>Abra <b>Projetos</b> e clique em <b>+ Novo projeto</b>.</li>
+<li>Preencha nome, cliente, prazo, etapa e a equipe que vai trabalhar nele.</li>
+<li>Para mudar depois, abra o projeto e clique em <b>Editar</b>. <b>Excluir</b> fica dentro da edição.</li>
+</ol>
+<p>Quem é da equipe vê só os projetos em que foi incluído.</p>
+<figure><img src="img/lista.jpg" alt="Criar e editar projetos" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="progresso" data-busca="atualizar o progresso abra o projeto e clique em atualizar progresso . escolha a etapa atual, ajuste o percentual geral e conte o que avançou. clique em salvar . a atualização aparece no histórico e na página do cliente, se ela estiver ligada.">
+<h3>Atualizar o progresso</h3>
+<ol>
+<li>Abra o projeto e clique em <b>Atualizar progresso</b>.</li>
+<li>Escolha a etapa atual, ajuste o percentual geral e conte o que avançou.</li>
+<li>Clique em <b>Salvar</b>. A atualização aparece no histórico e na página do cliente, se ela estiver ligada.</li>
+</ol>
+<figure><img src="img/progresso.jpg" alt="Atualizar o progresso" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="compartilhar" data-busca="compartilhar com o cliente abra o projeto e clique em ↗ compartilhar com cliente . clique em criar link de compartilhamento e depois em copiar . envie o link ao cliente. ele vê o andamento sem precisar de senha e pode deixar um retorno, que aparece em retorno do cliente , dentro do projeto. gerar novo link invalida o anterior; desativar link tira o acesso. se a página do cliente não estiver no seu plano ou na sua configuração, o botão não aparece.">
+<h3>Compartilhar com o cliente</h3>
+<ol>
+<li>Abra o projeto e clique em <b>↗ Compartilhar com cliente</b>.</li>
+<li>Clique em <b>Criar link de compartilhamento</b> e depois em <b>Copiar</b>.</li>
+<li>Envie o link ao cliente. Ele vê o andamento sem precisar de senha e pode deixar um retorno, que aparece em <b>Retorno do cliente</b>, dentro do projeto.</li>
+<li><b>Gerar novo link</b> invalida o anterior; <b>Desativar link</b> tira o acesso.</li>
+</ol>
+<p>Se a página do cliente não estiver no seu plano ou na sua configuração, o botão não aparece.</p>
+<figure><img src="img/compartilhar.jpg" alt="Compartilhar com o cliente" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="arquivos" data-busca="arquivos do projeto (truenas) disponível quando a integração com o truenas está ligada para a sua empresa (a plummi ativa a pedido). abra o projeto e vá até arquivos . navegue pelas pastas, envie arquivos, crie pastas, renomeie e baixe. para escolher qual pasta do servidor é a do projeto, use pasta do projeto . tudo o que é feito nos arquivos fica no registro da integração (administração → integrações).">
+<h3>Arquivos do projeto (TrueNAS)</h3>
+<p>Disponível quando a integração com o TrueNAS está ligada para a sua empresa (a Plummi ativa a pedido).</p>
+<ol>
+<li>Abra o projeto e vá até <b>Arquivos</b>.</li>
+<li>Navegue pelas pastas, envie arquivos, crie pastas, renomeie e baixe.</li>
+<li>Para escolher qual pasta do servidor é a do projeto, use <b>Pasta do projeto</b>.</li>
+</ol>
+<p>Tudo o que é feito nos arquivos fica no <b>Registro</b> da integração (Administração → Integrações).</p>
+<figure><img src="img/arquivos.jpg" alt="Arquivos do projeto (TrueNAS)" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<h2 class="grupo">Equipe e agenda</h2>
+<section id="equipe" data-busca="equipe: convidar e mudar perfis abra equipe e clique em convidar pessoa . informe nome, e-mail e perfil (equipe, gestor ou administrador). a pessoa recebe um e-mail para criar a senha (o link vale 7 dias). para mudar o perfil ou desativar alguém, clique na pessoa e em editar usuário . quem é desativado não entra mais, mas o histórico fica. gestores convidam e editam pessoas da equipe e outros gestores; só administradores mexem em administradores.">
+<h3>Equipe: convidar e mudar perfis</h3>
+<ol>
+<li>Abra <b>Equipe</b> e clique em <b>Convidar pessoa</b>.</li>
+<li>Informe nome, e-mail e perfil (Equipe, Gestor ou Administrador). A pessoa recebe um e-mail para criar a senha (o link vale 7 dias).</li>
+<li>Para mudar o perfil ou desativar alguém, clique na pessoa e em <b>Editar usuário</b>. Quem é desativado não entra mais, mas o histórico fica.</li>
+</ol>
+<p>Gestores convidam e editam pessoas da equipe e outros gestores; só administradores mexem em administradores.</p>
+<figure><img src="img/equipe.jpg" alt="Equipe: convidar e mudar perfis" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="calendario" data-busca="calendário de entregas abra calendário para ver as entregas do mês. clique em + nova entrega para marcar uma entrega de um projeto, com data e descrição. clique em uma entrega para editar, concluir ou excluir.">
+<h3>Calendário de entregas</h3>
+<ol>
+<li>Abra <b>Calendário</b> para ver as entregas do mês.</li>
+<li>Clique em <b>+ Nova entrega</b> para marcar uma entrega de um projeto, com data e descrição.</li>
+<li>Clique em uma entrega para editar, concluir ou excluir.</li>
+</ol>
+<figure><img src="img/calendario.jpg" alt="Calendário de entregas" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="registros" data-busca="registros de horas mostra as sessões de trabalho dos últimos 30 dias: projeto, etapa, atividade, início, fim, duração e nota. gestores veem as horas de todos; quem é da equipe vê só as próprias ( meus registros ). exportar csv baixa a planilha, que abre em qualquer programa de planilhas. as horas entram pelo relógio de meu dia ou pelo whatsapp. uma sessão ainda aberta aparece como em andamento .">
+<h3>Registros de horas</h3>
+<p>Mostra as sessões de trabalho dos últimos 30 dias: projeto, etapa, atividade, início, fim, duração e nota. Gestores veem as horas de todos; quem é da equipe vê só as próprias (<b>Meus registros</b>).</p>
+<p><b>Exportar CSV</b> baixa a planilha, que abre em qualquer programa de planilhas.</p>
+<p>As horas entram pelo relógio de <b>Meu dia</b> ou pelo WhatsApp. Uma sessão ainda aberta aparece como <b>em andamento</b>.</p>
+<figure><img src="img/registros.jpg" alt="Registros de horas" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="whatsapp" data-busca="meu whatsapp clique no seu nome, no rodapé do menu, e em meu whatsapp . informe o seu celular e confirme com o código que chega por whatsapp. depois disso, mande para o whatsapp do plummi: entrei abre o ponto (se você tiver mais de um projeto, ele pergunta qual), saí encerra e status diz se o ponto está aberto e desde quando. também dá para perguntar sobre os seus projetos.">
+<h3>Meu WhatsApp</h3>
+<ol>
+<li>Clique no seu nome, no rodapé do menu, e em <b>Meu WhatsApp</b>.</li>
+<li>Informe o seu celular e confirme com o código que chega por WhatsApp.</li>
+<li>Depois disso, mande para o WhatsApp do Plummi: <b>entrei</b> abre o ponto (se você tiver mais de um projeto, ele pergunta qual), <b>saí</b> encerra e <b>status</b> diz se o ponto está aberto e desde quando. Também dá para perguntar sobre os seus projetos.</li>
+</ol>
+<figure><img src="img/whatsapp.jpg" alt="Meu WhatsApp" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<h2 class="grupo">Módulos</h2>
+<section id="modulos" data-busca="como usar os módulos os módulos (crm, financeiro, orçamentos, agenda, ordens de atendimento, contratos, estoque, transcrição e os criados para a sua empresa) aparecem no menu da esquerda e funcionam todos do mesmo jeito: clique no módulo. se ele tiver mais de uma lista, escolha nas abas do alto. use + novo para cadastrar, a busca para encontrar e clique em uma linha para abrir, editar ou excluir. campos com * são obrigatórios. o texto pequeno embaixo de cada campo explica o que pôr. quais módulos aparecem para quem é decidido pela administração. para criar ou mudar um módulo, use a personalização plummi ai.">
+<h3>Como usar os módulos</h3>
+<p>Os módulos (CRM, Financeiro, Orçamentos, Agenda, Ordens de atendimento, Contratos, Estoque, Transcrição e os criados para a sua empresa) aparecem no menu da esquerda e funcionam todos do mesmo jeito:</p>
+<ol>
+<li>Clique no módulo. Se ele tiver mais de uma lista, escolha nas abas do alto.</li>
+<li>Use <b>+ Novo</b> para cadastrar, a busca para encontrar e clique em uma linha para abrir, editar ou excluir.</li>
+<li>Campos com * são obrigatórios. O texto pequeno embaixo de cada campo explica o que pôr.</li>
+</ol>
+<p>Quais módulos aparecem para quem é decidido pela Administração. Para criar ou mudar um módulo, use a Personalização Plummi AI.</p>
+<figure><img src="img/modulos.jpg" alt="Como usar os módulos" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="transcricao" data-busca="transcrição de pdf e imagem abra transcrição no menu e clique em + novo . escolha um pdf ou uma foto (até 15 mb) e clique em transcrever . a plummi ai devolve o texto, com marcas de página no pdf. revise e salve. cada transcrição conta uma chamada no limite mensal de ia.">
+<h3>Transcrição de PDF e imagem</h3>
+<ol>
+<li>Abra <b>Transcrição</b> no menu e clique em <b>+ Novo</b>.</li>
+<li>Escolha um PDF ou uma foto (até 15 MB) e clique em <b>Transcrever</b>.</li>
+<li>A Plummi AI devolve o texto, com marcas de página no PDF. Revise e salve.</li>
+</ol>
+<p>Cada transcrição conta uma chamada no limite mensal de IA.</p>
+<figure><img src="img/transcricao.jpg" alt="Transcrição de PDF e imagem" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<h2 class="grupo">Administração</h2>
+<section id="assinatura" data-busca="assinatura e pagamento em administração → assinatura e pagamento : o plano atual, o uso de ia do mês (chamadas e personalizações), as faturas e o armazenamento. mudar de plano : escolha o novo plano. vale na hora, e a diferença proporcional do mês é acertada no seu cartão. pacotes : quando o limite de ia acabar, compre mais 10.000 chamadas ali mesmo. sistemas : crie outro sistema para outra empresa ou apague este (pede confirmação e não tem volta).">
+<h3>Assinatura e pagamento <span class="tag">Só administradores</span></h3>
+<p>Em <b>Administração → Assinatura e pagamento</b>: o plano atual, o uso de IA do mês (chamadas e personalizações), as faturas e o armazenamento.</p>
+<ul>
+<li><b>Mudar de plano</b>: escolha o novo plano. Vale na hora, e a diferença proporcional do mês é acertada no seu cartão.</li>
+<li><b>Pacotes</b>: quando o limite de IA acabar, compre mais 10.000 chamadas ali mesmo.</li>
+<li><b>Sistemas</b>: crie outro sistema para outra empresa ou apague este (pede confirmação e não tem volta).</li>
+</ul>
+<figure><img src="img/assinatura.jpg" alt="Assinatura e pagamento" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="configuracoes" data-busca="configurações empresa e identidade : nome, logo, cores e fonte. idioma do sistema. chave de ia própria : use a chave da sua conta de ia no lugar do limite do plano. chaves de acesso à api e ao mcp : para ligar outros sistemas e assistentes de ia aos dados da empresa. a chave aparece uma única vez; guarde-a. revogar corta o acesso na hora. chaves de integrações : senhas de serviços externos, guardadas cifradas.">
+<h3>Configurações <span class="tag">Só administradores</span></h3>
+<ul>
+<li><b>Empresa e identidade</b>: nome, logo, cores e fonte.</li>
+<li><b>Idioma</b> do sistema.</li>
+<li><b>Chave de IA própria</b>: use a chave da sua conta de IA no lugar do limite do plano.</li>
+<li><b>Chaves de acesso à API e ao MCP</b>: para ligar outros sistemas e assistentes de IA aos dados da empresa. A chave aparece uma única vez; guarde-a. <b>Revogar</b> corta o acesso na hora.</li>
+<li><b>Chaves de integrações</b>: senhas de serviços externos, guardadas cifradas.</li>
+</ul>
+<figure><img src="img/configuracoes.jpg" alt="Configurações" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="integracoes" data-busca="integrações (truenas) a aba aparece quando a plummi libera a integração para a sua empresa. escreva para support@plummi.io para pedir. em administração → integrações , clique em ligar o truenas e siga o passo a passo para instalar o plummi agent no servidor. em projetos ligados , escolha a pasta de cada projeto. o registro mostra tudo o que foi feito nos arquivos, por quem e quando.">
+<h3>Integrações (TrueNAS) <span class="tag">Só administradores</span></h3>
+<p>A aba aparece quando a Plummi libera a integração para a sua empresa. Escreva para support@plummi.io para pedir.</p>
+<ol>
+<li>Em <b>Administração → Integrações</b>, clique em <b>Ligar o TrueNAS</b> e siga o passo a passo para instalar o Plummi Agent no servidor.</li>
+<li>Em <b>Projetos ligados</b>, escolha a pasta de cada projeto.</li>
+<li>O <b>Registro</b> mostra tudo o que foi feito nos arquivos, por quem e quando.</li>
+</ol>
+<figure><img src="img/integracoes.jpg" alt="Integrações (TrueNAS)" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<section id="personalizar" data-busca="personalização plummi ai o administrador pede mudanças no sistema em português, e a plummi ai monta: módulos novos, listas, campos, opções e quem pode ver cada coisa. no menu, clique em personalização plummi ai . em pedir uma mudança à plummi ai , descreva o que precisa. ex.: &quot;um módulo de visitas técnicas com data, endereço, responsável e situação, que toda a equipe veja&quot;. clique em pedir à plummi ai . espere a prévia (de 30 segundos a alguns minutos). pode sair da tela: a prévia fica na lista prévias esperando publicar . clique em ver prévia para testar. só administradores veem a prévia; o resto da equipe continua vendo a versão atual. gostou? publicar (1 crédito) libera para todos. não gostou? descartar , ou faça um pedido novo com mais detalhes. créditos: cada mudança publicada gasta 1 crédito. todo mês você tem 10 (não acumulam de um mês para o outro) e, quando eles acabam, usa os 100 créditos iniciais, que não vencem. pedir, refazer e descartar não gastam nada. o que não dá: mudar as telas prontas (projetos, equipe, calendário, horas), cores e integrações. para isso, escreva para support@plummi.io. nada é apagado: tirar um campo de um módulo só esconde o campo, os dados continuam guardados.">
+<h3>Personalização Plummi AI <span class="tag">Só administradores</span></h3>
+<p>O administrador pede mudanças no sistema em português, e a Plummi AI monta: módulos novos, listas, campos, opções e quem pode ver cada coisa.</p>
+<ol>
+<li>No menu, clique em <b>Personalização Plummi AI</b>.</li>
+<li>Em <b>Pedir uma mudança à Plummi AI</b>, descreva o que precisa. Ex.: "um módulo de visitas técnicas com data, endereço, responsável e situação, que toda a equipe veja". Clique em <b>Pedir à Plummi AI</b>.</li>
+<li>Espere a prévia (de 30 segundos a alguns minutos). Pode sair da tela: a prévia fica na lista <b>Prévias esperando publicar</b>.</li>
+<li>Clique em <b>Ver prévia</b> para testar. Só administradores veem a prévia; o resto da equipe continua vendo a versão atual.</li>
+<li>Gostou? <b>Publicar (1 crédito)</b> libera para todos. Não gostou? <b>Descartar</b>, ou faça um pedido novo com mais detalhes.</li>
+</ol>
+<p><b>Créditos:</b> cada mudança publicada gasta 1 crédito. Todo mês você tem 10 (não acumulam de um mês para o outro) e, quando eles acabam, usa os 100 créditos iniciais, que não vencem. Pedir, refazer e descartar não gastam nada.</p>
+<p><b>O que não dá:</b> mudar as telas prontas (projetos, equipe, calendário, horas), cores e integrações. Para isso, escreva para support@plummi.io.</p>
+<p>Nada é apagado: tirar um campo de um módulo só esconde o campo, os dados continuam guardados.</p>
+<figure><img src="img/personalizar.jpg" alt="Personalização Plummi AI" loading="lazy" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure>
+<a class="topo" href="#topo">↑ Voltar ao topo</a>
+</section>
+<div class="contato"><b>Não achou o que procurava?</b> Escreva para <a href="mailto:support@plummi.io">support@plummi.io</a>.</div>
+</main>
+</div>
+<footer><span><a href="../termos">Termos de Uso</a> · <a href="../privacidade">Política de Privacidade</a> · <a href="../uso-aceitavel">Uso Aceitável</a></span><span><a href="mailto:support@plummi.io">support@plummi.io</a></span><span>© 2026 Plummi</span></footer>
+</div>
+<script>
+(function () {
+  var busca = document.getElementById('busca'), nada = document.getElementById('nada');
+  var secoes = [].slice.call(document.querySelectorAll('main section'));
+  var links = [].slice.call(document.querySelectorAll('aside a[data-link]'));
+  var tira = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+  busca.addEventListener('input', function () {
+    var q = tira(busca.value.trim()), algum = false;
+    secoes.forEach(function (s, i) {
+      var ok = !q || tira(s.getAttribute('data-busca')).indexOf(q) >= 0;
+      s.style.display = ok ? '' : 'none'; links[i].style.display = ok ? '' : 'none'; if (ok) algum = true;
+    });
+    nada.style.display = algum ? 'none' : 'block';
+  });
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-link') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    secoes.forEach(function (s) { obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

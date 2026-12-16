@@ -1,0 +1,159 @@
+{
+ "grupos": [
+  "Primeiros passos",
+  "Dia a dia",
+  "Projetos",
+  "Equipe e agenda",
+  "Módulos",
+  "Administração"
+ ],
+ "artigos": [
+  {
+   "id": "comecar",
+   "grupo": "Primeiros passos",
+   "titulo": "Como o sistema está organizado",
+   "admin": false,
+   "texto": "<p>O menu da esquerda tem três partes:</p>\n<ul>\n<li><b>No alto</b>, as telas do dia a dia: Dashboard, Assistente IA, Projetos, Equipe, Calendário, Registros de horas e os módulos que a sua empresa usa (CRM, Financeiro, Orçamentos...). Se a lista for grande, ela rola.</li>\n<li><b>Embaixo, fixos</b>: Administração e Personalização Plummi AI (só para administradores) e a <b>Ajuda</b>, que abre esta central.</li>\n<li><b>O seu nome</b>, no rodapé: clique nele para Meu WhatsApp, Alterar senha, Verificação em duas etapas, Suporte e Sair.</li>\n</ul>\n<p>O que cada pessoa vê depende do perfil dela: <b>Administrador</b> vê tudo, inclusive a Administração; <b>Gestor</b> vê os números da empresa e a equipe; <b>Equipe</b> vê o próprio dia, os projetos em que está e os próprios registros.</p>"
+  },
+  {
+   "id": "entrar",
+   "grupo": "Primeiros passos",
+   "titulo": "Entrar, primeiro acesso e esqueci a senha",
+   "admin": false,
+   "texto": "<ol>\n<li><b>Primeiro acesso:</b> abra o link do convite que chegou por e-mail e crie a sua senha (pelo menos 10 caracteres). O link vale por 7 dias.</li>\n<li><b>Entrar:</b> e-mail e senha, ou <b>Entrar com Google</b> se o seu e-mail do convite for um Gmail ou Google Workspace.</li>\n<li><b>Esqueci a senha:</b> na tela de entrada, clique em <b>Esqueci a senha</b>, informe o e-mail e use o link que chegar (vale por 1 hora).</li>\n<li>Se a <b>verificação em duas etapas</b> estiver ligada, depois da senha o sistema pede o código do app autenticador.</li>\n</ol>"
+  },
+  {
+   "id": "conta",
+   "grupo": "Primeiros passos",
+   "titulo": "Minha conta: senha e sair",
+   "admin": false,
+   "texto": "<ol>\n<li>Clique no seu nome, no rodapé do menu.</li>\n<li><b>Alterar senha:</b> informe a senha atual e a nova duas vezes. As outras sessões abertas são encerradas.</li>\n<li><b>Sair:</b> encerra a sessão neste navegador. Sem sair, a sessão dura 14 dias.</li>\n</ol>"
+  },
+  {
+   "id": "mfa",
+   "grupo": "Primeiros passos",
+   "titulo": "Verificação em duas etapas (MFA)",
+   "admin": false,
+   "texto": "<p>Com ela ligada, além da senha, o sistema pede um código de 6 dígitos que muda a cada 30 segundos no seu celular. Mesmo que alguém descubra a sua senha, não entra.</p>\n<ol>\n<li>Instale no celular um app autenticador (qualquer um serve; procure \"autenticador\" na loja de apps).</li>\n<li>Clique no seu nome, no rodapé do menu, e em <b>Verificação em duas etapas</b>.</li>\n<li>No app, adicione uma conta lendo o QR code (ou digitando a chave que aparece abaixo dele).</li>\n<li>Digite o código que o app mostra e clique em <b>Ligar</b>.</li>\n<li>Guarde os <b>8 códigos de recuperação</b>. Se perder o celular, cada um entra no lugar do código do app uma única vez.</li>\n</ol>\n<p><b>Para desligar:</b> mesmo caminho, digite um código do app (ou de recuperação) e clique em <b>Desligar</b>.</p>\n<p><b>Perdeu o celular e os códigos?</b> Peça a um administrador: em <b>Equipe</b>, ele abre a sua pessoa, clica em <b>Editar</b> e em <b>Desligar a verificação em duas etapas</b>. Você entra só com a senha e liga de novo.</p>\n<p><b>Código recusado?</b> Confira se o relógio do celular está no horário automático.</p>"
+  },
+  {
+   "id": "meu-dia",
+   "grupo": "Dia a dia",
+   "titulo": "Meu dia e Meu ponto: marcar as horas",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra <b>Meu dia</b> (ou <b>Meu ponto</b>, para gestores).</li>\n<li>Escolha o projeto, a etapa e a atividade e clique em <b>▶ Iniciar trabalho</b>. O relógio começa a contar.</li>\n<li>Ao terminar, escreva o que foi feito (opcional) e clique em <b>■ Encerrar</b>. A sessão vai para os registros de horas.</li>\n</ol>\n<p>Na mesma tela: horas de hoje e dos últimos 7 dias, projetos ativos, prazos nos próximos 10 dias e o gráfico de horas por dia.</p>\n<p>Não aparece nenhum projeto? Peça a um gestor para incluir você na equipe do projeto.</p>"
+  },
+  {
+   "id": "dashboard",
+   "grupo": "Dia a dia",
+   "titulo": "Dashboard (Visão Geral)",
+   "admin": false,
+   "texto": "<p>Para gestores e administradores. Mostra quem está trabalhando agora, as horas da semana, o progresso médio dos projetos ativos e os atrasados, com gráficos de horas por profissional, de quem está livre na semana e de progresso × prazo.</p>\n<ul>\n<li><b>Relatório do mês</b> abre uma página pronta para imprimir ou salvar em PDF.</li>\n<li><b>+ Novo projeto</b> leva direto ao cadastro de projeto.</li>\n</ul>"
+  },
+  {
+   "id": "ia",
+   "grupo": "Dia a dia",
+   "titulo": "Assistente IA",
+   "admin": false,
+   "texto": "<p>Para gestores. Pergunte em português sobre os dados do sistema: \"quais projetos estão atrasados?\", \"quantas horas a equipe fez esta semana?\", \"quem está livre amanhã?\". A resposta usa os dados reais da empresa.</p>\n<p>Cada pergunta conta uma chamada no limite mensal do plano (veja em Administração → Assinatura e pagamento). Ao atingir o limite, o administrador pode comprar mais chamadas ali mesmo.</p>"
+  },
+  {
+   "id": "lista",
+   "grupo": "Projetos",
+   "titulo": "Criar e editar projetos",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra <b>Projetos</b> e clique em <b>+ Novo projeto</b>.</li>\n<li>Preencha nome, cliente, prazo, etapa e a equipe que vai trabalhar nele.</li>\n<li>Para mudar depois, abra o projeto e clique em <b>Editar</b>. <b>Excluir</b> fica dentro da edição.</li>\n</ol>\n<p>Quem é da equipe vê só os projetos em que foi incluído.</p>"
+  },
+  {
+   "id": "progresso",
+   "grupo": "Projetos",
+   "titulo": "Atualizar o progresso",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra o projeto e clique em <b>Atualizar progresso</b>.</li>\n<li>Escolha a etapa atual, ajuste o percentual geral e conte o que avançou.</li>\n<li>Clique em <b>Salvar</b>. A atualização aparece no histórico e na página do cliente, se ela estiver ligada.</li>\n</ol>"
+  },
+  {
+   "id": "compartilhar",
+   "grupo": "Projetos",
+   "titulo": "Compartilhar com o cliente",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra o projeto e clique em <b>↗ Compartilhar com cliente</b>.</li>\n<li>Clique em <b>Criar link de compartilhamento</b> e depois em <b>Copiar</b>.</li>\n<li>Envie o link ao cliente. Ele vê o andamento sem precisar de senha e pode deixar um retorno, que aparece em <b>Retorno do cliente</b>, dentro do projeto.</li>\n<li><b>Gerar novo link</b> invalida o anterior; <b>Desativar link</b> tira o acesso.</li>\n</ol>\n<p>Se a página do cliente não estiver no seu plano ou na sua configuração, o botão não aparece.</p>"
+  },
+  {
+   "id": "arquivos",
+   "grupo": "Projetos",
+   "titulo": "Arquivos do projeto (TrueNAS)",
+   "admin": false,
+   "texto": "<p>Disponível quando a integração com o TrueNAS está ligada para a sua empresa (a Plummi ativa a pedido).</p>\n<ol>\n<li>Abra o projeto e vá até <b>Arquivos</b>.</li>\n<li>Navegue pelas pastas, envie arquivos, crie pastas, renomeie e baixe.</li>\n<li>Para escolher qual pasta do servidor é a do projeto, use <b>Pasta do projeto</b>.</li>\n</ol>\n<p>Tudo o que é feito nos arquivos fica no <b>Registro</b> da integração (Administração → Integrações).</p>"
+  },
+  {
+   "id": "equipe",
+   "grupo": "Equipe e agenda",
+   "titulo": "Equipe: convidar e mudar perfis",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra <b>Equipe</b> e clique em <b>Convidar pessoa</b>.</li>\n<li>Informe nome, e-mail e perfil (Equipe, Gestor ou Administrador). A pessoa recebe um e-mail para criar a senha (o link vale 7 dias).</li>\n<li>Para mudar o perfil ou desativar alguém, clique na pessoa e em <b>Editar usuário</b>. Quem é desativado não entra mais, mas o histórico fica.</li>\n</ol>\n<p>Gestores convidam e editam pessoas da equipe e outros gestores; só administradores mexem em administradores.</p>"
+  },
+  {
+   "id": "calendario",
+   "grupo": "Equipe e agenda",
+   "titulo": "Calendário de entregas",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra <b>Calendário</b> para ver as entregas do mês.</li>\n<li>Clique em <b>+ Nova entrega</b> para marcar uma entrega de um projeto, com data e descrição.</li>\n<li>Clique em uma entrega para editar, concluir ou excluir.</li>\n</ol>"
+  },
+  {
+   "id": "registros",
+   "grupo": "Equipe e agenda",
+   "titulo": "Registros de horas",
+   "admin": false,
+   "texto": "<p>Mostra as sessões de trabalho dos últimos 30 dias: projeto, etapa, atividade, início, fim, duração e nota. Gestores veem as horas de todos; quem é da equipe vê só as próprias (<b>Meus registros</b>).</p>\n<p><b>Exportar CSV</b> baixa a planilha, que abre em qualquer programa de planilhas.</p>\n<p>As horas entram pelo relógio de <b>Meu dia</b> ou pelo WhatsApp. Uma sessão ainda aberta aparece como <b>em andamento</b>.</p>"
+  },
+  {
+   "id": "whatsapp",
+   "grupo": "Equipe e agenda",
+   "titulo": "Meu WhatsApp",
+   "admin": false,
+   "texto": "<ol>\n<li>Clique no seu nome, no rodapé do menu, e em <b>Meu WhatsApp</b>.</li>\n<li>Informe o seu celular e confirme com o código que chega por WhatsApp.</li>\n<li>Depois disso, mande para o WhatsApp do Plummi: <b>entrei</b> abre o ponto (se você tiver mais de um projeto, ele pergunta qual), <b>saí</b> encerra e <b>status</b> diz se o ponto está aberto e desde quando. Também dá para perguntar sobre os seus projetos.</li>\n</ol>"
+  },
+  {
+   "id": "modulos",
+   "grupo": "Módulos",
+   "titulo": "Como usar os módulos",
+   "admin": false,
+   "texto": "<p>Os módulos (CRM, Financeiro, Orçamentos, Agenda, Ordens de atendimento, Contratos, Estoque, Transcrição e os criados para a sua empresa) aparecem no menu da esquerda e funcionam todos do mesmo jeito:</p>\n<ol>\n<li>Clique no módulo. Se ele tiver mais de uma lista, escolha nas abas do alto.</li>\n<li>Use <b>+ Novo</b> para cadastrar, a busca para encontrar e clique em uma linha para abrir, editar ou excluir.</li>\n<li>Campos com * são obrigatórios. O texto pequeno embaixo de cada campo explica o que pôr.</li>\n</ol>\n<p>Quais módulos aparecem para quem é decidido pela Administração. Para criar ou mudar um módulo, use a Personalização Plummi AI.</p>"
+  },
+  {
+   "id": "transcricao",
+   "grupo": "Módulos",
+   "titulo": "Transcrição de PDF e imagem",
+   "admin": false,
+   "texto": "<ol>\n<li>Abra <b>Transcrição</b> no menu e clique em <b>+ Novo</b>.</li>\n<li>Escolha um PDF ou uma foto (até 15 MB) e clique em <b>Transcrever</b>.</li>\n<li>A Plummi AI devolve o texto, com marcas de página no PDF. Revise e salve.</li>\n</ol>\n<p>Cada transcrição conta uma chamada no limite mensal de IA.</p>"
+  },
+  {
+   "id": "assinatura",
+   "grupo": "Administração",
+   "titulo": "Assinatura e pagamento",
+   "admin": true,
+   "texto": "<p>Em <b>Administração → Assinatura e pagamento</b>: o plano atual, o uso de IA do mês (chamadas e personalizações), as faturas e o armazenamento.</p>\n<ul>\n<li><b>Mudar de plano</b>: escolha o novo plano. Vale na hora, e a diferença proporcional do mês é acertada no seu cartão.</li>\n<li><b>Pacotes</b>: quando o limite de IA acabar, compre mais 10.000 chamadas ali mesmo.</li>\n<li><b>Sistemas</b>: crie outro sistema para outra empresa ou apague este (pede confirmação e não tem volta).</li>\n</ul>"
+  },
+  {
+   "id": "configuracoes",
+   "grupo": "Administração",
+   "titulo": "Configurações",
+   "admin": true,
+   "texto": "<ul>\n<li><b>Empresa e identidade</b>: nome, logo, cores e fonte.</li>\n<li><b>Idioma</b> do sistema.</li>\n<li><b>Chave de IA própria</b>: use a chave da sua conta de IA no lugar do limite do plano.</li>\n<li><b>Chaves de acesso à API e ao MCP</b>: para ligar outros sistemas e assistentes de IA aos dados da empresa. A chave aparece uma única vez; guarde-a. <b>Revogar</b> corta o acesso na hora.</li>\n<li><b>Chaves de integrações</b>: senhas de serviços externos, guardadas cifradas.</li>\n</ul>"
+  },
+  {
+   "id": "integracoes",
+   "grupo": "Administração",
+   "titulo": "Integrações (TrueNAS)",
+   "admin": true,
+   "texto": "<p>A aba aparece quando a Plummi libera a integração para a sua empresa. Escreva para support@plummi.io para pedir.</p>\n<ol>\n<li>Em <b>Administração → Integrações</b>, clique em <b>Ligar o TrueNAS</b> e siga o passo a passo para instalar o Plummi Agent no servidor.</li>\n<li>Em <b>Projetos ligados</b>, escolha a pasta de cada projeto.</li>\n<li>O <b>Registro</b> mostra tudo o que foi feito nos arquivos, por quem e quando.</li>\n</ol>"
+  },
+  {
+   "id": "personalizar",
+   "grupo": "Administração",
+   "titulo": "Personalização Plummi AI",
+   "admin": true,
+   "texto": "<p>O administrador pede mudanças no sistema em português, e a Plummi AI monta: módulos novos, listas, campos, opções e quem pode ver cada coisa.</p>\n<ol>\n<li>No menu, clique em <b>Personalização Plummi AI</b>.</li>\n<li>Em <b>Pedir uma mudança à Plummi AI</b>, descreva o que precisa. Ex.: \"um módulo de visitas técnicas com data, endereço, responsável e situação, que toda a equipe veja\". Clique em <b>Pedir à Plummi AI</b>.</li>\n<li>Espere a prévia (de 30 segundos a alguns minutos). Pode sair da tela: a prévia fica na lista <b>Prévias esperando publicar</b>.</li>\n<li>Clique em <b>Ver prévia</b> para testar. Só administradores veem a prévia; o resto da equipe continua vendo a versão atual.</li>\n<li>Gostou? <b>Publicar (1 crédito)</b> libera para todos. Não gostou? <b>Descartar</b>, ou faça um pedido novo com mais detalhes.</li>\n</ol>\n<p><b>Créditos:</b> cada mudança publicada gasta 1 crédito. Todo mês você tem 10 (não acumulam de um mês para o outro) e, quando eles acabam, usa os 100 créditos iniciais, que não vencem. Pedir, refazer e descartar não gastam nada.</p>\n<p><b>O que não dá:</b> mudar as telas prontas (projetos, equipe, calendário, horas), cores e integrações. Para isso, escreva para support@plummi.io.</p>\n<p>Nada é apagado: tirar um campo de um módulo só esconde o campo, os dados continuam guardados.</p>"
+  }
+ ]
+}
