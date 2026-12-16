@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- Gerado por scripts/suporte.mjs. Não edite à mão. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu dia e Meu ponto: marcar as horas · Plummi</title>
+<meta name="description" content="Abra Meu dia (ou Meu ponto, para gestores).">
+<link rel="canonical" href="https://plummi.io/suporte/dia-a-dia/meu-dia/">
+<link rel="alternate" hreflang="en" href="https://plummi.io/support/everyday/meu-dia/">
+<link rel="icon" href="../../../icone-plummi.svg">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7FBFF;--bg2:#fff;--line:rgba(11,27,43,.09);--txt:#0B1B2B;--mut:#5B6B7C;--a:#1E9BF0;--b:#5DD6F5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:'Geist',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--a)}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(800px 420px at 50% -8%,rgba(93,214,245,.35),transparent 65%)}
+.w{max-width:1104px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:16px}
+nav img{height:38px;display:block}
+nav .r{display:flex;gap:18px;align-items:center;font-size:14px}
+nav .r a{color:var(--txt);text-decoration:none}
+nav .r a.b{background:var(--txt);color:#fff;padding:8px 16px;border-radius:99px}
+.crumbs{font-size:14px;color:var(--mut);margin:26px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--a)}
+.hero{text-align:center;padding:48px 0 8px}
+.hero h1,.topo h1{font-size:44px;font-weight:500;letter-spacing:-.02em;margin:0;line-height:1.1}
+.hero p{color:var(--mut);max-width:640px;margin:14px auto 0;font-size:18px}
+.rot{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--a);margin:0 0 8px}
+.busca{position:relative;max-width:680px;margin:32px auto 0}
+.busca svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--mut)}
+.busca input{width:100%;font:inherit;font-size:17px;padding:16px 18px 16px 50px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);box-shadow:0 8px 30px rgba(11,27,43,.06);outline:none}
+.busca input:focus{border-color:var(--a)}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;text-decoration:none;color:var(--txt);display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s,transform .15s}
+a.card:hover{border-color:rgba(30,155,240,.5);box-shadow:0 12px 30px rgba(11,27,43,.08);transform:translateY(-1px)}
+.ic{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:10px;background:rgba(30,155,240,.1);color:var(--a)}
+.card h2,.card h3{font-size:20px;font-weight:500;margin:14px 0 6px;line-height:1.3}
+.card p{color:var(--mut);margin:0;flex:1}
+.cta{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:500;color:var(--a)}
+.destaque{margin-top:40px;flex-direction:row;align-items:center;gap:22px;background:linear-gradient(120deg,#0B1B2B,#123a5e);color:#fff;border:0}
+.destaque p{color:rgba(255,255,255,.75)}.destaque .ic{background:rgba(255,255,255,.12);color:#fff}.destaque .cta{color:var(--b);margin:0;white-space:nowrap}
+.destaque h2{margin-top:0}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.grade2{grid-template-columns:repeat(2,1fr)}
+.cont{font-size:13px;color:var(--mut);margin-top:12px}
+.tag{font-size:12px;font-weight:500;background:rgba(30,155,240,.1);color:var(--a);padding:2px 9px;border-radius:99px;vertical-align:middle;margin-left:6px}
+.res h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:500;margin:34px 0 0}
+.res .card .grupo{font-size:12px;color:var(--mut)}
+.nada{display:none;text-align:center;color:var(--mut);margin-top:30px}
+.ajuda{margin-top:48px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ajuda h2{font-size:20px;font-weight:500;margin:0}.ajuda p{color:var(--mut);margin:4px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:99px;border:1px solid var(--txt);color:var(--txt);text-decoration:none;font-weight:500;font-size:15px;background:none;cursor:pointer;font-family:inherit}
+.btn:hover,.btn.p{background:var(--txt);color:#fff}
+.topo{display:flex;gap:18px;align-items:flex-start;margin-top:22px}
+.topo .ic{width:52px;height:52px;flex:none;margin-top:4px}
+.topo h1{font-size:38px}
+.topo p{color:var(--mut);margin:10px 0 0;font-size:17px}
+article{margin-top:30px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:30px 34px}
+article p,article li{color:#22313f}
+article ol,article ul{padding-left:22px}
+article li{margin:6px 0}
+figure{margin:26px 0 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(11,27,43,.07);display:block}
+figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.pn{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin-top:28px;font-size:15px}
+.pn a{text-decoration:none;color:var(--txt);display:inline-flex;gap:8px;align-items:center}.pn a:hover{color:var(--a)}
+.pn .meio{color:var(--a);font-weight:500}.pn .dir{justify-self:end;text-align:right}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+footer a{color:var(--mut)}
+.login{max-width:520px;margin:60px auto 0}
+.login form{margin-top:26px}
+.login label{font-size:14px;color:var(--mut);display:block;margin-bottom:8px}
+.endereco{display:flex;align-items:center;border:1px solid var(--line);border-radius:14px;background:var(--bg2);overflow:hidden;box-shadow:0 8px 30px rgba(11,27,43,.06)}
+.endereco:focus-within{border-color:var(--a)}
+.endereco span{padding:0 16px;color:var(--mut);font-size:17px;white-space:nowrap}
+.endereco span.pre{padding-right:0}
+.endereco input{flex:1;min-width:0;border:0;outline:none;font:inherit;font-size:17px;padding:15px 2px}
+.login .btn{margin-top:16px;width:100%;justify-content:center;padding:13px}
+.login .err{color:#C0392B;font-size:14px;min-height:20px;margin-top:8px}
+.login .nota{color:var(--mut);font-size:14px;margin-top:22px}
+@media (max-width:900px){.grade{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grade,.grade2{grid-template-columns:1fr}.hero h1{font-size:34px}.topo h1{font-size:30px}article{padding:22px 20px}.destaque{flex-direction:column;align-items:flex-start}.pn{grid-template-columns:1fr}.pn .dir{justify-self:start;text-align:left}nav .r .esconde{display:none}}
+</style>
+</head>
+<body><div class="bgfx"></div><div class="w">
+<nav><a href="../../../pt/"><img src="../../../logo-plummi.svg" alt="Plummi"></a><div class="r"><a class="esconde" href="../../../support/everyday/meu-dia/" hreflang="en">English</a><a href="../../../suporte/">Suporte</a><a class="b" href="../../../entrar/">Login</a></div></nav>
+<div class="crumbs"><a href="../../">Central de suporte</a> <span>›</span> <a href="../">Dia a dia</a></div>
+<div class="topo"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><h1>Meu dia e Meu ponto: marcar as horas</h1><p>Abra Meu dia (ou Meu ponto, para gestores).</p></div></div>
+<article><ol>
+<li>Abra <b>Meu dia</b> (ou <b>Meu ponto</b>, para gestores).</li>
+<li>Escolha o projeto, a etapa e a atividade e clique em <b>▶ Iniciar trabalho</b>. O relógio começa a contar.</li>
+<li>Ao terminar, escreva o que foi feito (opcional) e clique em <b>■ Encerrar</b>. A sessão vai para os registros de horas.</li>
+</ol>
+<p>Na mesma tela: horas de hoje e dos últimos 7 dias, projetos ativos, prazos nos próximos 10 dias e o gráfico de horas por dia.</p>
+<p>Não aparece nenhum projeto? Peça a um gestor para incluir você na equipe do projeto.</p>
+<figure><img src="../../img/meu-dia.jpg" alt="Meu dia e Meu ponto: marcar as horas" width="1360" height="820"><figcaption>Print de um sistema de demonstração, com dados fictícios.</figcaption></figure></article>
+<div class="pn"><div></div><a class="meio" href="../">Todos os tópicos</a><div class="dir"><a href="../dashboard/">Dashboard (Visão Geral) <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+<div class="ajuda"><div><h2>Precisa de ajuda?</h2><p>A equipe da Plummi responde por e-mail, em português ou inglês.</p></div><a class="btn" href="mailto:support@plummi.io">Falar com o suporte</a></div>
+<footer><span><a href="../../../termos">Termos de Uso</a> · <a href="../../../privacidade">Política de Privacidade</a> · <a href="../../../uso-aceitavel">Uso Aceitável</a></span><span><a href="mailto:support@plummi.io">support@plummi.io</a></span><span>© 2026 Plummi</span></footer>
+</div>
+</body>
+</html>

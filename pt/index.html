@@ -158,6 +158,8 @@ footer img{height:34px}
 .fl div p{padding:8px 10px;color:var(--txt)}.fl div small{display:block;color:var(--mut);font-size:11px}
 .cl{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cl div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
 .cl small{display:block;color:var(--mut);font-size:12px;margin-top:3px}
+nav .nv{font-size:14px;color:var(--txt);padding:0 6px;text-decoration:none}nav .nv:hover{color:var(--a)}
+@media (max-width:520px){nav img{height:34px}nav .nv{padding:0 2px;font-size:13px}nav .b.p{padding:8px 13px;font-size:13px}nav>div[style]{gap:6px!important}}
 </style>
 </head>
 <body>
@@ -165,7 +167,7 @@ footer img{height:34px}
 <div class="w">
   <nav><a href="./"><img src="../logo-plummi.svg" alt="Plummi"></a>
     <div class="lk"><a href="#how">Como funciona</a><a href="#features">Recursos</a><a href="#pricing">Preços</a><a href="#faq">Dúvidas</a></div>
-    <div style="display:flex;gap:10px;align-items:center"><div class="lang" role="navigation" aria-label="Idioma"><a href="../" hreflang="en" lang="en" onclick="try{localStorage.setItem('plummi-lang','en')}catch(e){}">EN</a><a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page" onclick="try{localStorage.setItem('plummi-lang','pt')}catch(e){}">PT</a></div><a class="b p" href="#pricing">Começar</a></div></nav>
+    <div style="display:flex;gap:10px;align-items:center"><div class="lang" role="navigation" aria-label="Idioma"><a href="../" hreflang="en" lang="en" onclick="try{localStorage.setItem('plummi-lang','en')}catch(e){}">EN</a><a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page" onclick="try{localStorage.setItem('plummi-lang','pt')}catch(e){}">PT</a></div><a class="nv" href="../suporte/">Suporte</a><a class="b p" href="../entrar/">Login</a></div></nav>
 
   <section class="hero">
     <span class="pill"><b>NOVO</b>Sistemas de gestão sob medida, com IA dentro</span>
@@ -247,7 +249,7 @@ footer img{height:34px}
   </section>
 
   <section class="fin"><h2>Pronto para<br><span class="serif grad">decolar?</span></h2><p>Seu sistema, com a sua marca, em minutos.</p><a class="b p lg" href="#pricing">Criar meu sistema →</a></section>
-  <footer><img src="../logo-plummi.svg" alt="Plummi"><span>Construímos as asas para você voar.</span><span class="lg"><a href="../ajuda/">Central de ajuda</a> · <a href="../termos">Termos de Uso</a> · <a href="../privacidade">Política de Privacidade</a> · <a href="../uso-aceitavel">Uso Aceitável</a> · <a href="mailto:support@plummi.io">support@plummi.io</a></span><span>© 2026 Plummi · I-LAND GLOBAL DIGITAL SERVICES LTD</span></footer>
+  <footer><img src="../logo-plummi.svg" alt="Plummi"><span>Construímos as asas para você voar.</span><span class="lg"><a href="../suporte/">Suporte</a> · <a href="../termos">Termos de Uso</a> · <a href="../privacidade">Política de Privacidade</a> · <a href="../uso-aceitavel">Uso Aceitável</a> · <a href="mailto:support@plummi.io">support@plummi.io</a></span><span>© 2026 Plummi · I-LAND GLOBAL DIGITAL SERVICES LTD</span></footer>
 </div>
 <script>
 const V={

@@ -6,8 +6,8 @@
       "<span class=\"mono\">Equipe</span>"
     ],
     [
-      "<span class=\"lg\"><a href=\"help/\">Help center</a> · <a href=\"terms\">Terms of Service</a> · <a href=\"privacy\">Privacy Policy</a> · <a href=\"acceptable-use\">Acceptable Use</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>",
-      "<span class=\"lg\"><a href=\"../ajuda/\">Central de ajuda</a> · <a href=\"../termos\">Termos de Uso</a> · <a href=\"../privacidade\">Política de Privacidade</a> · <a href=\"../uso-aceitavel\">Uso Aceitável</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>"
+      "<span class=\"lg\"><a href=\"support/\">Support</a> · <a href=\"terms\">Terms of Service</a> · <a href=\"privacy\">Privacy Policy</a> · <a href=\"acceptable-use\">Acceptable Use</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>",
+      "<span class=\"lg\"><a href=\"../suporte/\">Suporte</a> · <a href=\"../termos\">Termos de Uso</a> · <a href=\"../privacidade\">Política de Privacidade</a> · <a href=\"../uso-aceitavel\">Uso Aceitável</a> · <a href=\"mailto:support@plummi.io\">support@plummi.io</a></span>"
     ],
     [
       "<html lang=\"en\">",
@@ -56,10 +56,6 @@
     [
       ">FAQ</a>",
       ">Dúvidas</a>"
-    ],
-    [
-      ">Get started</a>",
-      ">Começar</a>"
     ],
     [
       "<b>NEW</b>Custom business software, with AI built in",
@@ -664,6 +660,10 @@
     [
       "&lang=en\"",
       "&lang=pt\""
+    ],
+    [
+      "<a class=\"nv\" href=\"support/\">Support</a><a class=\"b p\" href=\"login/\">Login</a>",
+      "<a class=\"nv\" href=\"../suporte/\">Suporte</a><a class=\"b p\" href=\"../entrar/\">Login</a>"
     ]
   ]
 }
