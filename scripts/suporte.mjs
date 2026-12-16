@@ -1,7 +1,7 @@
 // Gera a central de suporte (pública), no formato: central → assunto → tópico.
 //   suporte/index.html, suporte/<assunto>/index.html, suporte/<assunto>/<tópico>/index.html   (português)
 //   support/...                                                                                (inglês)
-//   entrar/index.html (pt) e login/index.html (en): a pessoa digita o endereço do sistema dela
+//   entrar/ (pt) e login/ (en): redirecionam para o login central (app.plummi.io/entrar)
 //   ajuda/ e help/: só redirecionam para a central (endereços antigos)
 //
 //   node scripts/suporte.mjs
@@ -181,7 +181,7 @@ ${alternativo ? `<link rel="alternate" hreflang="${L === IDIOMAS.pt ? 'en' : 'pt
 <style>${CSS}</style>
 </head>
 <body><div class="bgfx"></div><div class="w">
-<nav><a href="${sobe}${L.site.replace('../', '')}"><img src="${sobe}logo-plummi.svg" alt="Plummi"></a><div class="r"><a class="esconde" href="${sobe}${alternativo ?? `${L.par}/`}" hreflang="${L === IDIOMAS.pt ? 'en' : 'pt-BR'}">${L.idioma}</a><a href="${sobe}${L.pasta}/">${L === IDIOMAS.pt ? 'Suporte' : 'Support'}</a><a class="b" href="${sobe}${L.login}/">Login</a></div></nav>
+<nav><a href="${sobe}${L.site.replace('../', '')}"><img src="${sobe}logo-plummi.svg" alt="Plummi"></a><div class="r"><a class="esconde" href="${sobe}${alternativo ?? `${L.par}/`}" hreflang="${L === IDIOMAS.pt ? 'en' : 'pt-BR'}">${L.idioma}</a><a href="${sobe}${L.pasta}/">${L === IDIOMAS.pt ? 'Suporte' : 'Support'}</a><a class="b" href="https://app.plummi.io/entrar?lang=${L === IDIOMAS.pt ? 'pt' : 'en'}">Login</a></div></nav>
 ${corpo}
 <div class="ajuda"><div><h2>${L.ajudaTitulo}</h2><p>${L.ajudaTexto}</p></div><a class="btn" href="mailto:${SUPORTE}">${L.falar}</a></div>
 <footer><span>${L.legais.map(([h, t]) => `<a href="${sobe}${h.replace('../', '')}">${t}</a>`).join(' · ')}</span><span><a href="mailto:${SUPORTE}">${SUPORTE}</a></span><span>© 2026 Plummi</span></footer>
@@ -258,33 +258,13 @@ function gerar(lang) {
   }
 }
 
-// Página de login: a pessoa digita o endereço do sistema dela.
+// Login: a tela central da Plummi (app.plummi.io/entrar) — e-mail e senha ou Google, e a
+// pessoa cai direto no sistema dela. entrar/ e login/ só redirecionam para lá.
 function login(lang) {
   const L = IDIOMAS[lang];
-  const T = L.loginPg;
+  const destino = `https://app.plummi.io/entrar?lang=${lang}`;
   mkdirSync(join(raiz, L.login), { recursive: true });
-  writeFileSync(join(raiz, L.login, 'index.html'), moldura(L, {
-    titulo: T.titulo, descricao: T.sub, canonico: `${L.login}/`, alternativo: `${L.loginPar}/`, profundidade: 1,
-    corpo: `<div class="login"><span class="ic">${icone('login', 22)}</span><h1 style="font-size:38px;font-weight:500;letter-spacing:-.02em;margin:16px 0 0;line-height:1.1">${T.titulo}</h1><p style="color:var(--mut);margin:10px 0 0">${T.sub}</p>
-<form id="f" novalidate><label for="s">${T.rotulo}</label>
-<div class="endereco"><span class="pre">https://</span><input id="s" name="s" placeholder="${T.placeholder}" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="url" required><span>.plummi.io</span></div>
-<div class="err" id="e" role="alert"></div><button class="btn p">${T.botao}</button><p class="nota" style="margin-top:10px">${T.lembrar}</p></form>
-<p class="nota">${T.naoSabe}</p>
-<p class="nota">${T.conta} <a href="https://app.plummi.io/cadastro?lang=${lang}#entrar">${T.contaLink}</a>.<br>${T.criar} <a href="https://app.plummi.io/cadastro?lang=${lang}">${T.criarLink}</a>.</p></div>`,
-    script: `<script>
-(function () {
-  var f = document.getElementById('f'), s = document.getElementById('s'), e = document.getElementById('e');
-  try { var v = localStorage.getItem('plummi-sistema'); if (v) s.value = v; } catch (x) {}
-  f.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    var slug = s.value.trim().toLowerCase().replace(/^https?:\\/\\//, '').replace(/\\.plummi\\.io.*$/, '').replace(/\\/.*$/, '');
-    if (!/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/.test(slug)) { e.textContent = ${JSON.stringify(T.erro)}; return; }
-    try { localStorage.setItem('plummi-sistema', slug); } catch (x) {}
-    location.href = 'https://' + slug + '.plummi.io/';
-  });
-})();
-</script>`,
-  }));
+  writeFileSync(join(raiz, L.login, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Login · Plummi</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${destino}"><link rel="canonical" href="${destino}"><a href="${destino}">${destino}</a>\n`);
 }
 
 // Endereços antigos da ajuda: redirecionam para a central.

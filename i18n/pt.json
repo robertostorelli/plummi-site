@@ -662,8 +662,8 @@
       "&lang=pt\""
     ],
     [
-      "<a class=\"nv\" href=\"support/\">Support</a><a class=\"b p\" href=\"login/\">Login</a>",
-      "<a class=\"nv\" href=\"../suporte/\">Suporte</a><a class=\"b p\" href=\"../entrar/\">Login</a>"
+      "<a class=\"nv\" href=\"support/\">Support</a><a class=\"b p\" href=\"https://app.plummi.io/entrar?lang=en\">Login</a>",
+      "<a class=\"nv\" href=\"../suporte/\">Suporte</a><a class=\"b p\" href=\"https://app.plummi.io/entrar?lang=pt\">Login</a>"
     ]
   ]
 }
