@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://plummi.io/support/everyday/meu-dia/">
 <link rel="alternate" hreflang="pt-BR" href="https://plummi.io/suporte/dia-a-dia/meu-dia/">
 <link rel="icon" href="../../../icone-plummi.svg">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F7FBFF;--bg2:#fff;--line:rgba(11,27,43,.09);--txt:#0B1B2B;--mut:#5B6B7C;--a:#1E9BF0;--b:#5DD6F5}
 *{box-sizing:border-box}
@@ -79,12 +79,33 @@ footer a{color:var(--mut)}
 .login .btn{margin-top:16px;width:100%;justify-content:center;padding:13px}
 .login .err{color:#C0392B;font-size:14px;min-height:20px;margin-top:8px}
 .login .nota{color:var(--mut);font-size:14px;margin-top:22px}
+.lang{display:flex;gap:2px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:3px;background:#fff;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em}
+nav .r .lang a{padding:6px 8px;border-radius:7px;color:var(--mut)}nav .r .lang a:hover{color:var(--txt)}
+nav .r .lang a[aria-current]{background:var(--txt);color:var(--bg)}
+.st-faixa{margin:26px auto 0;max-width:640px;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;color:var(--txt);font-size:14px;font-weight:500}
+.st-faixa:hover{border-color:rgba(30,155,240,.5)}.st-faixa .cta{margin:0}
+.pt{width:10px;height:10px;border-radius:50%;flex:none;background:#B8C2CC}
+.pt.ok{background:#22B573}.pt.degraded{background:#F5A524}.pt.down{background:#E5484D}
+.st-banner{margin-top:34px;display:flex;align-items:center;gap:14px;padding:20px 24px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);font-size:19px;font-weight:500}
+.st-banner .pt{width:14px;height:14px}
+.st-banner.ok{border-color:rgba(34,181,115,.45);background:rgba(34,181,115,.06)}.st-banner.degraded{border-color:rgba(245,165,36,.5);background:rgba(245,165,36,.07)}.st-banner.down{border-color:rgba(229,72,77,.5);background:rgba(229,72,77,.06)}
+.st h2{font-size:22px;font-weight:500;margin:40px 0 12px}
+.st-lista{list-style:none;margin:0;padding:0;background:var(--bg2);border:1px solid var(--line);border-radius:16px}
+.st-lista li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;border-top:1px solid var(--line)}
+.st-lista li:first-child{border-top:0}
+.st-lista b{font-weight:500;display:block}.st-lista small{color:var(--mut);font-size:14px}
+.st-estado{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;white-space:nowrap}
+.st-estado.ok{color:#178a57}.st-estado.degraded{color:#B7791F}.st-estado.down{color:#C2373C}.st-estado.?{color:var(--mut)}
+.st-aviso{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-top:12px}
+.st-aviso.degraded{border-color:rgba(245,165,36,.5)}.st-aviso.down{border-color:rgba(229,72,77,.5)}
+.st-aviso .rot{margin:0 0 4px}.st-aviso h3{font-size:18px;font-weight:500;margin:0}.st-aviso p{margin:6px 0 0;color:#22313f}.st-aviso .q{color:var(--mut);font-size:14px}
+.st .nota{color:var(--mut);font-size:14px;margin-top:10px}
 @media (max-width:900px){.grade{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.grade,.grade2{grid-template-columns:1fr}.hero h1{font-size:34px}.topo h1{font-size:30px}article{padding:22px 20px}.destaque{flex-direction:column;align-items:flex-start}.pn{grid-template-columns:1fr}.pn .dir{justify-self:start;text-align:left}nav .r .esconde{display:none}}
+@media (max-width:640px){.grade,.grade2{grid-template-columns:1fr}.hero h1{font-size:34px}.topo h1{font-size:30px}article{padding:22px 20px}.destaque{flex-direction:column;align-items:flex-start}.pn{grid-template-columns:1fr}.pn .dir{justify-self:start;text-align:left}nav .r{gap:12px}.st-faixa .cta{display:none}}
 </style>
 </head>
 <body><div class="bgfx"></div><div class="w">
-<nav><a href="../../../"><img src="../../../logo-plummi.svg" alt="Plummi"></a><div class="r"><a class="esconde" href="../../../suporte/dia-a-dia/meu-dia/" hreflang="pt-BR">Português</a><a href="../../../support/">Support</a><a class="b" href="https://app.plummi.io/entrar?lang=en">Login</a></div></nav>
+<nav><a href="../../../"><img src="../../../logo-plummi.svg" alt="Plummi"></a><div class="r"><div class="lang" role="navigation" aria-label="Language"><a href="../../../support/everyday/meu-dia/" hreflang="en" lang="en" aria-current="page" onclick="try{localStorage.setItem('plummi-lang','en')}catch(e){}">EN</a><a href="../../../suporte/dia-a-dia/meu-dia/" hreflang="pt-BR" lang="pt-BR" onclick="try{localStorage.setItem('plummi-lang','pt')}catch(e){}">PT</a></div><a href="../../../support/">Support</a><a class="b" href="https://app.plummi.io/entrar?lang=en">Login</a></div></nav>
 <div class="crumbs"><a href="../../">Support center</a> <span>›</span> <a href="../">Everyday</a></div>
 <div class="topo"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><h1>My day and My time clock: logging hours</h1><p>Open My day (or My time clock, for managers).</p></div></div>
 <article><ol>

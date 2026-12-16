@@ -1,0 +1,4 @@
+{
+ "_leia": "Avisos da página Status (suporte/status e support/status). Para abrir um aviso, acrescente um item em incidentes (o mais novo primeiro), rode node scripts/suporte.mjs e publique; para encerrar, preencha fim. servico: portal, sistemas, ia, email, pagamentos ou whatsapp. estado: degraded ou down. Horários no fuso de Brasília, ex.: 2026-12-16T18:30:00-03:00.",
+ "incidentes": []
+}

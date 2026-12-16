@@ -23,6 +23,7 @@ const ICONES = {
   modulos: '<path d="M12 3 4 7.5v9L12 21l8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/>',
   admin: '<circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/>',
   ia: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
+  status: '<path d="M3 12h4l3-8 4 16 3-8h4"/>',
   busca: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
   seta: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   voltar: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
@@ -41,6 +42,22 @@ const IDIOMAS = {
     todos: 'Todos os tópicos', ajudaTitulo: 'Precisa de ajuda?', ajudaTexto: 'A equipe da Plummi responde por e-mail, em português ou inglês.',
     falar: 'Falar com o suporte', comecarTitulo: 'Primeiros passos', comecarTexto: 'Como o sistema está organizado, como entrar e como deixar a sua conta segura.',
     comecarCta: 'Começar por aqui', entrarSistema: 'Entrar no meu sistema',
+    st: {
+      titulo: 'Status dos serviços', rotulo: 'Status', descricao: 'Veja se os serviços da Plummi estão funcionando. O portal é verificado a cada minuto e os demais serviços, a cada 5 minutos.',
+      todosOk: 'Todos os serviços estão funcionando', problemas: 'Identificamos problemas em alguns serviços', carregando: 'Conferindo os serviços…',
+      semResposta: 'O portal da Plummi não está respondendo. Tente de novo em alguns minutos; se continuar, escreva para o suporte.',
+      estados: { ok: 'Funcionando', degraded: 'Instabilidade', down: 'Fora do ar', '?': 'Sem informação' },
+      servicos: 'Serviços', abertos: 'Avisos em aberto', semAbertos: 'Nenhum problema em aberto.', resolvidos: 'Resolvidos',
+      desde: 'Identificado em', resolvido: 'Resolvido em', ultima: 'Última verificação:', ver: 'Ver o status dos serviços', fuso: 'horário de Brasília',
+      lista: {
+        portal: ['Portal e login', 'app.plummi.io: entrar, cadastro, assinaturas e criação dos sistemas'],
+        sistemas: ['Sistemas das empresas', 'O sistema de cada empresa (suaempresa.plummi.io)'],
+        ia: ['Plummi AI', 'Assistente IA, Personalização Plummi AI e transcrição'],
+        email: ['E-mails', 'Convites, links de acesso e códigos'],
+        pagamentos: ['Pagamentos', 'Assinaturas, cobranças e faturas'],
+        whatsapp: ['WhatsApp', 'Conversa com a Plummi AI pelo WhatsApp'],
+      },
+    },
     legais: [['../termos', 'Termos de Uso'], ['../privacidade', 'Política de Privacidade'], ['../uso-aceitavel', 'Uso Aceitável']],
     grupos: {
       'Primeiros passos': { slug: 'primeiros-passos', icone: 'inicio', desc: 'Entrar, primeiro acesso, senha e verificação em duas etapas.' },
@@ -67,6 +84,22 @@ const IDIOMAS = {
     todos: 'All topics', ajudaTitulo: 'Need help?', ajudaTexto: 'The Plummi team answers by email, in English or Portuguese.',
     falar: 'Talk to support', comecarTitulo: 'Getting started', comecarTexto: 'How the system is organized, how to sign in and how to keep your account secure.',
     comecarCta: 'Start here', entrarSistema: 'Sign in to my system',
+    st: {
+      titulo: 'Service status', rotulo: 'Status', descricao: 'Check whether Plummi services are working. The portal is checked every minute and the other services every 5 minutes.',
+      todosOk: 'All services are operational', problemas: "We've identified problems with some services", carregando: 'Checking services…',
+      semResposta: "The Plummi portal isn't responding. Try again in a few minutes; if it continues, write to support.",
+      estados: { ok: 'Operational', degraded: 'Degraded', down: 'Down', '?': 'No information' },
+      servicos: 'Services', abertos: 'Open notices', semAbertos: 'No open issues.', resolvidos: 'Resolved',
+      desde: 'Identified on', resolvido: 'Resolved on', ultima: 'Last check:', ver: 'See service status', fuso: 'Brasília time',
+      lista: {
+        portal: ['Portal and sign-in', 'app.plummi.io: sign-in, sign-up, subscriptions and system creation'],
+        sistemas: ['Company systems', "Each company's system (yourcompany.plummi.io)"],
+        ia: ['Plummi AI', 'AI Assistant, Plummi AI Customization and transcription'],
+        email: ['Emails', 'Invitations, access links and codes'],
+        pagamentos: ['Billing', 'Subscriptions, charges and invoices'],
+        whatsapp: ['WhatsApp', 'Chat with Plummi AI on WhatsApp'],
+      },
+    },
     legais: [['../terms', 'Terms of Service'], ['../privacy', 'Privacy Policy'], ['../acceptable-use', 'Acceptable Use']],
     grupos: {
       'Getting started': { slug: 'getting-started', icone: 'inicio', desc: 'Signing in, first access, password and two-step verification.' },
@@ -164,9 +197,109 @@ footer a{color:var(--mut)}
 .login .btn{margin-top:16px;width:100%;justify-content:center;padding:13px}
 .login .err{color:#C0392B;font-size:14px;min-height:20px;margin-top:8px}
 .login .nota{color:var(--mut);font-size:14px;margin-top:22px}
+.lang{display:flex;gap:2px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:3px;background:#fff;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em}
+nav .r .lang a{padding:6px 8px;border-radius:7px;color:var(--mut)}nav .r .lang a:hover{color:var(--txt)}
+nav .r .lang a[aria-current]{background:var(--txt);color:var(--bg)}
+.st-faixa{margin:26px auto 0;max-width:640px;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;color:var(--txt);font-size:14px;font-weight:500}
+.st-faixa:hover{border-color:rgba(30,155,240,.5)}.st-faixa .cta{margin:0}
+.pt{width:10px;height:10px;border-radius:50%;flex:none;background:#B8C2CC}
+.pt.ok{background:#22B573}.pt.degraded{background:#F5A524}.pt.down{background:#E5484D}
+.st-banner{margin-top:34px;display:flex;align-items:center;gap:14px;padding:20px 24px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);font-size:19px;font-weight:500}
+.st-banner .pt{width:14px;height:14px}
+.st-banner.ok{border-color:rgba(34,181,115,.45);background:rgba(34,181,115,.06)}.st-banner.degraded{border-color:rgba(245,165,36,.5);background:rgba(245,165,36,.07)}.st-banner.down{border-color:rgba(229,72,77,.5);background:rgba(229,72,77,.06)}
+.st h2{font-size:22px;font-weight:500;margin:40px 0 12px}
+.st-lista{list-style:none;margin:0;padding:0;background:var(--bg2);border:1px solid var(--line);border-radius:16px}
+.st-lista li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;border-top:1px solid var(--line)}
+.st-lista li:first-child{border-top:0}
+.st-lista b{font-weight:500;display:block}.st-lista small{color:var(--mut);font-size:14px}
+.st-estado{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;white-space:nowrap}
+.st-estado.ok{color:#178a57}.st-estado.degraded{color:#B7791F}.st-estado.down{color:#C2373C}.st-estado.\?{color:var(--mut)}
+.st-aviso{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-top:12px}
+.st-aviso.degraded{border-color:rgba(245,165,36,.5)}.st-aviso.down{border-color:rgba(229,72,77,.5)}
+.st-aviso .rot{margin:0 0 4px}.st-aviso h3{font-size:18px;font-weight:500;margin:0}.st-aviso p{margin:6px 0 0;color:#22313f}.st-aviso .q{color:var(--mut);font-size:14px}
+.st .nota{color:var(--mut);font-size:14px;margin-top:10px}
 @media (max-width:900px){.grade{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.grade,.grade2{grid-template-columns:1fr}.hero h1{font-size:34px}.topo h1{font-size:30px}article{padding:22px 20px}.destaque{flex-direction:column;align-items:flex-start}.pn{grid-template-columns:1fr}.pn .dir{justify-self:start;text-align:left}nav .r .esconde{display:none}}
+@media (max-width:640px){.grade,.grade2{grid-template-columns:1fr}.hero h1{font-size:34px}.topo h1{font-size:30px}article{padding:22px 20px}.destaque{flex-direction:column;align-items:flex-start}.pn{grid-template-columns:1fr}.pn .dir{justify-self:start;text-align:left}nav .r{gap:12px}.st-faixa .cta{display:none}}
 `;
+
+// Status: o navegador lê app.plummi.io/status.json (src/status.js do portal) a cada minuto
+// e junta com os avisos escritos em i18n/status.json (um aviso aberto piora o serviço dele).
+const STATUS_URL = 'https://app.plummi.io/status.json';
+function scriptStatus(L, modo) {
+  const { incidentes = [] } = JSON.parse(readFileSync(join(raiz, 'i18n/status.json'), 'utf8'));
+  const lang = L === IDIOMAS.pt ? 'pt' : 'en';
+  const dados = {
+    url: STATUS_URL, modo, lang, t: L.st,
+    incidentes: incidentes.map((i) => ({ servico: i.servico, estado: i.estado, inicio: i.inicio, fim: i.fim ?? null, titulo: i.titulo[lang], texto: i.texto[lang] })),
+  };
+  return `<script id="st-dados" type="application/json">${JSON.stringify(dados).replace(/</g, '\\u003c')}</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('st-dados').textContent), T = D.t;
+  var ORDEM = ['portal', 'sistemas', 'ia', 'email', 'pagamentos', 'whatsapp'], PESO = { ok: 0, '?': 1, degraded: 2, down: 3 };
+  var pior = function (a, b) { return (PESO[b] || 0) > (PESO[a] || 0) ? b : a; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var quando = function (iso) {
+    var d = new Date(iso), o = { timeZone: 'America/Sao_Paulo' };
+    if (D.lang === 'en') return d.toLocaleString('en-US', Object.assign(o, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' })) + ' (' + T.fuso + ')';
+    return d.toLocaleDateString('pt-BR', o) + ' às ' + d.toLocaleTimeString('pt-BR', Object.assign(o, { hour: '2-digit', minute: '2-digit' })) + ' (' + T.fuso + ')';
+  };
+  var abertos = D.incidentes.filter(function (i) { return !i.fim; });
+  function mostrar(d) {
+    var estados = {};
+    ORDEM.forEach(function (id) {
+      var e = d ? d.servicos[id] : (id === 'portal' ? 'down' : '?');
+      if (d && e === undefined) return; // serviço ainda não ligado
+      if (['ok', 'degraded', 'down'].indexOf(e) < 0 && e !== '?') e = '?';
+      abertos.forEach(function (i) { if (i.servico === id) e = pior(e, i.estado); });
+      estados[id] = e;
+    });
+    var geral = 'ok';
+    Object.keys(estados).forEach(function (id) { if (estados[id] !== '?') geral = pior(geral, estados[id]); });
+    var msg = geral === 'ok' ? T.todosOk : !d ? T.semResposta : (abertos[0] ? abertos[0].titulo : T.problemas);
+    if (D.modo === 'faixa') {
+      document.getElementById('st-pt').className = 'pt ' + geral;
+      document.getElementById('st-msg').textContent = msg;
+      return;
+    }
+    var b = document.getElementById('st-banner');
+    b.className = 'st-banner ' + geral; b.firstElementChild.className = 'pt ' + geral;
+    document.getElementById('st-geral').textContent = msg;
+    document.getElementById('st-lista').innerHTML = Object.keys(estados).map(function (id) {
+      var e = estados[id], s = T.lista[id];
+      return '<li><div><b>' + esc(s[0]) + '</b><small>' + esc(s[1]) + '</small></div><span class="st-estado ' + e + '"><span class="pt ' + e + '"></span>' + esc(T.estados[e]) + '</span></li>';
+    }).join('');
+    document.getElementById('st-quando').textContent = d && d.verificadoEm ? T.ultima + ' ' + quando(d.verificadoEm) : '';
+  }
+  function avisos() {
+    if (D.modo !== 'pagina') return;
+    if (abertos.length) document.getElementById('st-abertos').innerHTML = abertos.map(function (i) {
+      return '<div class="st-aviso ' + i.estado + '"><p class="rot">' + esc(T.estados[i.estado]) + ' · ' + esc(T.lista[i.servico] ? T.lista[i.servico][0] : '') + '</p><h3>' + esc(i.titulo) + '</h3><p>' + esc(i.texto) + '</p><p class="q">' + T.desde + ' ' + quando(i.inicio) + '</p></div>';
+    }).join('');
+    var feitos = D.incidentes.filter(function (i) { return i.fim; }).slice(0, 10);
+    if (feitos.length) document.getElementById('st-hist').innerHTML = '<h2>' + esc(T.resolvidos) + '</h2>' + feitos.map(function (i) {
+      return '<div class="st-aviso"><h3>' + esc(i.titulo) + '</h3><p class="q">' + T.desde + ' ' + quando(i.inicio) + ' · ' + T.resolvido + ' ' + quando(i.fim) + '</p></div>';
+    }).join('');
+  }
+  function conferir() {
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctrl) ctrl.abort(); }, 10000);
+    fetch(D.url, { cache: 'no-store', signal: ctrl && ctrl.signal })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (d) { clearTimeout(t); mostrar(d); }, function () { clearTimeout(t); mostrar(null); });
+  }
+  avisos(); conferir(); setInterval(conferir, 60000);
+})();
+</script>`;
+}
+
+// Seletor EN | PT, igual ao da página principal (lembra a escolha em plummi-lang).
+function seletorIdioma(L, sobe, canonico, alternativo) {
+  const pt = L === IDIOMAS.pt;
+  const outro = alternativo ?? `${L.par}/`;
+  const link = (codigo, href, atual) => `<a href="${sobe}${href}" hreflang="${codigo === 'en' ? 'en' : 'pt-BR'}" lang="${codigo === 'en' ? 'en' : 'pt-BR'}"${atual ? ' aria-current="page"' : ''} onclick="try{localStorage.setItem('plummi-lang','${codigo}')}catch(e){}">${codigo.toUpperCase()}</a>`;
+  return `<div class="lang" role="navigation" aria-label="Language">${link('en', pt ? outro : canonico, !pt)}${link('pt', pt ? canonico : outro, pt)}</div>`;
+}
 
 function moldura(L, { titulo, descricao, canonico, alternativo, profundidade, corpo, script = '' }) {
   const sobe = '../'.repeat(profundidade);
@@ -180,11 +313,11 @@ function moldura(L, { titulo, descricao, canonico, alternativo, profundidade, co
 <link rel="canonical" href="https://plummi.io/${canonico}">
 ${alternativo ? `<link rel="alternate" hreflang="${L === IDIOMAS.pt ? 'en' : 'pt-BR'}" href="https://plummi.io/${alternativo}">` : ''}
 <link rel="icon" href="${sobe}icone-plummi.svg">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 </head>
 <body><div class="bgfx"></div><div class="w">
-<nav><a href="${sobe}${L.site.replace('../', '')}"><img src="${sobe}logo-plummi.svg" alt="Plummi"></a><div class="r"><a class="esconde" href="${sobe}${alternativo ?? `${L.par}/`}" hreflang="${L === IDIOMAS.pt ? 'en' : 'pt-BR'}">${L.idioma}</a><a href="${sobe}${L.pasta}/">${L === IDIOMAS.pt ? 'Suporte' : 'Support'}</a><a class="b" href="https://app.plummi.io/entrar?lang=${L === IDIOMAS.pt ? 'pt' : 'en'}">Login</a></div></nav>
+<nav><a href="${sobe}${L.site.replace('../', '')}"><img src="${sobe}logo-plummi.svg" alt="Plummi"></a><div class="r">${seletorIdioma(L, sobe, canonico, alternativo)}<a href="${sobe}${L.pasta}/">${L === IDIOMAS.pt ? 'Suporte' : 'Support'}</a><a class="b" href="https://app.plummi.io/entrar?lang=${L === IDIOMAS.pt ? 'pt' : 'en'}">Login</a></div></nav>
 ${corpo}
 <div class="ajuda"><div><h2>${L.ajudaTitulo}</h2><p>${L.ajudaTexto}</p></div><a class="btn" href="mailto:${SUPORTE}">${L.falar}</a></div>
 <footer><span>${L.legais.map(([h, t]) => `<a href="${sobe}${h.replace('../', '')}">${t}</a>`).join(' · ')}</span><span><a href="mailto:${SUPORTE}">${SUPORTE}</a></span><span>© 2026 Plummi</span></footer>
@@ -214,12 +347,13 @@ function gerar(lang) {
     titulo: L.titulo, descricao: L.sub, canonico: `${L.pasta}/`, alternativo: `${P.pasta}/`, profundidade: 1,
     corpo: `<div class="hero"><h1>${L.titulo}</h1><p>${L.sub}</p>
 <div class="busca">${icone('busca')}<input type="search" id="q" placeholder="${L.busca}" aria-label="${L.busca}" autocomplete="off"></div></div>
+<a class="st-faixa" id="st-faixa" href="status/"><span class="pt" id="st-pt"></span><span id="st-msg">${L.st.carregando}</span><span class="cta">${L.st.ver} ${icone('seta', 16)}</span></a>
 <div id="res" class="res" hidden><h3>${L.resultados}</h3><div class="grade grade2" id="lista"></div><p class="nada" id="nada">${L.nada}</p></div>
 <div id="central">
 <a class="card destaque" href="${G(grupos[0]).slug}/"><span class="ic">${icone('play', 22)}</span><div style="flex:1"><h2>${L.comecarTitulo}</h2><p>${L.comecarTexto}</p></div><span class="cta">${L.comecarCta} ${icone('seta', 16)}</span></a>
 <div class="grade">${grupos.map((g) => { const n = artigos.filter((a) => a.grupo === g).length; return `<a class="card" href="${G(g).slug}/"><span class="ic">${icone(G(g).icone)}</span><h2>${esc(g)}</h2><p>${esc(G(g).desc)}</p><span class="cont">${L.artigos(n)}</span><span class="cta">${L.verArtigos} ${icone('seta', 16)}</span></a>`; }).join('')}</div>
 </div>`,
-    script: `<script id="dados" type="application/json">${JSON.stringify(busca).replace(/</g, '\\u003c')}</script>
+    script: scriptStatus(L, 'faixa') + `<script id="dados" type="application/json">${JSON.stringify(busca).replace(/</g, '\\u003c')}</script>
 <script>
 (function () {
   var dados = JSON.parse(document.getElementById('dados').textContent);
@@ -236,6 +370,20 @@ function gerar(lang) {
   });
 })();
 </script>`,
+  }));
+
+  // Status dos serviços.
+  escreve(`${L.pasta}/status`, moldura(L, {
+    titulo: L.st.titulo, descricao: L.st.descricao, canonico: `${L.pasta}/status/`, alternativo: `${P.pasta}/status/`, profundidade: 2,
+    corpo: `<div class="crumbs"><a href="../">${L.titulo}</a> <span>›</span> <span>${L.st.rotulo}</span></div>
+<div class="topo"><span class="ic">${icone('status', 26)}</span><div><p class="rot">${L.st.rotulo}</p><h1>${L.st.titulo}</h1><p>${L.st.descricao}</p></div></div>
+<div class="st">
+<div class="st-banner" id="st-banner"><span class="pt"></span><span id="st-geral">${L.st.carregando}</span></div>
+<h2>${L.st.abertos}</h2><div id="st-abertos"><p class="nota">${L.st.semAbertos}</p></div>
+<h2>${L.st.servicos}</h2><ul class="st-lista" id="st-lista"></ul><p class="nota" id="st-quando"></p>
+<div id="st-hist"></div>
+</div>`,
+    script: scriptStatus(L, 'pagina'),
   }));
 
   // Assuntos e tópicos.
