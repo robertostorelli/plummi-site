@@ -121,6 +121,13 @@
    "texto": "<p>The modules (CRM, Finance, Quotes, Schedule, Service orders, Contracts, Inventory, Transcription and the ones created for your company) show in the menu on the left and all work the same way:</p>\n<ol>\n<li>Click the module. If it has more than one list, pick it in the tabs at the top.</li>\n<li>Use <b>+ New</b> to add, the search to find, and click a row to open, edit or delete it.</li>\n<li>Fields marked * are required. The small text under each field explains what to enter.</li>\n</ol>\n<p>Which modules each person sees is set by Administration. To create or change a module, use Plummi AI Customization.</p>"
   },
   {
+   "id": "importar",
+   "grupo": "Modules",
+   "titulo": "Import a spreadsheet (CSV, Excel or JSON)",
+   "admin": false,
+   "texto": "<p>Bring in the data you already have in spreadsheets in one go: clients, contacts, opportunities, entries, stock. It works in every module, for anyone who can create records there.</p>\n<ol>\n<li>Open the module and the tab where the data goes (e.g. CRM → Contacts) and click <b>Import</b>, next to <b>+ New</b>.</li>\n<li>Click <b>Choose file</b> and pick a <b>CSV</b> spreadsheet, an <b>Excel (.xlsx)</b> file or a <b>JSON</b> file. The first row must have the column names. If unsure, click <b>Download template (CSV)</b>: it has one column per field; fill it in Excel and import it.</li>\n<li>The system matches each column to the field with the same name. Check the <b>System field</b> column, change what you need and leave <b>Don't import</b> on columns you don't want. Fields with * are required.</li>\n<li>Click <b>Import</b>. The system checks every row before saving.</li>\n</ol>\n<p><b>All or nothing:</b> if any row has a problem, nothing is saved and the screen shows the row and field of each error (e.g. \"Row 12, Stage: required\"). Fix it in the spreadsheet and import again. Completely empty rows are skipped.</p>\n<p><b>What the system understands on its own:</b></p>\n<ul>\n<li><b>Amounts:</b> 1,234.56, $1,500 or 1500.50.</li>\n<li><b>Dates:</b> 12/31/2026, 2026-12-31 or dates formatted in Excel.</li>\n<li><b>Options</b> (such as the stage): in any upper or lower case, e.g. \"negotiation\" becomes Negotiation.</li>\n<li><b>Team members:</b> by name or email.</li>\n<li><b>Linked records</b> (such as a contact's company): by name. Import the companies first, then the contacts.</li>\n</ul>\n<p><b>Limits:</b> up to 5,000 rows at a time (split larger files). The old .xls format doesn't open: in Excel, use <b>Save as</b> .xlsx or CSV. For JSON, use a list of records, such as <code>[{\"Name\": \"Ana\", \"Email\": \"ana@company.com\"}]</code>.</p>"
+  },
+  {
    "id": "transcricao",
    "grupo": "Modules",
    "titulo": "PDF and image transcription",
